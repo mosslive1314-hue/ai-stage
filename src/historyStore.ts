@@ -1,6 +1,7 @@
 import { Database } from "bun:sqlite";
 import { createHash, createHmac, randomBytes, randomUUID, timingSafeEqual } from "node:crypto";
 import { canonicalSnapshotJson } from "../vendor/Toonflow-app-master/packages/nodes/trumanMap/src/worldSnapshotCodec";
+import { readWorldSnapshot } from "../vendor/Toonflow-app-master/packages/nodes/trumanMap/src/worldSnapshot";
 
 type World = { format: string; version: number; engine: string; digest: string; payload: { scene: { objects: { id: string; name: string; asset: { shape?: string } }[]; life?: { tracks?: { objectId: string }[] } }; runtime: unknown } };
 type Controls = Record<string, { owner: "human" | "ai"; epoch: number; suspendedTracks?: string[] }>;
@@ -77,6 +78,43 @@ export class HistoryStore {
   }
   readCheckpoint(sessionId: string, id: string) { return this.checkpoint(sessionId, key(id)); }
   authority(sessionId: string) { const session = this.session(sessionId), branch = this.branch(sessionId, session.active_branch); return { cursor: this.cursor(session, branch), pending: !!session.pending, headSeq: branch.head_seq, checkpointId: branch.head_checkpoint }; }
+  characterProfile(sessionId: string, input: any) {
+    const actor = key(input.actor);
+    const fields = [input.persona, input.objective, input.knowledge];
+    if (fields.some(value => typeof value !== "string" || value.length > 1200) || !input.persona.trim() || !input.objective.trim()) throw new HistoryError("请填写人物设定与目标，每项不超过 1200 字", 400);
+    const withheld = input.withheld ?? "";
+    if (typeof withheld !== "string" || withheld.length > 600 || withheld.split("\n").filter(line => line.trim()).length > 16) throw new HistoryError("保密词句最多 16 项、合计不超过 600 字", 400);
+    return this.receipt(sessionId, input.requestId, input, () => {
+      const session = this.session(sessionId); this.expect(session, input.cursor);
+      const branch = this.branch(sessionId, session.active_branch), point = this.checkpoint(sessionId, branch.head_checkpoint);
+      if (!point.controls[actor]) throw new HistoryError("角色未登记", 400);
+      return this.persist(session, branch, point.world, point.controls, "characterProfile", { actor, persona: input.persona.trim(), objective: input.objective.trim(), knowledge: input.knowledge.trim(), withheld }, [actor]);
+    });
+  }
+  async utterance(sessionId: string, input: any) {
+    if (typeof input.text !== "string" || !input.text.trim() || input.text.length > 600) throw new HistoryError("台词应为 1–600 字", 400);
+    const head = this.authority(sessionId);
+    const decoded = await readWorldSnapshot(this.checkpoint(sessionId, head.checkpointId).world);
+    return this.receipt(sessionId, input.requestId, input, () => {
+      const lease = this.validateLease(sessionId, input.token), session = this.session(sessionId);
+      const branch = this.branch(sessionId, session.active_branch), point = this.checkpoint(sessionId, branch.head_checkpoint);
+      if (JSON.stringify(head.cursor) !== JSON.stringify(this.cursor(session))) throw new HistoryError("说话前现场已变化，请重新提交");
+      const poses = new Map(decoded.runtime.records.map(record => [record.id, record.position]));
+      const speaker = poses.get(lease.actor);
+      const visible = new Set(decoded.scene.objects.filter(object => object.visible).map(object => object.id));
+      if (!speaker || !visible.has(lease.actor)) throw new HistoryError("说话角色不存在或不可见");
+      // ACT: explicit 12 m proximity hearing; walls and direction are not yet simulated.
+      const audience = Object.keys(point.controls).filter(id => {
+        const position = poses.get(id);
+        return visible.has(id) && position && Math.hypot(position[0] - speaker[0], position[2] - speaker[2]) <= 12;
+      });
+      const result = this.persist(session, branch, point.world, point.controls, "utterance", {
+        actor: lease.actor, source: lease.owner, epoch: lease.epoch, text: input.text.trim(),
+        replyTo: input.replyTo ?? null, hearing: "proximity-12m-no-occlusion", model: input.model ?? null,
+      }, audience);
+      return { ...result, audience };
+    });
+  }
   initialize(sessionId: string, input: any) {
     const snapshot = world(input.world);
     return this.receipt(sessionId, input.requestId, input, () => {

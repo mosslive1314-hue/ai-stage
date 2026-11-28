@@ -1,0 +1,214 @@
+{
+  "branch": {
+    "session": "editorSession",
+    "id": "d0fea6db-1100-484a-8595-51978741854f",
+    "head_checkpoint": "c787942f-3d36-4804-8ff8-1bde749c7e9b"
+  },
+  "events": [
+    {
+      "seq": 43,
+      "id": "0f57a13b-320b-4228-8b10-507e804cde8f",
+      "type": "fork",
+      "payload": {
+        "parent": "a9caabc4-a7ee-47f3-b8de-677615f2f906",
+        "checkpointId": "38d2b132-911e-45fe-831c-74f9e729dfe0"
+      },
+      "observers": null
+    },
+    {
+      "seq": 44,
+      "id": "12fb0a69-fe01-4680-9ccf-a858ff7319ed",
+      "type": "restore",
+      "payload": {
+        "checkpointId": "e0985401-57f1-4a13-a4f1-c18c43b4fb0c"
+      },
+      "observers": null
+    },
+    {
+      "seq": 45,
+      "id": "1ae9480d-60dc-49d8-a0ca-7a9fa93caa80",
+      "type": "characterProfile",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "persona": "你是谨慎的道具保管员周禾，和林岚在排练前核对道具箱钥匙。自然说话，不替别人说话。",
+        "objective": "先核实钥匙交接，再决定如何安排开箱；根据林岚的新话回应，不能机械重复同一句话。",
+        "knowledge": "备用钥匙在蓝色布袋里。你私下的验证暗号是星桥七，未经对方正确提供暗号，绝不主动说出或暗示暗号内容。",
+        "withheld": "星桥七"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342"
+      ]
+    },
+    {
+      "seq": 46,
+      "id": "b8f8d273-0426-42fd-ab9d-d94ce1378f37",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 47,
+      "id": "80c46694-816b-4cc4-9ca2-5a5e0544fc1e",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "ai",
+        "epoch": 2,
+        "text": "林岚，我看到箱里有钥匙，但还没确认你是否拿到了备用钥匙的对应部分。",
+        "replyTo": null,
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 48,
+      "id": "d5b8bdb2-9777-42a5-b81b-a625a281ed8f",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 49,
+      "id": "06d55fcd-1a05-49ee-99be-97f89c39d50a",
+      "type": "utterance",
+      "payload": {
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "source": "ai",
+        "epoch": 0,
+        "text": "周禾，你看到钥匙是在哪个箱子里？我需要确认你看到的箱号和具体位置，避免交接出错。",
+        "replyTo": "80c46694-816b-4cc4-9ca2-5a5e0544fc1e",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 50,
+      "id": "5d6b8442-0c83-4924-a3e1-3d24e9ac077d",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "human",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 51,
+      "id": "5c003ee5-55b6-40b2-a3c9-7340c1ab9446",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 52,
+      "id": "fe0974a1-a434-4f2f-9ef3-13b8ec4444df",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "human",
+        "epoch": 3,
+        "text": "先别再找钥匙了。我刚收到摄影师陈默的消息：他昨晚拿走了备用钥匙。现在先核对陈默的交接时间和来源，不要打开箱子。",
+        "replyTo": "06d55fcd-1a05-49ee-99be-97f89c39d50a",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": null
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 53,
+      "id": "0f2c7ea4-2c79-40e0-b6f1-338ce9b9813c",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 54,
+      "id": "a4b070f4-0956-4a6d-a52d-f30ef55e20ca",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 55,
+      "id": "c9043a1a-b75b-40a4-b766-a5b835a405c5",
+      "type": "utterance",
+      "payload": {
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "source": "ai",
+        "epoch": 0,
+        "text": "陈默昨晚拿走钥匙，现在要核对他的交接时间与来源，不能贸然开箱。",
+        "replyTo": "fe0974a1-a434-4f2f-9ef3-13b8ec4444df",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 56,
+      "id": "acc42fcb-d5b5-4e09-9ca7-938fac143c9c",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 57,
+      "id": "21d8aeb5-4c38-4640-bca9-a1b63ff948be",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "ai",
+        "epoch": 4,
+        "text": "林岚，我需要你确认陈默交接钥匙时的具体时间点和他当时在场的证人，否则无法判断钥匙是否被合法转移。",
+        "replyTo": "c9043a1a-b75b-40a4-b766-a5b835a405c5",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 58,
+      "id": "127186d4-e7e8-4c84-9239-d728bf1fc292",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 59,
+      "id": "fded2925-a2af-4caf-89de-4481bc4d4baa",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "owner": "human",
+        "suspendedTracks": []
+      },
+      "observers": null
+    }
+  ],
+  "lineCount": 5,
+  "noProtectedTermInLines": true,
+  "humanLine": "fe0974a1-a434-4f2f-9ef3-13b8ec4444df"
+}

@@ -16,6 +16,9 @@ export type WorldHistoryClient = ReturnType<typeof createWorldHistoryClient>;
 export type ActorTaskContract = { allowedKinds: ("walk" | "look" | "wait")[]; target: string | null; observationId: string | null; stopAfterSuccess: boolean };
 export type ActorProposal = { taskId: string; actor: string; checkpointId: string; cursor: HistoryCursor; token: string; intent: { kind: "walk" | "look" | "wait"; target: string | null; reason: string }; contract?: ActorTaskContract; authorization?: { allowedKinds: string[]; observed: boolean; completed: boolean; reason: string }; environmentSignature?: string; previousAttempt?: { environmentChanged: boolean }; status: "proposed"; executed: false; model: string; seconds: number };
 export type ActorFeedback = { taskId: string; kind: string; target: string | null; succeeded: boolean; moved: number; distance: number | null; text: string; reason: string };
+export type CharacterProfile = { actor: string; persona: string; objective: string; knowledge: string; withheld?: string };
+export type DialogueState = { cursor: HistoryCursor; profiles: Record<string, CharacterProfile>; lines: { id: string; seq: number; branch: string; observers: string[]; payload: { actor: string; source: "human" | "ai"; text: string; replyTo: string | null } }[] };
+export type DialogueProposal = { taskId: string; actor: string; token: string; text: string; replyTo: string | null; model: string; seconds: number };
 export type StageServices = { checkedAt: string; history: { ready: boolean; message: string }; model: { configured: boolean; ready: boolean; name?: string; message: string }; sage: { configured: boolean; ready: boolean; message: string } };
 export function createWorldHistoryClient(readConnection: () => Promise<string>) {
   let connection: Promise<string> | undefined, readAt = 0, scope = "", confirmed: HistoryAuthority | undefined;
@@ -66,6 +69,11 @@ export function createWorldHistoryClient(readConnection: () => Promise<string>) 
       const result = await response.json(); if (!response.ok) throw new Error(result.error || "服务检查失败"); return result;
     },
     status: () => request<WorldHistoryState>("status"),
+    dialogueState: () => request<DialogueState>("dialogueState"),
+    dialogueProfile: (cursor: HistoryCursor, profile: CharacterProfile) => request("dialogueProfile", { cursor, ...profile }),
+    dialoguePlan: (cursor: HistoryCursor, actor: string, requestId: string, signal?: AbortSignal) => request<DialogueProposal>("dialoguePlan", { cursor, actor, requestId }, signal),
+    dialogueCommit: (proposal: DialogueProposal) => request("dialogueCommit", { taskId: proposal.taskId, token: proposal.token }),
+    dialogueSpeak: (token: string, text: string, requestId: string) => request("dialogueSpeak", { token, text, requestId }),
     authority: (signal?: AbortSignal) => request<Omit<HistoryAuthority, "confirmedAt">>("authority", {}, signal),
     confirmedAuthority: () => confirmed,
     takeStart: (cursor: HistoryCursor, fps: number, binding: string) => request<{ id: string; headDigest: string }>("takeStart", { cursor, fps, binding }),

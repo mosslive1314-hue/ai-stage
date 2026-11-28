@@ -5,6 +5,7 @@ import { HistoryStore, HistoryError } from "./historyStore";
 import { TakeStore } from "./takeStore";
 import { FilmJobs } from "./filmJobs";
 import { ActorPlanner } from "./actorPlanner";
+import { DialoguePlanner } from "./dialoguePlanner";
 import { SageDelegation } from "./sageDelegation";
 import { readWorldSnapshot } from "../vendor/Toonflow-app-master/packages/nodes/trumanMap/src/worldSnapshot";
 import { readServiceStatus } from "./serviceStatus";
@@ -18,6 +19,7 @@ let store: HistoryStore;
 let takes: TakeStore;
 let films: FilmJobs;
 let actors: ActorPlanner;
+let dialogue: DialoguePlanner;
 let sage: SageDelegation;
 const origins = new Set(["http://127.0.0.1:5300", "http://127.0.0.1:5198"]);
 const server = Bun.serve({
@@ -60,6 +62,11 @@ const server = Bun.serve({
         case "lease": result = store.lease(session, input); break;
         case "validateLease": result = store.validateLease(session, input.token); break;
         case "actorPlan": result = await actors.plan(session, input); break;
+        case "dialogueState": result = dialogue.state(session); break;
+        case "dialogueProfile": result = store.characterProfile(session, input); break;
+        case "dialoguePlan": result = await dialogue.plan(session, input); break;
+        case "dialogueCommit": result = await dialogue.commit(session, input); break;
+        case "dialogueSpeak": result = await dialogue.speak(session, input); break;
         case "sagePlan": result = await sage.plan(session, input); break;
         case "sageResult": result = await sage.result(session, input.taskRequestId); break;
         case "sageCancel": result = sage.cancel(session, input.taskRequestId); break;
@@ -89,6 +96,7 @@ const server = Bun.serve({
 // Acquire the listening port before touching authority generations or recording state.
 store = new HistoryStore(resolve(directory, "history.sqlite"));
 actors = new ActorPlanner(store, resolve(directory, "reasonerConnection.json"));
+dialogue = new DialoguePlanner(store, resolve(directory, "reasonerConnection.json"));
 sage = new SageDelegation(store, actors, resolve(directory, "sageConnection.json"));
 takes = new TakeStore(store);
 films = new FilmJobs(store, takes);

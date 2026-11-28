@@ -1,0 +1,137 @@
+{
+  "branch": {
+    "session": "editorSession",
+    "id": "b003eb68-20ca-444f-b005-e72fd7d904a7",
+    "head_checkpoint": "6dbb3c6e-9ce4-49bd-b37f-2e2241cc6689"
+  },
+  "events": [
+    {
+      "seq": 50,
+      "id": "984ab51e-4d28-4211-a15f-b506de83d916",
+      "type": "fork",
+      "payload": {
+        "parent": "d0fea6db-1100-484a-8595-51978741854f",
+        "checkpointId": "56e564a3-a6a2-4e79-a304-181440e860d0"
+      },
+      "observers": null
+    },
+    {
+      "seq": 51,
+      "id": "6d269807-bd91-48ca-b279-46a0abdb8bb2",
+      "type": "restore",
+      "payload": {
+        "checkpointId": "ebf96926-a10d-4cd2-9d20-ec519e198eca"
+      },
+      "observers": null
+    },
+    {
+      "seq": 52,
+      "id": "72e2805e-56ea-4eda-b842-0f559735fcaa",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "human",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 53,
+      "id": "aebecbb4-b5a3-4136-a58a-5273d46c31ac",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 54,
+      "id": "7ae742de-b1de-46c9-8a02-0d8dad450d1d",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "human",
+        "epoch": 3,
+        "text": "我先不交钥匙，也不打开箱子。我们当面把你看到钥匙的位置和备用钥匙的外观说清楚，再决定是否交接。",
+        "replyTo": "06d55fcd-1a05-49ee-99be-97f89c39d50a",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": null
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 55,
+      "id": "30e97bc5-2f44-407d-9255-9c713ae7eecc",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 56,
+      "id": "e6a731b9-c2c1-421a-ae4b-536505cf7055",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 57,
+      "id": "d4f80cf8-2098-4f7f-946a-849f1051b67c",
+      "type": "utterance",
+      "payload": {
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "source": "ai",
+        "epoch": 0,
+        "text": "周禾，你提到不交钥匙也不开箱，那我们当面确认的钥匙位置和外观，是针对哪个箱子的？",
+        "replyTo": "7ae742de-b1de-46c9-8a02-0d8dad450d1d",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 58,
+      "id": "0f9c7cfa-94e8-4c4b-82b2-45e4cb843529",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 59,
+      "id": "150352a8-8592-41d5-8031-69c26e3bd1d0",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "ai",
+        "epoch": 4,
+        "text": "林岚，我们先确认你看到的钥匙在哪个箱子里，以及它的具体位置和外观特征，我再判断是否需要交接。",
+        "replyTo": "d4f80cf8-2098-4f7f-946a-849f1051b67c",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 60,
+      "id": "488db58e-19bd-4f64-bcaf-28db2dce8614",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    }
+  ],
+  "noPhotographerPremise": true,
+  "noProtectedTerm": true,
+  "humanReplyReferenced": true
+}

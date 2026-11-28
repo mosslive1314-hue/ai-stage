@@ -1,0 +1,127 @@
+{
+  "branch": {
+    "session": "editorSession",
+    "id": "8a6f9aef-2bc2-4c3b-b918-636a7b618250"
+  },
+  "events": [
+    {
+      "seq": 50,
+      "id": "efb12f14-1be6-4039-92da-acb7f5e7d041",
+      "type": "fork",
+      "payload": {
+        "parent": "d0fea6db-1100-484a-8595-51978741854f",
+        "checkpointId": "56e564a3-a6a2-4e79-a304-181440e860d0"
+      },
+      "observers": null
+    },
+    {
+      "seq": 51,
+      "id": "3505fa17-7387-4ff3-80bc-a7c37d3526ab",
+      "type": "restore",
+      "payload": {
+        "checkpointId": "dec2a3ec-4aad-400c-8d10-c0ab8fa9afb5"
+      },
+      "observers": null
+    },
+    {
+      "seq": 52,
+      "id": "b916d352-3044-43fe-85b6-040e17c1f332",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "human",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 53,
+      "id": "03a7d668-6374-41a3-8964-6ebaf017c18b",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 54,
+      "id": "1782abec-fd22-4e20-b695-13df7428d01e",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "human",
+        "epoch": 3,
+        "text": "我先不交钥匙，也不打开箱子。我们当面把你看到钥匙的位置和备用钥匙的外观说清楚，再决定是否交接。",
+        "replyTo": "06d55fcd-1a05-49ee-99be-97f89c39d50a",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": null
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 55,
+      "id": "10f96076-3265-4dfc-969c-2881c5d0d3ac",
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "suspendedTracks": []
+      },
+      "observers": null
+    },
+    {
+      "seq": 56,
+      "id": "e795f438-1436-41b7-9bc3-1d6e24d1354c",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 57,
+      "id": "c180828f-87fa-4132-8c68-c520f25b2d3b",
+      "type": "utterance",
+      "payload": {
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "source": "ai",
+        "epoch": 0,
+        "text": "周禾，你提到不交钥匙也不开箱，那我们当面确认钥匙位置和外观后，再决定下一步。你看到的箱号和具体位置是？",
+        "replyTo": "1782abec-fd22-4e20-b695-13df7428d01e",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    },
+    {
+      "seq": 58,
+      "id": "e857bf17-7f56-4730-b961-a6063653a7d4",
+      "type": "checkpoint",
+      "payload": {},
+      "observers": null
+    },
+    {
+      "seq": 59,
+      "id": "bfcea93d-2d64-4f28-88fa-ebdffb470c1a",
+      "type": "utterance",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "source": "ai",
+        "epoch": 4,
+        "text": "林岚，我看到的箱号是三号箱，靠左第二个格子。你那边看到的位置和外观对得上吗？",
+        "replyTo": "c180828f-87fa-4132-8c68-c520f25b2d3b",
+        "hearing": "proximity-12m-no-occlusion",
+        "model": "ai-stage-reasoner"
+      },
+      "observers": [
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+      ]
+    }
+  ],
+  "failure": "Invented Chinese-numbered box and slot; numeric guard expanded before revalidation."
+}

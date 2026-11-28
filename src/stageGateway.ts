@@ -87,7 +87,7 @@ export function registerStageGateway(app: { post(path: string, handler: (req: Ga
     const body = req.body, file = await scene(req, { directory: body.projectDirectory, nodeId: body.projectNodeId });
     const binding = bindings.find(item => item.sessionId === body.sessionId && equalPath(item.scene, file.path) && item.nodeId === file.nodeId && item.ownerId === owner(req));
     if (!binding) throw fail("此历史会话不属于当前片场，请重新建立连接", 403);
-    if (!operations.has(body.op)) throw fail("不支持的片场操作");
+    if (!operations.has(body.op) && !["dialogueState", "dialogueProfile", "dialoguePlan", "dialogueCommit", "dialogueSpeak"].includes(body.op)) throw fail("不支持的片场操作");
     if (body.op === "filmStart") {
       if (typeof body.directory !== "string") throw fail("影片目录无效");
       const output = await options.resolveFile(req, body.directory, "manifest.json");

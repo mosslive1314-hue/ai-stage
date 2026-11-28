@@ -1,0 +1,29 @@
+{
+  "seq": 61,
+  "feedback": {
+    "taskId": "90d04059-9963-4bbe-af6c-cd06fb8ecff0",
+    "kind": "wait",
+    "target": null,
+    "succeeded": true,
+    "moved": 2.423651445728339e-16,
+    "distance": null,
+    "currentGoalDistance": null,
+    "targetDistance": null,
+    "targetDrift": null,
+    "targetBefore": null,
+    "targetAfter": null,
+    "facingError": null,
+    "before": [
+      -1.1299999999999994,
+      0.3581000166893005,
+      -0.07000000000000044
+    ],
+    "after": [
+      -1.1299999999999992,
+      0.35810001668930047,
+      -0.07000000000000053
+    ],
+    "text": "行动wait：完成；实际移动 0.000 米。",
+    "reason": "runtime-measurement"
+  }
+}

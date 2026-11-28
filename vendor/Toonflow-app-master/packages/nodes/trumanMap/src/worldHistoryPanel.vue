@@ -5,6 +5,7 @@
     <p v-if="!state && missingSession && view">首次使用此片场，请保存首个检查点。它会建立独立历史，不读取其他项目的分支或观察。</p>
     <div v-if="view !== 'actor' || !state" class="historyActions"><button v-if="state || missingSession" type="button" :disabled="working || disabled" @click="save">{{ state ? '保存检查点' : '保存首个检查点' }}</button><button type="button" :disabled="working" @click="refresh">刷新历史</button></div>
     <template v-if="state">
+      <actorDialoguePanel v-if="view !== 'history'" :client="client" :state="state" :actors="actors" :selectedActor="actorId" :disabled="disabled || working || planning || executing || autoState.running" :begin="begin" :finish="finish" :capture="capture" :transfer="transfer" :refresh="refresh" />
       <p>当前：{{ branchName(state.cursor.branch) }} · 版本 {{ state.cursor.revision }} · 任务代次 {{ state.cursor.generation }}</p>
       <button v-if="state.pending" type="button" :disabled="working || disabled" @click="cancelRestore">取消未完成的恢复</button>
       <template v-if="view !== 'actor'">
@@ -61,6 +62,7 @@ import type { ActorFeedback, ActorProposal, ActorTaskContract, WorldHistoryClien
 import actorTaskPermit from "./actorTaskPermit.vue";
 import actorVoiceInput from "./actorVoiceInput.vue";
 import stageServiceStatus from "./stageServiceStatus.vue";
+import actorDialoguePanel from "./actorDialoguePanel.vue";
 import type { VoiceAudio, TakeRecordingClock } from "./worldVoice";
 import type { WorldSnapshot } from "./worldSnapshot";
 import type { ActorSessionState, ActorSessionTask } from "./worldActorSession";

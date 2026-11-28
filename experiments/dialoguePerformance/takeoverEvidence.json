@@ -1,0 +1,13 @@
+{
+  "requestId": "23939410-8447-46ec-949d-120daec33b13",
+  "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+  "cursor": {
+    "generation": 48,
+    "branch": "d0fea6db-1100-484a-8595-51978741854f",
+    "revision": 16
+  },
+  "status": 409,
+  "body": {
+    "error": "历史状态已变化，请刷新后重试"
+  }
+}

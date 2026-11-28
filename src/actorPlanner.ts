@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { requestActorModel } from "./actorModel";
 import { createHash } from "node:crypto";
 import { HistoryError, HistoryStore } from "./historyStore";
 import { readWorldSnapshot, canonicalSnapshotJson } from "../vendor/Toonflow-app-master/packages/nodes/trumanMap/src/worldSnapshot";
@@ -125,17 +125,13 @@ export class ActorPlanner {
       previousAttempt = { kind: execution.kind, target: execution.target, feedback: result.feedback.text, environmentChanged: execution.environmentSignature !== environmentSignature };
     }
     // Do not expose other actors' command payloads or editor/host instructions as NPC memory.
-    const observations = history.events.filter(event => event.type === "observation" || event.type === "command" && event.payload.actor === actor.id && event.payload.action?.type === "actorResult")
+    const observations = history.events.filter(event => event.type === "observation" || event.type === "utterance" || event.type === "command" && event.payload.actor === actor.id && event.payload.action?.type === "actorResult")
       .slice(-8).map(event => {
         if (event.type === "observation") return { seq: event.seq, text: String(event.payload.text).slice(0, 200) };
+        if (event.type === "utterance") return { seq: event.seq, speaker: event.payload.actor, text: String(event.payload.text).slice(0, 200), type: "heard-claim-not-world-fact" };
         const feedback = event.payload.action.feedback;
         return { seq: event.seq, text: String(feedback.text).slice(0, 200), action: { kind: feedback.kind, target: feedback.target, succeeded: feedback.succeeded } };
       });
-    let config: { url: string; token: string; model: string };
-    try { config = JSON.parse(readFileSync(this.configPath, "utf8")); }
-    catch { throw new HistoryError("尚未配置本机私有角色模型连接", 503); }
-    const url = new URL(config.url);
-    if (url.protocol !== "http:" || url.hostname !== "127.0.0.1" || url.username || url.password || url.search || url.hash || !config.token || typeof config.model !== "string") throw new HistoryError("角色模型连接配置无效", 503);
     const targetIds = nearby.map(object => object.id);
     const authorization = input.contract ? this.authorize(sessionId, input.actor, checkpoint.id, input.contract) : undefined;
     if (authorization?.target && !targetIds.includes(authorization.target)) throw new HistoryError("许可目标不在角色当前感知范围内", 400);
@@ -152,31 +148,9 @@ export class ActorPlanner {
       { role: "system", content: "previousAttempt.environmentChanged 是程序根据前次失败和当前附近几何计算的；为 true 时可以根据新现场重新尝试，未变化时不要重复相同的失败行动。" },
       { role: "user", content: JSON.stringify({ objective: input.objective, authorization, previousAttempt, actor: { id: actor.id, name: actor.name, position }, nearby, observations, observationMode: "proximity-12m-no-occlusion", historyTruncated: history.nextAfter < history.throughSeq }) },
     ];
-    let response: Response;
-    let stage = "分词";
-    // The private SSH/vLLM HTTP connection can expire while an actor is moving.
-    // Close each request explicitly instead of reusing an idle connection at the next turn.
-    const headers = { authorization: `Bearer ${config.token}`, "content-type": "application/json", connection: "close" };
-    try {
-      const counted = await fetch(url.origin + "/tokenize", { method: "POST", headers, signal: AbortSignal.timeout(10000), body: JSON.stringify({ model: config.model, messages, add_generation_prompt: true }) });
-      if (!counted.ok) throw new HistoryError("角色模型分词服务不可用", 502);
-      const budget = await counted.json() as { count: number; max_model_len: number };
-      if (!Number.isSafeInteger(budget.count) || budget.count < 0 || !Number.isSafeInteger(budget.max_model_len)) throw new HistoryError("角色模型上下文预算无效", 502);
-      if (budget.count + 512 > budget.max_model_len) throw new HistoryError("角色观察超出模型上下文，请缩短目标或观察记录", 413);
-      this.store.validateLease(sessionId, token);
-      stage = "推理";
-      response = await fetch(url.href.replace(/\/$/, "") + "/chat/completions", {
-        method: "POST", headers, signal: AbortSignal.timeout(90000),
-        body: JSON.stringify({ model: config.model, max_tokens: 512, temperature: 0, chat_template_kwargs: { thinking: false },
-          messages, response_format: { type: "json_schema", json_schema: { name: "actor_intent", strict: true, schema } } }),
-      });
-    } catch (error) { if (error instanceof HistoryError) throw error; throw new HistoryError(`角色模型${stage}连接失败或超时`, 502); }
-    this.store.validateLease(sessionId, token); // Reject late inference after takeover, restore, branch change or restart.
-    if (!response.ok) throw new HistoryError(`角色模型请求失败（HTTP ${response.status}）`, 502);
-    const result = await response.json() as any, choice = result.choices?.[0];
-    let intent: any;
-    try { intent = JSON.parse(choice?.message?.content); } catch { throw new HistoryError("角色模型没有返回完整行动 JSON", 502); }
-    if (choice.finish_reason !== "stop" || result.model !== config.model || !intent || Object.keys(intent).sort().join(",") !== "kind,reason,target" || !["walk", "look", "wait"].includes(intent.kind) || typeof intent.reason !== "string" || !intent.reason.trim() || intent.reason.length > 240 || (intent.kind === "wait" ? intent.target !== null : !targetIds.includes(intent.target))) throw new HistoryError("角色模型提出了不合法的行动", 502);
+    const result = await requestActorModel(this.configPath, messages, schema, () => this.store.validateLease(sessionId, token));
+    const intent = result.value;
+    if (!intent || Object.keys(intent).sort().join(",") !== "kind,reason,target" || !["walk", "look", "wait"].includes(intent.kind) || typeof intent.reason !== "string" || !intent.reason.trim() || intent.reason.length > 240 || (intent.kind === "wait" ? intent.target !== null : !targetIds.includes(intent.target))) throw new HistoryError("角色模型提出了不合法的行动", 502);
     if (!allowedKinds.includes(intent.kind) || intent.kind !== "wait" && !allowedTargets.includes(intent.target)) throw new HistoryError("模型行动超出程序核验的许可范围，拒绝派发", 502);
     this.store.validateLease(sessionId, token);
     return { taskId: input.requestId, actor: input.actor, checkpointId: checkpoint.id, cursor: input.cursor, token, intent, contract: input.contract, authorization, environmentSignature, previousAttempt, status: "proposed", executed: false, model: result.model, seconds: (performance.now() - started) / 1000 };
