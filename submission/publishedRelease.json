@@ -1,0 +1,38 @@
+{
+  "release": "https://github.com/mosslive1314-hue/ai-stage/releases/tag/v0.1.0-preview",
+  "tag": "v0.1.0-preview",
+  "prerelease": true,
+  "draft": false,
+  "assets": [
+    {
+      "name": "aiStageDemo.mp4",
+      "bytes": 2619449,
+      "url": "https://github.com/mosslive1314-hue/ai-stage/releases/download/v0.1.0-preview/aiStageDemo.mp4",
+      "digestMatches": true,
+      "state": "uploaded"
+    },
+    {
+      "name": "aiStageSource-v0.1.0-preview.zip",
+      "bytes": 26475600,
+      "url": "https://github.com/mosslive1314-hue/ai-stage/releases/download/v0.1.0-preview/aiStageSource-v0.1.0-preview.zip",
+      "digestMatches": true,
+      "state": "uploaded"
+    },
+    {
+      "name": "demoTake.mp4",
+      "bytes": 171983,
+      "url": "https://github.com/mosslive1314-hue/ai-stage/releases/download/v0.1.0-preview/demoTake.mp4",
+      "digestMatches": true,
+      "state": "uploaded"
+    }
+  ],
+  "date": "2026-11-28",
+  "repository": "https://github.com/mosslive1314-hue/ai-stage",
+  "license": "MIT for AI Stage additions; third-party licenses retained",
+  "versionCommit": "3bc44cedea6d67e7879b25716e060f0782ccb135",
+  "anonymousSourceAndVideoDownloadsVerified": true,
+  "demoSeconds": 186.08,
+  "sourceFiles": 2918,
+  "cleanDgxReproductionVerified": false,
+  "competitionSubmitted": false
+}
