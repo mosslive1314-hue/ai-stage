@@ -1,0 +1,23 @@
+{
+  "verifiedAt": "2026-11-28T13:26:02.658Z",
+  "anonymousBefore": true,
+  "oneClickUser": "stageReviewer",
+  "existingPersonalSessionPreserved": true,
+  "permissions": [
+    {
+      "path": "/api/workspaces/list",
+      "status": 200
+    },
+    {
+      "path": "/api/workspaces/list",
+      "status": 403
+    },
+    {
+      "path": "/api/multiTenant/state",
+      "status": 403
+    }
+  ],
+  "sharedDemo": true,
+  "sceneLoaded": true,
+  "canvasCount": 1
+}

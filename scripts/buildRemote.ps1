@@ -16,6 +16,9 @@ try {
 Copy-Item -LiteralPath (Join-Path $stageRoot 'build/session/server.js') -Destination (Join-Path $output 'server/history.js') -Force
 Copy-Item -LiteralPath (Join-Path $stageRoot 'deploy/spark/renderFilm.mjs') -Destination (Join-Path $output 'server/renderFilm.mjs') -Force
 Copy-Item -LiteralPath (Join-Path $stageRoot 'deploy/spark/runWeb.sh') -Destination (Join-Path $output 'runWeb.sh') -Force
+foreach($entryFile in @('experienceEntry.html','installExperience.py')) {
+ Copy-Item -LiteralPath (Join-Path $stageRoot "deploy/spark/$entryFile") -Destination (Join-Path $output $entryFile) -Force
+}
 New-Item -ItemType Directory -Force (Join-Path $output 'bridges') | Out-Null
 foreach($file in @('worldBridge.py','nodeBridge.py','startNodeSage.sh','installFilm.sh')) {
  Copy-Item -LiteralPath (Join-Path $stageRoot "deploy/spark/$file") -Destination (Join-Path $output "bridges/$file") -Force

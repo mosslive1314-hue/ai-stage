@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="origin">
+  <title>AI Stage · 互动叙事工作台</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#202638;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}header{padding:26px 6vw;font-weight:800;letter-spacing:.08em}main{max-width:1040px;margin:5vh auto;padding:24px;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}h1{font-size:clamp(32px,4vw,48px);line-height:1.35;margin:14px 0 22px;letter-spacing:-.04em}p{color:#5c667d}.eyebrow{color:#4868d8;font-size:13px;letter-spacing:.12em;font-weight:700}.steps{padding-left:22px;color:#49546b}.card{background:white;border:1px solid #e1e5f0;border-radius:20px;padding:32px;box-shadow:0 16px 48px #26385c0b}h2{margin:0 0 8px;font-size:24px}button,.loginLink{display:block;width:100%;border-radius:10px;padding:13px 16px;font:inherit;text-align:center;cursor:pointer}button{background:#3e64df;color:white;border:0;font-weight:650;margin:22px 0 10px}button:disabled{opacity:.6;cursor:wait}.loginLink{color:#3e64df;background:white;border:1px solid #dce2f2;text-decoration:none}.note{font-size:13px;margin:18px 0 0}.error{color:#b42318;white-space:pre-wrap}.links{font-size:14px;margin-top:30px;display:flex;gap:24px}.links a{color:#4868d8}footer{padding:24px;text-align:center;color:#778196;font-size:13px}@media(max-width:700px){main{grid-template-columns:1fr;gap:24px;margin:0 auto}.card{padding:24px}h1{font-size:34px}}
+  </style>
+</head>
+<body data-ai-stage-experience="1">
+  <header>AI STAGE <span style="font-weight:400;letter-spacing:0;font-size:13px;color:#778196">互动叙事工作台</span></header>
+  <main>
+    <section>
+      <div class="eyebrow">一个世界，多种可能</div>
+      <h1>让角色行动，<br>由你掌握故事走向。</h1>
+      <p>在同一个三维片场中，体验 AI 行动、真人接管、历史分支与录制成片。</p>
+      <ol class="steps"><li>打开示例片场 <strong>reviewStage</strong></li><li>选择角色，体验接管与交还控制权</li><li>保存检查点、录制 Take，回看并输出 MP4</li></ol>
+      <div class="links"><a href="https://modelscope.cn/posts/439124" target="_blank" rel="noopener">创作手记与演示</a><a href="https://github.com/mosslive1314-hue/ai-stage" target="_blank" rel="noopener">公开源码</a></div>
+    </section>
+    <section class="card" aria-labelledby="entryTitle">
+      <h2 id="entryTitle">进入示例片场</h2>
+      <p>无需注册，无需填写账号密码。</p>
+      <button id="experienceButton" type="button">一键进入体验</button>
+      <a class="loginLink" href="/workbench.html#/stage">已有个人账号，前往登录</a>
+      <p class="note">这是共享体验空间，其他访客可能同时使用；修改和录制会保留并被后续访客看到。请勿上传私人素材。体验空间与创作者原项目隔离。</p>
+      <p class="note">当前为白模预览版，提供有限动作与成片流程。首次加载或生成影片需要等待；实时语音尚未开放。</p>
+      <p id="entryStatus" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>AI Stage · 从角色行动到可回看的表演</footer>
+  <script>
+    // The installer supplies only the deliberately public demo account.
+    const experienceAccount = __AI_STAGE_EXPERIENCE_ACCOUNT__;
+    const button = document.getElementById('experienceButton');
+    const status = document.getElementById('entryStatus');
+    const workbenchUrl = '/workbench.html' + location.search + '#/stage';
+    document.querySelector('.loginLink').href = workbenchUrl;
+    async function request(path, options = {}) {
+      const response = await fetch(path, { credentials: 'same-origin', cache: 'no-store', ...options,
+        headers: { ...options.headers, 'x-toonflow-workspace': '1' } });
+      const result = await response.json();
+      if (!response.ok || result.code !== 200) throw new Error(result.message || '服务暂时不可用，请稍后再试');
+      return result.data;
+    }
+    button.addEventListener('click', async () => {
+      button.disabled = true; status.className = ''; status.textContent = '正在连接体验片场…';
+      try {
+        // Preserve any existing personal login instead of replacing its session.
+        const session = await request('/api/multiTenant/user/session');
+        if (!session.user) await request('/api/multiTenant/user/login', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(experienceAccount)
+        });
+        const confirmed = await request('/api/multiTenant/user/session');
+        if (!confirmed.user) throw new Error('浏览器未保留登录状态。请允许此页面的 Cookie，或在新标签页打开体验页面后重试。');
+        location.assign(workbenchUrl);
+      } catch (error) {
+        status.className = 'error'; status.textContent = error.message || '连接失败，请稍后再试'; button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
