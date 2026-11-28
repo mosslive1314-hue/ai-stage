@@ -1,0 +1,73 @@
+{
+  "started": "2026-11-26T16:10:31.316Z",
+  "responses": [
+    {
+      "op": "sagePlan",
+      "status": 200,
+      "at": "2026-11-26T16:10:51.076Z",
+      "result": {
+        "taskId": "ecbdf22f-e802-445d-a22a-01bca41c6743",
+        "cursor": {
+          "generation": 21,
+          "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+          "revision": 11
+        },
+        "intent": {
+          "kind": "look",
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "reason": "目标是原地看向后墙，后墙的ID为'0127180d-f4fb-4335-bc6d-02d3c310aa40'，符合'不走动'的要求，因此选择look并指向后墙。"
+        }
+      }
+    },
+    {
+      "op": "sageCancel",
+      "status": 200,
+      "at": "2026-11-26T16:10:51.085Z",
+      "result": {
+        "cancelled": true
+      }
+    }
+  ],
+  "takeoverTriggered": true,
+  "oldLease": {
+    "status": 409,
+    "value": {
+      "error": "历史状态已变化，请刷新后重试"
+    }
+  },
+  "oldSageResult": {
+    "status": 409,
+    "value": {
+      "error": "Sage 委托的现场或控制权已失效"
+    }
+  },
+  "cursorBefore": {
+    "generation": 21,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 12
+  },
+  "cursorAfter": {
+    "generation": 21,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 12
+  },
+  "control": {
+    "owner": "human",
+    "epoch": 1,
+    "suspendedTracks": []
+  },
+  "eventsAfterLastAction": [
+    {
+      "seq": 40,
+      "type": "checkpoint"
+    },
+    {
+      "seq": 41,
+      "type": "transfer"
+    }
+  ],
+  "noExecutionDispatched": true,
+  "originalMainHead": 4,
+  "method": "Real UI takeover triggered after real Sage/Qwen proposal response and before executor receives it; no fabricated world pose or model result",
+  "privateProbeStateRemoved": true
+}

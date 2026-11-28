@@ -1,0 +1,57 @@
+{
+  "anonymous": 401,
+  "registrationDisabled": 403,
+  "users": [
+    {
+      "id": "445c03c5-1262-4f98-867d-019534be4c5b",
+      "userName": "stageOwner",
+      "role": "user"
+    },
+    {
+      "id": "7130898d-a5e8-41f0-814f-d75ec478a725",
+      "userName": "stageIsolation",
+      "role": "user"
+    }
+  ],
+  "roots": [
+    {
+      "status": 200,
+      "root": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/445c03c5-1262-4f98-867d-019534be4c5b"
+    },
+    {
+      "status": 200,
+      "root": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/7130898d-a5e8-41f0-814f-d75ec478a725"
+    }
+  ],
+  "directory": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/445c03c5-1262-4f98-867d-019534be4c5b/nodeStage",
+  "nodeId": "ffc18dd8-54d8-4543-9375-8235a65980c5",
+  "setup": {
+    "connected": true,
+    "legacy": false,
+    "sessionId": "stage_968d2342-cf5e-4513-892f-102d240f9cf7",
+    "message": "已建立此片场的独立连接；首次使用请保存一个检查点"
+  },
+  "setupStatus": 200,
+  "crossAccountSetup": 403,
+  "management": 403,
+  "services": {
+    "checkedAt": "2026-11-27T11:02:50.515Z",
+    "history": {
+      "ready": true,
+      "message": "历史与 Take 服务已连接"
+    },
+    "model": {
+      "configured": true,
+      "ready": true,
+      "name": "ai-stage-reasoner",
+      "message": "模型接口可达，已发现指定模型"
+    },
+    "sage": {
+      "configured": false,
+      "ready": false,
+      "message": "尚未配置 Sage 服务"
+    },
+    "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+  },
+  "servicesStatus": 200
+}

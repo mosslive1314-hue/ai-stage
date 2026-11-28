@@ -1,0 +1,25 @@
+{
+  "sessionId": "scale-797db12c-7a71-4fe1-9f82-63c37376a742",
+  "takeId": "6175aefe-f3b4-4969-96ed-8c2134339f23",
+  "objects": 110,
+  "startedAt": "2026-11-26T05:42:03.612Z",
+  "maxBuffered": 19,
+  "maxGapMs": 3119.5,
+  "elapsedMs": 60218.60000014305,
+  "stopped": {
+    "result": {
+      "id": "6175aefe-f3b4-4969-96ed-8c2134339f23",
+      "status": "complete",
+      "frames": 320
+    },
+    "id": "6175aefe-f3b4-4969-96ed-8c2134339f23",
+    "sampledFrames": 320,
+    "committedFrames": 320,
+    "uncommittedFrames": 0,
+    "error": ""
+  },
+  "chunkBytes": 97757,
+  "segments": 16,
+  "hashChecks": 4,
+  "cachedSegments": 2
+}

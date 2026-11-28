@@ -1,0 +1,186 @@
+{
+  "cursor": {
+    "generation": 13,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 2
+  },
+  "activeBranch": {
+    "id": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "name": "连续决策恢复隔离验收",
+    "parent": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+    "fork_seq": 29,
+    "head_seq": 31,
+    "revision": 2,
+    "head_checkpoint": "afee6bbe-240e-42ef-be55-dac5b6e8b407"
+  },
+  "baselineCheckpoint": "9d7a2ce7-0437-4107-bbb2-3ba63524af96",
+  "oldBranchHasFutureMarker": true,
+  "newBranchHasFutureMarker": false,
+  "newActorAHasInheritedKey": true,
+  "newActorBHasPrivateKey": false,
+  "restoreWorldDigestMatchesBaseline": true,
+  "controlsRestored": true,
+  "events": [
+    {
+      "branch": "main",
+      "seq": 0,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "main",
+      "seq": 1,
+      "type": "observation"
+    },
+    {
+      "branch": "main",
+      "seq": 2,
+      "type": "transfer"
+    },
+    {
+      "branch": "main",
+      "seq": 3,
+      "type": "restore"
+    },
+    {
+      "branch": "main",
+      "seq": 4,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 5,
+      "type": "fork"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 6,
+      "type": "restore"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 7,
+      "type": "transfer"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 8,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 9,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 10,
+      "type": "transfer"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 11,
+      "type": "transfer"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 12,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 13,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 14,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 15,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 16,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 17,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 18,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 19,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 20,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 21,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 22,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 23,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 24,
+      "type": "command"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 25,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 26,
+      "type": "transfer"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 27,
+      "type": "checkpoint"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 28,
+      "type": "transfer"
+    },
+    {
+      "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+      "seq": 29,
+      "type": "transfer"
+    },
+    {
+      "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+      "seq": 30,
+      "type": "fork"
+    },
+    {
+      "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+      "seq": 31,
+      "type": "restore"
+    }
+  ],
+  "restoredViewportMaxPositionError": 0
+}

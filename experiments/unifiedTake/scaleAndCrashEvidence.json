@@ -1,0 +1,54 @@
+{
+  "sessionId": "scale-2ae04a50-6360-4948-a651-1fa183fe6c46",
+  "takeId": "9589437d-0429-4b49-9258-41471b2e5f5a",
+  "objects": 110,
+  "startedAt": "2026-11-26T05:35:07.381Z",
+  "maxBuffered": 19,
+  "maxGapMs": 9789.400000095367,
+  "elapsedMs": 60170.09999990463,
+  "stopped": {
+    "result": {
+      "id": "9589437d-0429-4b49-9258-41471b2e5f5a",
+      "status": "complete",
+      "frames": 224
+    },
+    "id": "9589437d-0429-4b49-9258-41471b2e5f5a",
+    "sampledFrames": 224,
+    "committedFrames": 224,
+    "uncommittedFrames": 0,
+    "error": ""
+  },
+  "chunkBytes": 71793,
+  "segments": 12,
+  "hashChecks": 3,
+  "cachedSegments": 2,
+  "crashTakeId": "e1aeb807-bdb7-41dc-8f32-3e6dd2f7ee8d",
+  "beforeCrash": {
+    "id": "e1aeb807-bdb7-41dc-8f32-3e6dd2f7ee8d",
+    "sampledFrames": 35,
+    "committedFrames": 20,
+    "bufferedFrames": 15,
+    "segments": 1,
+    "lastTimeUs": 3400000,
+    "closed": false
+  },
+  "readyForCrash": true,
+  "crash": {
+    "fenced": true,
+    "stopped": {
+      "result": {
+        "id": "e1aeb807-bdb7-41dc-8f32-3e6dd2f7ee8d",
+        "status": "interrupted",
+        "frames": 20
+      },
+      "id": "e1aeb807-bdb7-41dc-8f32-3e6dd2f7ee8d",
+      "sampledFrames": 35,
+      "committedFrames": 20,
+      "uncommittedFrames": 15,
+      "error": "录制分支或任务代次已变化，请结束当前 Take"
+    },
+    "recoveredFrames": 20,
+    "lastIndex": 19,
+    "status": "interrupted"
+  }
+}

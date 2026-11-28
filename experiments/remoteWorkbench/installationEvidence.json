@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27",
+  "stage": "private-dgx-authenticated-workbench",
+  "rootTypecheck": true,
+  "serverTypecheck": true,
+  "webTypecheck": true,
+  "nodeTypecheck": true,
+  "sessionBuild": true,
+  "remoteBundleBuild": true,
+  "nodeBuild": true,
+  "webBuild": true,
+  "releaseFilesSha256": {
+    "server/configureWeb.js": "c79d787b2662f9dee2c3e19141708361948b64c699150e903241aa5c85a49abd",
+    "server/startWeb.js": "a342d3e64da7601900d3e19b25e4ed23a98efa223cbf7ebb8eb5ce8d87c30f1a",
+    "server/modelBridge.js": "76affa4515f9fa95a1a3f22d9801dbb0a1bdc63c52b9ca555668e9dcc7bfb149",
+    "server/history.js": "d71614dd54a615582de2bc34d09fef0b4cb944e6e1f3c4cedb0fbdfada477088",
+    "runWeb.sh": "39484ddf461fe3aa71f6767f2c0a79f5b9db8fd75161279f0232271aef33d6f1",
+    "nodes/trumanMap.umd.js": "219c5f56f504280844270398b2b23d36fe1020092a38f310ff11f3253a13368d"
+  },
+  "remoteInstalledNodeMatches": true,
+  "nodeRuntime": {
+    "officialBinarySha256": "efa9813da5ed72423bf847f916e8d2c47c0d776add972354026a75e10da9aa21",
+    "bun": "1.4.3",
+    "platform": "linux-arm64"
+  },
+  "loopbackListeners": [
+    10888,
+    5311,
+    15320
+  ],
+  "publicListenerAdded": false,
+  "sqlAuthenticationVerified": true,
+  "accountWorkspaceIsolationVerified": true,
+  "projectSessionOwnershipVerified": true,
+  "firstModelAttemptError": "角色模型分词服务不可用",
+  "tokenizeBridgeFixedAndStatus": 200,
+  "actualAction": "look",
+  "actualFacingErrorDegrees": 0.036627197516624875,
+  "sessionGeneration": 2,
+  "checkpointPreserved": true,
+  "takesPreserved": true,
+  "cookieSessionSurvivesRestart": true,
+  "cleanApplicationDataFirstStartVerified": true,
+  "freshMachineFullDeploymentVerified": false,
+  "remoteSageDelegationVerified": false,
+  "remoteOpenFilmRenderVerified": false,
+  "publicHttpsVerified": false,
+  "contestSubmissionComplete": false,
+  "localPreservationEvidence": "localPreservationEvidence.json"
+}

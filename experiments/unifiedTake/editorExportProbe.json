@@ -1,0 +1,21 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "10/1",
+            "nb_frames": "473"
+        }
+    ],
+    "format": {
+        "duration": "47.300000",
+        "size": "809541"
+    }
+}

@@ -1,0 +1,94 @@
+{
+  "browser": "Chrome, existing blank tab reused after Tabbit attachment timeout",
+  "project": "existing workspaces TrumanMap scene",
+  "sessionId": "editorSession",
+  "branchId": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+  "uiClicked": [
+    "open project",
+    "history",
+    "fork",
+    "select actor",
+    "return automatic control",
+    "generate proposal",
+    "execute one action",
+    "human takeover"
+  ],
+  "events": [
+    {
+      "seq": 5,
+      "type": "fork",
+      "payload": {
+        "parent": "main",
+        "checkpointId": "724b7d80-8489-4f23-b279-a335a7fcef2a"
+      }
+    },
+    {
+      "seq": 6,
+      "type": "restore",
+      "payload": {
+        "checkpointId": "9c5b7f87-ae60-4cb7-886e-aecbf9cb844f"
+      }
+    },
+    {
+      "seq": 7,
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "suspendedTracks": [
+          "eea639dd-5708-4076-a3b1-5fe6a1cd2cf6"
+        ]
+      }
+    },
+    {
+      "seq": 8,
+      "type": "checkpoint",
+      "payload": {}
+    },
+    {
+      "seq": 9,
+      "type": "command",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "epoch": 2,
+        "action": {
+          "type": "actorResult",
+          "feedback": {
+            "taskId": "6cd0dbfc-62cf-4dea-a608-f32e9a7a4663",
+            "kind": "walk",
+            "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+            "succeeded": false,
+            "moved": 1.1134592323941825,
+            "distance": 0.3770443732448501,
+            "facingError": null,
+            "before": [
+              -2,
+              0.3600000166893005,
+              0
+            ],
+            "after": [
+              -0.9699999999999998,
+              0.36000001668930054,
+              -0.42295562675514997
+            ],
+            "text": "行动walk：未完成；实际移动 1.113 米，距程序目标 0.377 米。运行时轨道完成",
+            "reason": "运行时轨道完成"
+          }
+        }
+      }
+    },
+    {
+      "seq": 10,
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "human",
+        "suspendedTracks": []
+      }
+    }
+  ],
+  "fullPanelClickVerified": true
+}

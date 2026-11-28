@@ -1,0 +1,50 @@
+{
+  "directory": "experiments/fullToonflow/data/workspaces/assets/2e80b52e-5207-400c-a2a7-3796f534647f/takeExportmwycdmtof3755179",
+  "takeId": "5f842251-e962-4ea2-9c72-0d42f0caf99e",
+  "projectCheck": {
+    "engine": "vork 0.6.1",
+    "exitCode": 0
+  },
+  "render": {
+    "output": "experiments/unifiedTake/vorkUnified.mp4",
+    "exitCode": 0,
+    "frames": 470,
+    "durationSeconds": 47,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "profile": "std/draft",
+    "samples": 4,
+    "denoise": true,
+    "encoder": "h264_nvenc",
+    "elapsedSeconds": 80.398,
+    "bytes": 4129464
+  },
+  "visualInspection": {
+    "seconds": [
+      20,
+      25
+    ],
+    "images": [
+      "vorkBeforeCut.png",
+      "vorkAfterCut.png"
+    ],
+    "sceneGeometryAndCameraCutVisible": true,
+    "pixelEquivalenceClaim": false
+  },
+  "cameraCuts": [
+    {
+      "cameraId": "wide",
+      "cameraName": "camera1",
+      "start": 0,
+      "end": 23.5
+    },
+    {
+      "cameraId": "close",
+      "cameraName": "camera2",
+      "start": 23.5,
+      "end": 47
+    }
+  ],
+  "voiceTakeProjectChecked": true
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "first full-editor export",
+  "takeId": "5f842251-e962-4ea2-9c72-0d42f0caf99e",
+  "command": "vork 0.6.1 check vorkScene.json",
+  "exitCode": 1,
+  "error": "track [nodes,camera1,material,inputs,lens]: unknown keyable node property material",
+  "resolution": "Use named camera optics materials and [materials,cameraOpticsN,inputs,lens] tracks. Retain this failed export and produce a fresh export with the corrected implementation."
+}

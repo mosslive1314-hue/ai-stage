@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "cursor": {
+    "generation": 9,
+    "branch": "main",
+    "revision": 19
+  },
+  "pending": null,
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 4
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "mainHead": 18
+}

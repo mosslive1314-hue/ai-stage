@@ -1,0 +1,42 @@
+{
+  "panel": "成片已完成：assets/ffc18dd8-54d8-4543-9375-8235a65980c5/takeExportmwzqm6ek8956b0bf/editedc9fbd5a8e99e422d906e8326f172a98c.mp4\n\n下载成片\n刷新 Take\nTake\n选择记录\n2026-11-28T01:33:39.527Z · 48 帧 · complete\n2026-11-27T12:00:27.357Z · 4 帧 · complete\n2026-11-27T11:48:38.692Z · 1 帧 · complete\n2026-11-27T11:44:51.776Z · 75 帧 · complete\n2026-11-27T11:06:03.434Z · 58 帧 · complete\n\n0.00 / 6.31 秒 · 第 1 帧\n\n播放回看\n退出回看\n导出尺寸\n720p\n1080p\n导出多机位工程与 MP4\n导出 vork 离线工程",
+  "downloadAvailable": true,
+  "filmCalls": [
+    {
+      "op": "filmStart",
+      "status": 200,
+      "ms": 524.7000000476837
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 487.5
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 486
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 500.7000000476837
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 516.7000000476837
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 486.69999980926514
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "ms": 485.60000014305115
+    }
+  ],
+  "backendRetryUsed": false
+}

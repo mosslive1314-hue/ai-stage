@@ -1,0 +1,28 @@
+{
+  "failedLook": {
+    "taskId": "a2dbf7be-e7e7-47b1-a2cf-12f787b0e0f7",
+    "kind": "look",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "succeeded": false,
+    "moved": 0,
+    "distance": null,
+    "facingError": 59.62847122934997,
+    "before": [
+      -1.2600000000000002,
+      2.38418573772492e-9,
+      -3.9229556267551526
+    ],
+    "after": [
+      -1.2600000000000002,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动look：未完成；实际移动 0.000 米。运行时轨道完成",
+    "reason": "运行时轨道完成"
+  },
+  "correctedModelIntent": {
+    "kind": "look",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "reason": "目标要求原地看向 obstacle13，且不要走动，因此选择 look 并指向 nearby 中的 obstacle13 ID。"
+  }
+}

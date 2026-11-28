@@ -1,0 +1,10 @@
+--- a/demo/launch.py
++++ b/demo/launch.py
+@@ -231,6 +231,6 @@
+         "webrtcvad",
+         "silero_vad",
+-        "flash_attn",
++        # NativeDuplexModel explicitly selects SDPA; FlashAttention is optional.
+     ):
+         if importlib.util.find_spec(module) is None:
+             raise RuntimeError(

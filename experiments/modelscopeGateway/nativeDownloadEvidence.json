@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "browser": "Tabbit",
+  "nativeDownloadFile": "D:\\downlod\\takeEdited.mp4",
+  "bytes": 169045,
+  "nativeSha256": "21fa5a4eb13dd04bb23f7c26c98ae7c764331fc68b62becada753fdc5192772b",
+  "verifiedMovieSha256": "21fa5a4eb13dd04bb23f7c26c98ae7c764331fc68b62becada753fdc5192772b",
+  "matchesVerifiedMovie": true,
+  "historyState": 1,
+  "historyInterruptReason": 0,
+  "historyReceivedBytes": 169045,
+  "historyTotalBytes": 169045,
+  "playwrightDownloadEventCaptured": false,
+  "nativeDownloadVerifiedByFileAndBrowserHistory": true
+}

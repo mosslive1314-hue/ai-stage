@@ -1,0 +1,16 @@
+{
+  "before": {
+    "id": "aafca788-dae2-48a1-9dfa-5947ad294d31",
+    "frames": 1,
+    "lastTimeUs": 9600
+  },
+  "after": {
+    "id": "ef586cb9-796f-4747-a498-e48362248f9f",
+    "branch": "main",
+    "status": "complete",
+    "frameCount": 4,
+    "segmentCount": 1,
+    "lastTimeUs": 4148800,
+    "createdAt": "2026-11-27T12:00:27.357Z"
+  }
+}

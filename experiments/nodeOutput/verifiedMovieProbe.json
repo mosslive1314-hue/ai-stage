@@ -1,0 +1,22 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "10/1",
+            "nb_frames": "43"
+        }
+    ],
+    "format": {
+        "duration": "4.300000",
+        "size": "235366"
+    }
+}

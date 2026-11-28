@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-27",
+  "entry": "http://127.0.0.1:5300/#/stage",
+  "webTypecheck": true,
+  "nodeTypecheck": true,
+  "webBuild": true,
+  "nodeBuild": true,
+  "nodeBundleSha256": "dc9da534d31880e193dea48f33a9ceeddb27fbdf90bc508ff7e413982c6e41d6",
+  "installedBundleSha256": "dc9da534d31880e193dea48f33a9ceeddb27fbdf90bc508ff7e413982c6e41d6",
+  "webIndexSha256": "b770b878425ffc496278713a09a7d542b6b0335993814e9c47cc225ff7ef8d30",
+  "cursor": {
+    "generation": 41,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 7
+  },
+  "pending": null,
+  "mainHead": 4,
+  "restoredObjectCount": 6,
+  "maxRestoredPoseComponentError": 0,
+  "controlsRestored": true,
+  "take": {
+    "id": "fff9bd1f-1ffd-469c-99fd-74cda04ded43",
+    "status": "complete",
+    "frames": 727,
+    "durationSeconds": 78.7055
+  },
+  "vorkProjectCheck": true,
+  "narrowLayout": {
+    "viewport": [
+      560,
+      826
+    ],
+    "scene": {
+      "width": 496,
+      "height": 307.4453125
+    },
+    "panel": {
+      "width": 496,
+      "height": 428.5625
+    },
+    "horizontalOverflow": false,
+    "actorPickerVisible": true
+  },
+  "rolePickerVerified": true,
+  "sageReady": true,
+  "sageBackendReady": true,
+  "microphoneVerified": false,
+  "newProjectSetupVerified": false,
+  "publicDeploymentVerified": false,
+  "returnToProjectListVerified": true,
+  "browserTitle": "AI Stage",
+  "sageCallbackStatus": 200,
+  "reviewManifestMissing": []
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-27",
+  "stage": "node-sage-and-openfilm",
+  "rootTypecheck": true,
+  "nodeTypecheck": true,
+  "nodeBuild": true,
+  "historyBuild": true,
+  "remoteBundleBuild": true,
+  "pythonAndShellRuntimeVerified": true,
+  "releaseSha256": {
+    "server/history.js": "90f13e900ce5715f32173de29da96f3738708c5241397161cb7e21f5f05049d0",
+    "server/renderFilm.mjs": "4dc3d923133acea43a6814129ff4cc4fd882bedfd80d67653399631814415df2",
+    "nodes/trumanMap.umd.js": "ffa69a27f938255b6df74a3980001fe9b427a852f84723493225fd834444af1f",
+    "runWeb.sh": "910c2d47ec83848b5c1946ea2391c4e794540ab30cdb8a913ca8a5cbff342427",
+    "bridges/nodeBridge.py": "889ae3e00df207fff2c2618c2df2a5165f65bb9a64240c88f84c97dee0d6f646",
+    "bridges/worldBridge.py": "b46b400acdd6744e57270668276cf24d7ee063243fafb0ea528e4643decce211",
+    "bridges/installFilm.sh": "9d8d23d404f7833e94de58d5f44842e0083d37ebe4a15273c46749f7b10744ba",
+    "bridges/startNodeSage.sh": "f158ba0a9314da8923d37da099af0eb97cd0a5848c41cc42bc890b4dbc111d3f"
+  },
+  "installedNodeMatches": true,
+  "remoteSageDelegationVerified": true,
+  "sageReceipt": "sageReceipt.json",
+  "remoteOpenFilmRenderVerified": true,
+  "movieJob": "df92c7ec-68f7-43d9-9b5a-5b3aa5fd30ea",
+  "movie": "nodeFilmVerified.mp4",
+  "movieProbe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "10/1",
+        "nb_frames": "43"
+      }
+    ],
+    "format": {
+      "duration": "4.300000",
+      "size": "235366"
+    }
+  },
+  "movieSha256": "ca627b114e64a22e2d059c250169d5529c7d5d10725cc4ca6161562879d4c7f1",
+  "all43FramesDecoded": true,
+  "bothCameraSamplesVisuallyChecked": true,
+  "greenDominantFrames": 0,
+  "normalStopFinalFrameVerified": true,
+  "remoteCursor": {
+    "generation": 5,
+    "branch": "main",
+    "revision": 10
+  },
+  "originalLocalCursor": {
+    "generation": 43,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 7
+  },
+  "originalLocalMainHead": 4,
+  "localModelAndSagePreserved": true,
+  "completedUsingExistingCapturedMediaRetry": true,
+  "finalOneClickUiRerun": false,
+  "realTime10FpsVerified": false,
+  "gpuMovieEncodingVerified": false,
+  "humanVoiceVerified": false,
+  "publicHttpsVerified": false,
+  "cleanDgxFullReproductionVerified": false,
+  "submissionComplete": false
+}

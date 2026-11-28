@@ -1,0 +1,1384 @@
+{
+  "takeId": "b75e85f7-c0c8-4611-a703-956e9807f45f",
+  "before": {
+    "cursor": {
+      "generation": 7,
+      "branch": "main",
+      "revision": 12
+    },
+    "pending": null,
+    "branches": [
+      {
+        "id": "main",
+        "name": "主线",
+        "parent": null,
+        "fork_seq": -1,
+        "head_seq": 11,
+        "revision": 12,
+        "head_checkpoint": "e54ff49e-9c51-4838-a684-4964ac48ea3a"
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "e54ff49e-9c51-4838-a684-4964ac48ea3a",
+        "branch": "main",
+        "seq": 11,
+        "created_at": "2026-11-28T01:35:40.148Z"
+      },
+      {
+        "id": "0162d484-fac5-483e-b874-4512aceaadfc",
+        "branch": "main",
+        "seq": 10,
+        "created_at": "2026-11-28T01:33:38.451Z"
+      },
+      {
+        "id": "7ab47bce-feab-45a4-93ca-0a9ddbe7857d",
+        "branch": "main",
+        "seq": 9,
+        "created_at": "2026-11-27T12:00:24.087Z"
+      },
+      {
+        "id": "da6bdcd4-164c-4ce3-a105-c2d0272c9a19",
+        "branch": "main",
+        "seq": 8,
+        "created_at": "2026-11-27T11:48:27.297Z"
+      },
+      {
+        "id": "f8559f71-61ac-42c2-8060-f59aae609f83",
+        "branch": "main",
+        "seq": 7,
+        "created_at": "2026-11-27T11:46:21.364Z"
+      },
+      {
+        "id": "b8b00b86-34c6-468b-b232-32e7912b5370",
+        "branch": "main",
+        "seq": 6,
+        "created_at": "2026-11-27T11:45:33.810Z"
+      },
+      {
+        "id": "bc148be0-65f9-4111-badb-0e98d8c848bc",
+        "branch": "main",
+        "seq": 5,
+        "created_at": "2026-11-27T11:44:43.641Z"
+      },
+      {
+        "id": "cca344f9-fc20-4096-8aeb-46aa3ebe3845",
+        "branch": "main",
+        "seq": 4,
+        "created_at": "2026-11-27T11:11:25.425Z"
+      },
+      {
+        "id": "61ef76d5-2dc4-437f-acc3-98c2adc759d0",
+        "branch": "main",
+        "seq": 3,
+        "created_at": "2026-11-27T11:10:31.116Z"
+      },
+      {
+        "id": "a0a4147c-08d6-44b0-a4ee-c997a9d5a711",
+        "branch": "main",
+        "seq": 2,
+        "created_at": "2026-11-27T11:07:04.678Z"
+      },
+      {
+        "id": "dae55566-7ea7-4c8d-8ae8-d66e9e6fcb40",
+        "branch": "main",
+        "seq": 1,
+        "created_at": "2026-11-27T11:05:59.216Z"
+      },
+      {
+        "id": "68f67fdd-3a26-4d6a-b3a4-4e4812778632",
+        "branch": "main",
+        "seq": 0,
+        "created_at": "2026-11-27T11:04:50.502Z"
+      }
+    ],
+    "controls": {
+      "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+        "owner": "ai",
+        "epoch": 0
+      },
+      "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+        "owner": "ai",
+        "epoch": 0
+      }
+    }
+  },
+  "prefix": {
+    "id": "b75e85f7-c0c8-4611-a703-956e9807f45f",
+    "branch": "main",
+    "generation": 7,
+    "status": "recording",
+    "nextFrame": 340,
+    "nextSegment": 17,
+    "lastTimeUs": 36890400,
+    "header": {
+      "format": "ai-stage/take",
+      "version": 1,
+      "fps": 10,
+      "checkpointId": "e54ff49e-9c51-4838-a684-4964ac48ea3a",
+      "binding": "[\"[[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"地板\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"地板\\\",\\\"shape\\\":\\\"cuboid\\\"},\\\"color\\\":\\\"#77848e\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"9737bf1a-3378-4dbc-aab7-9c5c28260826\\\",\\\"name\\\":\\\"地板\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"359777877:965003881\\\\\\\"]\\\",null]]],[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"后墙\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"后墙\\\",\\\"shape\\\":\\\"cuboid\\\"},\\\"color\\\":\\\"#a7b7c2\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"0127180d-f4fb-4335-bc6d-02d3c310aa40\\\",\\\"name\\\":\\\"后墙\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"359777877:965003881\\\\\\\"]\\\",null]]],[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"左墙\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"左墙\\\",\\\"shape\\\":\\\"cuboid\\\"},\\\"color\\\":\\\"#a7b7c2\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"7986bd4a-94de-4e20-81b4-364806ad188d\\\",\\\"name\\\":\\\"左墙\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"359777877:965003881\\\\\\\"]\\\",null]]],[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"周禾\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"周禾\\\",\\\"shape\\\":\\\"person\\\"},\\\"color\\\":\\\"#df8c54\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"acfabdc5-cbf3-4e1a-97e5-8a5387f59342\\\",\\\"name\\\":\\\"周禾\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Group\\\",\\\"capsuleRig\\\",null,null,null],[[0,0,0],\\\"Object3D\\\",\\\"capsuleHips\\\",null,null,null],[[0,0,0,0],\\\"Object3D\\\",\\\"capsuleTorso\\\",null,null,null],[[0,0,0,0,0],\\\"Object3D\\\",\\\"capsuleHead\\\",null,null,null],[[0,0,0,0,0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:2160/3:false:0:425/3:false:0:425/2:false:0:425\\\\\\\",\\\\\\\"2319203909:3229505673\\\\\\\"]\\\",null],[[0,0,0,0,0,1],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"3958619413:2948376009\\\\\\\"]\\\",null],[[0,0,0,0,1],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:2448/3:false:0:450/3:false:0:450/2:false:0:450\\\\\\\",\\\\\\\"605465849:3029860721\\\\\\\"]\\\",null],[[0,0,0,1],\\\"Object3D\\\",\\\"capsuleLeg\\\",null,null,null],[[0,0,0,1,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:1248/3:false:0:238/3:false:0:238/2:false:0:238\\\\\\\",\\\\\\\"3591963114:278325982\\\\\\\"]\\\",null]]],[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"林岚\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"林岚\\\",\\\"shape\\\":\\\"person\\\"},\\\"color\\\":\\\"#5a98d8\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"0cb31b0b-8f7e-4e9b-8f36-8292da28878d\\\",\\\"name\\\":\\\"林岚\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Group\\\",\\\"capsuleRig\\\",null,null,null],[[0,0,0],\\\"Object3D\\\",\\\"capsuleHips\\\",null,null,null],[[0,0,0,0],\\\"Object3D\\\",\\\"capsuleTorso\\\",null,null,null],[[0,0,0,0,0],\\\"Object3D\\\",\\\"capsuleHead\\\",null,null,null],[[0,0,0,0,0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:2160/3:false:0:425/3:false:0:425/2:false:0:425\\\\\\\",\\\\\\\"2319203909:3229505673\\\\\\\"]\\\",null],[[0,0,0,0,0,1],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"3958619413:2948376009\\\\\\\"]\\\",null],[[0,0,0,0,1],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:2448/3:false:0:450/3:false:0:450/2:false:0:450\\\\\\\",\\\\\\\"605465849:3029860721\\\\\\\"]\\\",null],[[0,0,0,1],\\\"Object3D\\\",\\\"capsuleLeg\\\",null,null,null],[[0,0,0,1,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:1248/3:false:0:238/3:false:0:238/2:false:0:238\\\\\\\",\\\\\\\"3591963114:278325982\\\\\\\"]\\\",null]]],[{\\\"asset\\\":{\\\"category\\\":\\\"基础\\\",\\\"id\\\":\\\"道具箱\\\",\\\"kind\\\":\\\"primitive\\\",\\\"name\\\":\\\"道具箱\\\",\\\"shape\\\":\\\"cuboid\\\"},\\\"color\\\":\\\"#c3aa65\\\",\\\"gravityEnabled\\\":false,\\\"height\\\":0,\\\"id\\\":\\\"e86be12c-5254-47d1-86be-c302fbb722fa\\\",\\\"name\\\":\\\"道具箱\\\",\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"rotation\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0},\\\"scale\\\":{\\\"x\\\":1,\\\"y\\\":1,\\\"z\\\":1},\\\"visible\\\":true},[[[],\\\"Group\\\",\\\"\\\",null,null,null],[[0],\\\"Group\\\",\\\"\\\",null,null,null],[[0,0],\\\"Mesh\\\",\\\"\\\",null,\\\"[[\\\\\\\"normal\\\\\\\",\\\\\\\"position\\\\\\\",\\\\\\\"uv\\\\\\\"],[],false,[\\\\\\\"Uint16Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\",\\\\\\\"Float32Array\\\\\\\"],\\\\\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\\\\\",\\\\\\\"359777877:965003881\\\\\\\"]\\\",null]]]]\",[],null,null,null,[{\"frame\":{\"focalLength\":35,\"position\":{\"x\":8,\"y\":6,\"z\":10},\"target\":{\"x\":0,\"y\":1,\"z\":0}},\"id\":\"wide\",\"name\":\"全景\"},{\"frame\":{\"focalLength\":50,\"position\":{\"x\":4,\"y\":2,\"z\":4},\"target\":{\"x\":0,\"y\":1,\"z\":0}},\"id\":\"close\",\"name\":\"近景\"}]]",
+      "world": {
+        "format": "ai-stage/world-snapshot",
+        "version": 1,
+        "engine": "toonflow-trumanMap/0.16.47-snapshot1",
+        "digest": "7c757b4deedc81f93de3a03371b785de0ebbba42d52b29f95d3c4af2c2c31f35",
+        "payload": {
+          "scene": {
+            "version": 1,
+            "objects": [
+              {
+                "id": "9737bf1a-3378-4dbc-aab7-9c5c28260826",
+                "name": "地板",
+                "asset": {
+                  "id": "地板",
+                  "name": "地板",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "cuboid"
+                },
+                "position": {
+                  "x": 0,
+                  "y": 7.152557379708213e-9,
+                  "z": 0
+                },
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 8,
+                  "y": 0.3,
+                  "z": 7
+                },
+                "color": "#77848e",
+                "visible": true,
+                "height": 0,
+                "gravityEnabled": true
+              },
+              {
+                "id": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+                "name": "后墙",
+                "asset": {
+                  "id": "后墙",
+                  "name": "后墙",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "cuboid"
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0.35810008583068875,
+                  "z": -3.5
+                },
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 8,
+                  "y": 3,
+                  "z": 0.15
+                },
+                "color": "#a7b7c2",
+                "visible": true,
+                "height": 0.35810001430511496,
+                "gravityEnabled": true
+              },
+              {
+                "id": "7986bd4a-94de-4e20-81b4-364806ad188d",
+                "name": "左墙",
+                "asset": {
+                  "id": "左墙",
+                  "name": "左墙",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "cuboid"
+                },
+                "position": {
+                  "x": -4,
+                  "y": 0.35810008583068875,
+                  "z": 0
+                },
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 0.15,
+                  "y": 3,
+                  "z": 7
+                },
+                "color": "#a7b7c2",
+                "visible": true,
+                "height": 0.35810001430511496,
+                "gravityEnabled": true
+              },
+              {
+                "id": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+                "name": "周禾",
+                "asset": {
+                  "id": "周禾",
+                  "name": "周禾",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "person"
+                },
+                "position": {
+                  "x": -1.1299999999999994,
+                  "y": 0.35810001668930047,
+                  "z": -0.07000000000000048
+                },
+                "rotation": {
+                  "x": -180,
+                  "y": 45.05724796085209,
+                  "z": -180
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "color": "#df8c54",
+                "visible": true,
+                "height": 0.3581000143051146,
+                "gravityEnabled": true
+              },
+              {
+                "id": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+                "name": "林岚",
+                "asset": {
+                  "id": "林岚",
+                  "name": "林岚",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "person"
+                },
+                "position": {
+                  "x": 2,
+                  "y": 0.35810001668930047,
+                  "z": 0
+                },
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "color": "#5a98d8",
+                "visible": true,
+                "height": 0.3581000143051147,
+                "gravityEnabled": true
+              },
+              {
+                "id": "e86be12c-5254-47d1-86be-c302fbb722fa",
+                "name": "道具箱",
+                "asset": {
+                  "id": "道具箱",
+                  "name": "道具箱",
+                  "category": "基础",
+                  "kind": "primitive",
+                  "shape": "cuboid"
+                },
+                "position": {
+                  "x": 0,
+                  "y": 1.907348634588857e-8,
+                  "z": -1.2
+                },
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 0.8,
+                  "z": 0.7
+                },
+                "color": "#c3aa65",
+                "visible": true,
+                "height": 0,
+                "gravityEnabled": true
+              }
+            ],
+            "cameras": [
+              {
+                "id": "wide",
+                "name": "全景",
+                "frame": {
+                  "position": {
+                    "x": 8,
+                    "y": 6,
+                    "z": 10
+                  },
+                  "target": {
+                    "x": 0,
+                    "y": 1,
+                    "z": 0
+                  },
+                  "focalLength": 35
+                }
+              },
+              {
+                "id": "close",
+                "name": "近景",
+                "frame": {
+                  "position": {
+                    "x": 4,
+                    "y": 2,
+                    "z": 4
+                  },
+                  "target": {
+                    "x": 0,
+                    "y": 1,
+                    "z": 0
+                  },
+                  "focalLength": 50
+                }
+              }
+            ],
+            "view": {
+              "position": {
+                "x": 9,
+                "y": 6.999999999999999,
+                "z": 10.999999999999993
+              },
+              "target": {
+                "x": 0,
+                "y": 0.5,
+                "z": 0
+              },
+              "fov": 50
+            },
+            "gridVisible": false,
+            "life": {
+              "enabled": true,
+              "running": true,
+              "speed": 1,
+              "seed": 1,
+              "time": 73.06200003623962,
+              "center": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "radius": 20,
+              "scenarios": [],
+              "groups": [],
+              "tracks": [
+                {
+                  "id": "9abd82b1-73c4-459d-9cc8-448c593be162",
+                  "objectId": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+                  "name": "林岚",
+                  "points": [
+                    [
+                      2,
+                      0.35810001668930047,
+                      0
+                    ]
+                  ],
+                  "enabled": false,
+                  "clips": [
+                    {
+                      "id": "185c0e50-9dcc-4200-a9a8-c8134f61465a",
+                      "name": "站着",
+                      "start": 0,
+                      "sourceDuration": 1.5,
+                      "sourceIn": 0,
+                      "sourceOut": 1.5,
+                      "rate": 1,
+                      "kind": "pose",
+                      "motion": {
+                        "keyframes": [
+                          {
+                            "time": 0,
+                            "rotations": {
+                              "hips": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "spine": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "head": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "leftThigh": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "rightThigh": [
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "hipsOffset": [
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          {
+                            "time": 1.5,
+                            "rotations": {
+                              "hips": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "spine": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "head": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "leftThigh": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "rightThigh": [
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "hipsOffset": [
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "b2cf771f-6bee-4b27-8249-436696f6471c",
+                  "objectId": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+                  "name": "周禾",
+                  "points": [
+                    [
+                      -1.1299999999999992,
+                      0.35810001668930047,
+                      -0.07000000000000038
+                    ]
+                  ],
+                  "enabled": false,
+                  "clips": [
+                    {
+                      "id": "6d9c1ff5-399e-4f98-80a4-eb001054f7e8",
+                      "name": "转向",
+                      "start": 0,
+                      "sourceDuration": 0.4,
+                      "sourceIn": 0,
+                      "sourceOut": 0.4,
+                      "rate": 1,
+                      "kind": "pose",
+                      "action": "wait",
+                      "target": "e86be12c-5254-47d1-86be-c302fbb722fa"
+                    },
+                    {
+                      "id": "6792ef53-b034-4e79-9192-f03b391ac129",
+                      "name": "看着",
+                      "start": 0.4,
+                      "sourceDuration": 1.1,
+                      "sourceIn": 0,
+                      "sourceOut": 1.1,
+                      "rate": 1,
+                      "kind": "pose",
+                      "motion": {
+                        "keyframes": [
+                          {
+                            "time": 0,
+                            "rotations": {
+                              "hips": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "spine": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "head": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "leftThigh": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "rightThigh": [
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "hipsOffset": [
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          {
+                            "time": 1.1,
+                            "rotations": {
+                              "hips": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "spine": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "head": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "leftThigh": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "rightThigh": [
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "hipsOffset": [
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        ]
+                      },
+                      "target": "e86be12c-5254-47d1-86be-c302fbb722fa"
+                    }
+                  ]
+                }
+              ]
+            },
+            "time": {
+              "date": "2026-11-26",
+              "hour": 15.22690361111111,
+              "latitude": 39.9042,
+              "longitude": 116.4074,
+              "utcOffset": 8,
+              "northOffset": 0,
+              "speed": 1,
+              "paused": false,
+              "moonIntensity": 1,
+              "starIntensity": 1
+            }
+          },
+          "runtime": {
+            "root": {
+              "ref": 0
+            },
+            "nodes": [
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "animationTime",
+                    481.911
+                  ],
+                  [
+                    "gravitySleeping",
+                    true
+                  ],
+                  [
+                    "gravityWake",
+                    false
+                  ],
+                  [
+                    "life",
+                    {
+                      "ref": 1
+                    }
+                  ],
+                  [
+                    "records",
+                    {
+                      "ref": 11
+                    }
+                  ],
+                  [
+                    "worldTime",
+                    {
+                      "ref": 36
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "bindings",
+                    "[[{\"asset\":{\"category\":\"基础\",\"id\":\"地板\",\"kind\":\"primitive\",\"name\":\"地板\",\"shape\":\"cuboid\"},\"color\":\"#77848e\",\"gravityEnabled\":true,\"height\":0,\"id\":\"9737bf1a-3378-4dbc-aab7-9c5c28260826\",\"name\":\"地板\",\"position\":{\"x\":0,\"y\":7.152557379708213e-9,\"z\":0},\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":8,\"y\":0.3,\"z\":7},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"359777877:965003881\\\"]\",null]]],[{\"asset\":{\"category\":\"基础\",\"id\":\"后墙\",\"kind\":\"primitive\",\"name\":\"后墙\",\"shape\":\"cuboid\"},\"color\":\"#a7b7c2\",\"gravityEnabled\":true,\"height\":0.35810001430511496,\"id\":\"0127180d-f4fb-4335-bc6d-02d3c310aa40\",\"name\":\"后墙\",\"position\":{\"x\":0,\"y\":0.35810008583068875,\"z\":-3.5},\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":8,\"y\":3,\"z\":0.15},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"359777877:965003881\\\"]\",null]]],[{\"asset\":{\"category\":\"基础\",\"id\":\"左墙\",\"kind\":\"primitive\",\"name\":\"左墙\",\"shape\":\"cuboid\"},\"color\":\"#a7b7c2\",\"gravityEnabled\":true,\"height\":0.35810001430511496,\"id\":\"7986bd4a-94de-4e20-81b4-364806ad188d\",\"name\":\"左墙\",\"position\":{\"x\":-4,\"y\":0.35810008583068875,\"z\":0},\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":0.15,\"y\":3,\"z\":7},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"359777877:965003881\\\"]\",null]]],[{\"asset\":{\"category\":\"基础\",\"id\":\"周禾\",\"kind\":\"primitive\",\"name\":\"周禾\",\"shape\":\"person\"},\"color\":\"#df8c54\",\"gravityEnabled\":true,\"height\":0.3581000143051146,\"id\":\"acfabdc5-cbf3-4e1a-97e5-8a5387f59342\",\"name\":\"周禾\",\"position\":{\"x\":-1.1299999999999994,\"y\":0.35810001668930047,\"z\":-0.07000000000000048},\"rotation\":{\"x\":-180,\"y\":45.05724796085209,\"z\":-180},\"scale\":{\"x\":1,\"y\":1,\"z\":1},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Group\",\"capsuleRig\",null,null,null],[[0,0,0],\"Object3D\",\"capsuleHips\",null,null,null],[[0,0,0,0],\"Object3D\",\"capsuleTorso\",null,null,null],[[0,0,0,0,0],\"Object3D\",\"capsuleHead\",null,null,null],[[0,0,0,0,0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:2160/3:false:0:425/3:false:0:425/2:false:0:425\\\",\\\"2319203909:3229505673\\\"]\",null],[[0,0,0,0,0,1],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"3958619413:2948376009\\\"]\",null],[[0,0,0,0,1],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:2448/3:false:0:450/3:false:0:450/2:false:0:450\\\",\\\"605465849:3029860721\\\"]\",null],[[0,0,0,1],\"Object3D\",\"capsuleLeg\",null,null,null],[[0,0,0,1,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:1248/3:false:0:238/3:false:0:238/2:false:0:238\\\",\\\"3591963114:278325982\\\"]\",null]]],[{\"asset\":{\"category\":\"基础\",\"id\":\"林岚\",\"kind\":\"primitive\",\"name\":\"林岚\",\"shape\":\"person\"},\"color\":\"#5a98d8\",\"gravityEnabled\":true,\"height\":0.3581000143051147,\"id\":\"0cb31b0b-8f7e-4e9b-8f36-8292da28878d\",\"name\":\"林岚\",\"position\":{\"x\":2,\"y\":0.35810001668930047,\"z\":0},\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":1,\"y\":1,\"z\":1},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Group\",\"capsuleRig\",null,null,null],[[0,0,0],\"Object3D\",\"capsuleHips\",null,null,null],[[0,0,0,0],\"Object3D\",\"capsuleTorso\",null,null,null],[[0,0,0,0,0],\"Object3D\",\"capsuleHead\",null,null,null],[[0,0,0,0,0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:2160/3:false:0:425/3:false:0:425/2:false:0:425\\\",\\\"2319203909:3229505673\\\"]\",null],[[0,0,0,0,0,1],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"3958619413:2948376009\\\"]\",null],[[0,0,0,0,1],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:2448/3:false:0:450/3:false:0:450/2:false:0:450\\\",\\\"605465849:3029860721\\\"]\",null],[[0,0,0,1],\"Object3D\",\"capsuleLeg\",null,null,null],[[0,0,0,1,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:1248/3:false:0:238/3:false:0:238/2:false:0:238\\\",\\\"3591963114:278325982\\\"]\",null]]],[{\"asset\":{\"category\":\"基础\",\"id\":\"道具箱\",\"kind\":\"primitive\",\"name\":\"道具箱\",\"shape\":\"cuboid\"},\"color\":\"#c3aa65\",\"gravityEnabled\":true,\"height\":0,\"id\":\"e86be12c-5254-47d1-86be-c302fbb722fa\",\"name\":\"道具箱\",\"position\":{\"x\":0,\"y\":1.907348634588857e-8,\"z\":-1.2},\"rotation\":{\"x\":0,\"y\":0,\"z\":0},\"scale\":{\"x\":1,\"y\":0.8,\"z\":0.7},\"visible\":true},[[[],\"Group\",\"\",null,null,null],[[0],\"Group\",\"\",null,null,null],[[0,0],\"Mesh\",\"\",null,\"[[\\\"normal\\\",\\\"position\\\",\\\"uv\\\"],[],false,[\\\"Uint16Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\",\\\"Float32Array\\\"],\\\"1:false:0:36/3:false:0:24/3:false:0:24/2:false:0:24\\\",\\\"359777877:965003881\\\"]\",null]]]]"
+                  ],
+                  [
+                    "state",
+                    {
+                      "ref": 2
+                    }
+                  ],
+                  [
+                    "stoppedProgress",
+                    {
+                      "ref": 10
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "actors",
+                    {
+                      "ref": 3
+                    }
+                  ],
+                  [
+                    "lastWorldClock",
+                    1795706276.145
+                  ],
+                  [
+                    "objectAnimation",
+                    {
+                      "ref": 4
+                    }
+                  ],
+                  [
+                    "regions",
+                    {
+                      "ref": 9
+                    }
+                  ],
+                  [
+                    "settingsSignature",
+                    "{\"center\":{\"x\":0,\"y\":0,\"z\":0},\"enabled\":true,\"groups\":[{\"avoidTags\":[],\"behavior\":\"idle\",\"center\":{\"x\":2,\"y\":0,\"z\":0},\"count\":1,\"enabled\":false,\"id\":\"9abd82b1-73c4-459d-9cc8-448c593be162\",\"locomotion\":\"ground\",\"name\":\"林岚\",\"perceptionRadius\":12,\"plan\":{\"loop\":false,\"steps\":[{\"action\":\"wait\",\"anchor\":{\"kind\":\"point\",\"position\":{\"x\":2,\"y\":0.35810001668930047,\"z\":0}},\"duration\":0,\"id\":\"point0\",\"label\":\"路径点 1\",\"spread\":0.3},{\"action\":\"wait\",\"anchor\":{\"kind\":\"point\",\"position\":{\"x\":2,\"y\":0.35810001668930047,\"z\":0}},\"clipId\":\"185c0e50-9dcc-4200-a9a8-c8134f61465a\",\"clipKind\":\"pose\",\"duration\":1.5,\"id\":\"point1\",\"label\":\"站着\",\"spread\":0.3}],\"summary\":\"林岚\"},\"radius\":4,\"speed\":1.35,\"tags\":[],\"targetTags\":[],\"verticalOffset\":0,\"visual\":{\"kind\":\"object\",\"objectId\":\"0cb31b0b-8f7e-4e9b-8f36-8292da28878d\"}},{\"avoidTags\":[],\"behavior\":\"idle\",\"center\":{\"x\":-1.1299999999999994,\"y\":0,\"z\":-0.07000000000000048},\"count\":1,\"enabled\":false,\"id\":\"b2cf771f-6bee-4b27-8249-436696f6471c\",\"locomotion\":\"ground\",\"name\":\"周禾\",\"perceptionRadius\":12,\"plan\":{\"loop\":false,\"steps\":[{\"action\":\"wait\",\"anchor\":{\"kind\":\"point\",\"position\":{\"x\":-1.1299999999999994,\"y\":0.35810001668930047,\"z\":-0.07000000000000048}},\"duration\":0,\"id\":\"point0\",\"label\":\"路径点 1\",\"spread\":0.3},{\"action\":\"wait\",\"anchor\":{\"kind\":\"point\",\"position\":{\"x\":-1.1299999999999994,\"y\":0.35810001668930047,\"z\":-0.07000000000000048}},\"clipId\":\"6d9c1ff5-399e-4f98-80a4-eb001054f7e8\",\"clipKind\":\"pose\",\"duration\":0.4,\"face\":{\"kind\":\"object\",\"objectId\":\"e86be12c-5254-47d1-86be-c302fbb722fa\"},\"id\":\"point1\",\"label\":\"转向\",\"spread\":0.3},{\"action\":\"wait\",\"anchor\":{\"kind\":\"point\",\"position\":{\"x\":-1.1299999999999994,\"y\":0.35810001668930047,\"z\":-0.07000000000000048}},\"clipId\":\"6792ef53-b034-4e79-9192-f03b391ac129\",\"clipKind\":\"pose\",\"duration\":1.1,\"face\":{\"kind\":\"object\",\"objectId\":\"e86be12c-5254-47d1-86be-c302fbb722fa\"},\"id\":\"point2\",\"label\":\"看着\",\"spread\":0.3}],\"summary\":\"周禾\"},\"radius\":4,\"speed\":1.35,\"tags\":[],\"targetTags\":[],\"verticalOffset\":0,\"visual\":{\"kind\":\"object\",\"objectId\":\"acfabdc5-cbf3-4e1a-97e5-8a5387f59342\"}}],\"radius\":20,\"running\":true,\"scenarios\":[],\"seed\":1,\"speed\":1,\"time\":73.06200003623962,\"tracks\":[{\"clips\":[{\"id\":\"185c0e50-9dcc-4200-a9a8-c8134f61465a\",\"kind\":\"pose\",\"motion\":{\"keyframes\":[{\"hipsOffset\":[0,0,0],\"rotations\":{\"head\":[0,0,0],\"hips\":[0,0,0],\"leftThigh\":[0,0,0],\"rightThigh\":[0,0,0],\"spine\":[0,0,0]},\"time\":0},{\"hipsOffset\":[0,0,0],\"rotations\":{\"head\":[0,0,0],\"hips\":[0,0,0],\"leftThigh\":[0,0,0],\"rightThigh\":[0,0,0],\"spine\":[0,0,0]},\"time\":1.5}]},\"name\":\"站着\",\"rate\":1,\"sourceDuration\":1.5,\"sourceIn\":0,\"sourceOut\":1.5,\"start\":0}],\"enabled\":false,\"id\":\"9abd82b1-73c4-459d-9cc8-448c593be162\",\"name\":\"林岚\",\"objectId\":\"0cb31b0b-8f7e-4e9b-8f36-8292da28878d\",\"points\":[[2,0.35810001668930047,0]]},{\"clips\":[{\"action\":\"wait\",\"id\":\"6d9c1ff5-399e-4f98-80a4-eb001054f7e8\",\"kind\":\"pose\",\"name\":\"转向\",\"rate\":1,\"sourceDuration\":0.4,\"sourceIn\":0,\"sourceOut\":0.4,\"start\":0,\"target\":\"e86be12c-5254-47d1-86be-c302fbb722fa\"},{\"id\":\"6792ef53-b034-4e79-9192-f03b391ac129\",\"kind\":\"pose\",\"motion\":{\"keyframes\":[{\"hipsOffset\":[0,0,0],\"rotations\":{\"head\":[0,0,0],\"hips\":[0,0,0],\"leftThigh\":[0,0,0],\"rightThigh\":[0,0,0],\"spine\":[0,0,0]},\"time\":0},{\"hipsOffset\":[0,0,0],\"rotations\":{\"head\":[0,0,0],\"hips\":[0,0,0],\"leftThigh\":[0,0,0],\"rightThigh\":[0,0,0],\"spine\":[0,0,0]},\"time\":1.1}]},\"name\":\"看着\",\"rate\":1,\"sourceDuration\":1.1,\"sourceIn\":0,\"sourceOut\":1.1,\"start\":0.4,\"target\":\"e86be12c-5254-47d1-86be-c302fbb722fa\"}],\"enabled\":false,\"id\":\"b2cf771f-6bee-4b27-8249-436696f6471c\",\"name\":\"周禾\",\"objectId\":\"acfabdc5-cbf3-4e1a-97e5-8a5387f59342\",\"points\":[[-1.1299999999999992,0.35810001668930047,-0.07000000000000038]]}]}"
+                  ],
+                  [
+                    "steppedTime",
+                    127.99999999999487
+                  ],
+                  [
+                    "targetTime",
+                    128
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "attempts",
+                    {
+                      "ref": 5
+                    }
+                  ],
+                  [
+                    "contacts",
+                    {
+                      "ref": 6
+                    }
+                  ],
+                  [
+                    "objects",
+                    {
+                      "ref": 7
+                    }
+                  ],
+                  [
+                    "playing",
+                    true
+                  ],
+                  [
+                    "starts",
+                    {
+                      "ref": 8
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": []
+              },
+              {
+                "kind": "array",
+                "items": [
+                  {
+                    "ref": 12
+                  },
+                  {
+                    "ref": 16
+                  },
+                  {
+                    "ref": 20
+                  },
+                  {
+                    "ref": 24
+                  },
+                  {
+                    "ref": 28
+                  },
+                  {
+                    "ref": 32
+                  }
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "9737bf1a-3378-4dbc-aab7-9c5c28260826"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 13
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 14
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 15
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  7.152557379708213e-9,
+                  0
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  8,
+                  0.3,
+                  7
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "0127180d-f4fb-4335-bc6d-02d3c310aa40"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 17
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 18
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 19
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0.35810008583068875,
+                  -3.5
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  8,
+                  3,
+                  0.15
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "7986bd4a-94de-4e20-81b4-364806ad188d"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 21
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 22
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 23
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  -4,
+                  0.35810008583068875,
+                  0
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0.15,
+                  3,
+                  7
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 25
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 26
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 27
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  -1.1299999999999994,
+                  0.35810001668930036,
+                  -0.07000000000000048
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  -8.002045317965287e-17,
+                  -0.923688235203275,
+                  -8.002045317965287e-17,
+                  -0.38314493882479944
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 29
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 30
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 31
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  2,
+                  0.3581000166893005,
+                  0
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "fallSpeed",
+                    0
+                  ],
+                  [
+                    "id",
+                    "e86be12c-5254-47d1-86be-c302fbb722fa"
+                  ],
+                  [
+                    "position",
+                    {
+                      "ref": 33
+                    }
+                  ],
+                  [
+                    "quaternion",
+                    {
+                      "ref": 34
+                    }
+                  ],
+                  [
+                    "resting",
+                    true
+                  ],
+                  [
+                    "scale",
+                    {
+                      "ref": 35
+                    }
+                  ]
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  1.907348634588857e-8,
+                  -1.2
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "kind": "array",
+                "items": [
+                  1,
+                  0.8,
+                  0.7
+                ]
+              },
+              {
+                "kind": "object",
+                "entries": [
+                  [
+                    "date",
+                    "2026-11-26"
+                  ],
+                  [
+                    "hour",
+                    15.29910388888889
+                  ],
+                  [
+                    "latitude",
+                    39.9042
+                  ],
+                  [
+                    "longitude",
+                    116.4074
+                  ],
+                  [
+                    "moonIntensity",
+                    1
+                  ],
+                  [
+                    "northOffset",
+                    0
+                  ],
+                  [
+                    "paused",
+                    false
+                  ],
+                  [
+                    "speed",
+                    1
+                  ],
+                  [
+                    "starIntensity",
+                    1
+                  ],
+                  [
+                    "utcOffset",
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "headerDigest": "5d02be7d9076ea1240d6514c6289aa15076d8cafa53b86e6ee5bead55547f46c",
+    "headDigest": "d9249f400688f171fd098a7c6df0890b09ac79103e3894982ea412c925912bfc",
+    "chunks": [
+      {
+        "chunkIndex": 0,
+        "firstFrame": 0,
+        "frameCount": 20,
+        "firstTimeUs": 108900,
+        "lastTimeUs": 2168600,
+        "digest": "56de05b16d27a2d5a34775ecc4d7df7966c6c41aa12326ab6dda99c00eca7f8d",
+        "previous": "5d02be7d9076ea1240d6514c6289aa15076d8cafa53b86e6ee5bead55547f46c",
+        "bytes": 1440
+      },
+      {
+        "chunkIndex": 1,
+        "firstFrame": 20,
+        "frameCount": 20,
+        "firstTimeUs": 2277000,
+        "lastTimeUs": 4332900,
+        "digest": "62f9e02dad07aec256de0ad10a79528d62be4e5ae9155f0abdc9d506eeeba201",
+        "previous": "56de05b16d27a2d5a34775ecc4d7df7966c6c41aa12326ab6dda99c00eca7f8d",
+        "bytes": 1451
+      },
+      {
+        "chunkIndex": 2,
+        "firstFrame": 40,
+        "frameCount": 20,
+        "firstTimeUs": 4440800,
+        "lastTimeUs": 6503700,
+        "digest": "06ce7b607e52312b24d72024c780516becb8fb3adafffff5d7f51b4e8d6566e4",
+        "previous": "62f9e02dad07aec256de0ad10a79528d62be4e5ae9155f0abdc9d506eeeba201",
+        "bytes": 1456
+      },
+      {
+        "chunkIndex": 3,
+        "firstFrame": 60,
+        "frameCount": 20,
+        "firstTimeUs": 6613000,
+        "lastTimeUs": 8678000,
+        "digest": "7cda090e8a8b8eb0c32ffd5379876f45927b0fec8fd022a186625eabc9ec46bb",
+        "previous": "06ce7b607e52312b24d72024c780516becb8fb3adafffff5d7f51b4e8d6566e4",
+        "bytes": 1456
+      },
+      {
+        "chunkIndex": 4,
+        "firstFrame": 80,
+        "frameCount": 20,
+        "firstTimeUs": 8785200,
+        "lastTimeUs": 10850900,
+        "digest": "de1aba6ae3dd8a528aa59655989c2827e8ee9d6e70b16b487606526bf3bfc503",
+        "previous": "7cda090e8a8b8eb0c32ffd5379876f45927b0fec8fd022a186625eabc9ec46bb",
+        "bytes": 1463
+      },
+      {
+        "chunkIndex": 5,
+        "firstFrame": 100,
+        "frameCount": 20,
+        "firstTimeUs": 10960400,
+        "lastTimeUs": 13024800,
+        "digest": "d7ca6aa674962491d4bd9cad615091d14f2ad74ad427132848a8b6c5a10c4b70",
+        "previous": "de1aba6ae3dd8a528aa59655989c2827e8ee9d6e70b16b487606526bf3bfc503",
+        "bytes": 1454
+      },
+      {
+        "chunkIndex": 6,
+        "firstFrame": 120,
+        "frameCount": 20,
+        "firstTimeUs": 13133600,
+        "lastTimeUs": 15213200,
+        "digest": "ec783aaa5157dd8ddae9f702ca4fa3b6807de249af55cddb6145c5f4930611a2",
+        "previous": "d7ca6aa674962491d4bd9cad615091d14f2ad74ad427132848a8b6c5a10c4b70",
+        "bytes": 1455
+      },
+      {
+        "chunkIndex": 7,
+        "firstFrame": 140,
+        "frameCount": 20,
+        "firstTimeUs": 15318400,
+        "lastTimeUs": 17385000,
+        "digest": "ff7b9fda958044a20f20f731330953e4827800d071f6208915ce58e3f79582d4",
+        "previous": "ec783aaa5157dd8ddae9f702ca4fa3b6807de249af55cddb6145c5f4930611a2",
+        "bytes": 1467
+      },
+      {
+        "chunkIndex": 8,
+        "firstFrame": 160,
+        "frameCount": 20,
+        "firstTimeUs": 17493900,
+        "lastTimeUs": 19559200,
+        "digest": "ecb11ac7f9e56ce047709e5824609d2a90e9e54b74817e1d5ce63cc69188be51",
+        "previous": "ff7b9fda958044a20f20f731330953e4827800d071f6208915ce58e3f79582d4",
+        "bytes": 1465
+      },
+      {
+        "chunkIndex": 9,
+        "firstFrame": 180,
+        "frameCount": 20,
+        "firstTimeUs": 19666400,
+        "lastTimeUs": 21732400,
+        "digest": "0c3ed13b3e0e38b213b3e5fca25c4406b7fc36bf64077bedb829a32978a85165",
+        "previous": "ecb11ac7f9e56ce047709e5824609d2a90e9e54b74817e1d5ce63cc69188be51",
+        "bytes": 1458
+      },
+      {
+        "chunkIndex": 10,
+        "firstFrame": 200,
+        "frameCount": 20,
+        "firstTimeUs": 21841900,
+        "lastTimeUs": 23900300,
+        "digest": "9d24e8b78797ab2d230a8ecce2fab236f5e5a2ba5d7e4b2365044cc4300c8e96",
+        "previous": "0c3ed13b3e0e38b213b3e5fca25c4406b7fc36bf64077bedb829a32978a85165",
+        "bytes": 1447
+      },
+      {
+        "chunkIndex": 11,
+        "firstFrame": 220,
+        "frameCount": 20,
+        "firstTimeUs": 24009400,
+        "lastTimeUs": 26055000,
+        "digest": "f9d195aa7e6774f65e77f12b9aef7a815704466c1295c221ce4f8c8090cfe4fa",
+        "previous": "9d24e8b78797ab2d230a8ecce2fab236f5e5a2ba5d7e4b2365044cc4300c8e96",
+        "bytes": 1445
+      },
+      {
+        "chunkIndex": 12,
+        "firstFrame": 240,
+        "frameCount": 20,
+        "firstTimeUs": 26161700,
+        "lastTimeUs": 28229600,
+        "digest": "dd0c864be0b12c3acbf78906dce61b7955ed7837e8325beb1d7cfb4f4947f5aa",
+        "previous": "f9d195aa7e6774f65e77f12b9aef7a815704466c1295c221ce4f8c8090cfe4fa",
+        "bytes": 1468
+      },
+      {
+        "chunkIndex": 13,
+        "firstFrame": 260,
+        "frameCount": 20,
+        "firstTimeUs": 28339200,
+        "lastTimeUs": 30384100,
+        "digest": "2c9dedf43695003952fd64b8c366cf27bb62490248f44c04ced28225f9bf5dd8",
+        "previous": "dd0c864be0b12c3acbf78906dce61b7955ed7837e8325beb1d7cfb4f4947f5aa",
+        "bytes": 1439
+      },
+      {
+        "chunkIndex": 14,
+        "firstFrame": 280,
+        "frameCount": 20,
+        "firstTimeUs": 30492000,
+        "lastTimeUs": 32552200,
+        "digest": "815fae1a19c080e37a86680e7ff424369668e5f9f6a632c8839be53bfca6458d",
+        "previous": "2c9dedf43695003952fd64b8c366cf27bb62490248f44c04ced28225f9bf5dd8",
+        "bytes": 1460
+      },
+      {
+        "chunkIndex": 15,
+        "firstFrame": 300,
+        "frameCount": 20,
+        "firstTimeUs": 32661900,
+        "lastTimeUs": 34726200,
+        "digest": "671e68fec73d9a61bb200171ad14ef745a988e90f661aa776be5f12cb3ecc48e",
+        "previous": "815fae1a19c080e37a86680e7ff424369668e5f9f6a632c8839be53bfca6458d",
+        "bytes": 1465
+      },
+      {
+        "chunkIndex": 16,
+        "firstFrame": 320,
+        "frameCount": 20,
+        "firstTimeUs": 34836600,
+        "lastTimeUs": 36890400,
+        "digest": "d9249f400688f171fd098a7c6df0890b09ac79103e3894982ea412c925912bfc",
+        "previous": "671e68fec73d9a61bb200171ad14ef745a988e90f661aa776be5f12cb3ecc48e",
+        "bytes": 1453
+      }
+    ],
+    "voice": []
+  },
+  "preparedCursor": {
+    "generation": 8,
+    "branch": "main",
+    "revision": 12
+  },
+  "aborted": {
+    "cursor": {
+      "generation": 8,
+      "branch": "main",
+      "revision": 12
+    }
+  },
+  "sceneRestoreCommitted": false
+}

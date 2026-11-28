@@ -1,0 +1,83 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "at": "2026-11-26T16:30:14.544Z",
+      "status": 200,
+      "result": {
+        "taskId": "ecf7f3b3-bc9e-4b92-aefb-e17abfdd4257",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 24,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "私有观察中未明确记录看见箱内的钥匙，且最近一次行动未成功 look 看向道具箱，因此无法满足条件，选择原地等待。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "at": "2026-11-26T16:30:14.936Z",
+      "status": 200,
+      "result": {
+        "taskId": "ecf7f3b3-bc9e-4b92-aefb-e17abfdd4257",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "at": "2026-11-26T16:30:18.772Z",
+      "status": 200,
+      "result": {
+        "checkpointId": "8b4eb440-c84e-4e1c-86c2-073c67596885",
+        "seq": 16,
+        "cursor": {
+          "generation": 24,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "ecf7f3b3-bc9e-4b92-aefb-e17abfdd4257",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 0,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            2,
+            0.3600000166893005,
+            0
+          ],
+          "after": [
+            2,
+            0.3600000166893005,
+            0
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "at": "2026-11-26T16:30:19.460Z",
+      "status": 502,
+      "result": {
+        "error": "角色模型连接失败或超时"
+      }
+    }
+  ],
+  "monitorInstalled": "2026-11-26T16:29:56.056Z",
+  "totalActionLimit": 4,
+  "started": "2026-11-26T16:30:10.010Z",
+  "phase": [
+    "角色模型连接失败或超时"
+  ]
+}

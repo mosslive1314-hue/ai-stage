@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "url": "https://modelscope.cn/studios/Moss614/AIStage",
+  "private": true,
+  "filesAtRepositoryRoot": [
+    "Dockerfile",
+    "nginx.conf",
+    "startGateway.sh",
+    ".dockerignore",
+    "README.md"
+  ],
+  "framework": "docker",
+  "cpu": "free 2v CPU / 8G memory",
+  "port": 7860,
+  "oauth": false,
+  "plainVariables": [
+    "AI_STAGE_SSH_HOST",
+    "AI_STAGE_SSH_PORT",
+    "AI_STAGE_SSH_USER",
+    "AI_STAGE_SSH_KNOWN_HOSTS"
+  ],
+  "secretNames": [
+    "AI_STAGE_SSH_KEY_B64"
+  ],
+  "secretValuesIncluded": false,
+  "deploymentRequested": true,
+  "status": "check current UI"
+}

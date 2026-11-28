@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "studio": "https://modelscope.cn/studios/Moss614/AIStage",
+  "visibility": "experience-only",
+  "probe": "fresh Node fetch without Cookie, Authorization or studio_token",
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 2613,
+      "body": {
+        "hasAppMount": true,
+        "hasAssets": true
+      }
+    },
+    {
+      "path": "/api/nodes/get",
+      "status": 401,
+      "type": "application/json; charset=utf-8",
+      "bytes": 63,
+      "body": {
+        "code": 401,
+        "data": null,
+        "message": "Sign in to Toonflow first."
+      }
+    },
+    {
+      "path": "/api/multitenant/user/session",
+      "status": 403,
+      "type": "application/json; charset=utf-8",
+      "bytes": 81,
+      "body": {
+        "code": 403,
+        "data": null,
+        "message": "Only Toonflow pages can access account APIs."
+      }
+    }
+  ],
+  "browser": {
+    "existingModelScopeSession": true,
+    "appLoggedOutLoginPageVerified": true,
+    "reviewerUiLoginPassed": true,
+    "projects": [
+      "reviewStage2026/11/28 · 节点片场↗"
+    ],
+    "loginText": "AI STAGE\n登录\n账号\n密码\n登录",
+    "fullyAnonymousModelScopeBrowserVerified": false,
+    "limitation": "Tabbit rejects creation of isolated browser contexts; external HTTP probe is separately recorded"
+  }
+}

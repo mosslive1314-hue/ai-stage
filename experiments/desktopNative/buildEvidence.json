@@ -1,0 +1,24 @@
+{
+  "artifacts": [
+    {
+      "name": "stable-win-x64-toonflow.tar.zst",
+      "bytes": 81754887,
+      "sha256": "CEA210B97FB5FDAAA9F5726D32C16ABB66BB2D68DEA29C52C96635623BC4028B"
+    },
+    {
+      "name": "stable-win-x64-update.json",
+      "bytes": 201,
+      "sha256": "EE1F6AB0935F9ECF716F7BCA8C713CD7A2290EFA89D07D6CE5B289E3BA4C1168"
+    },
+    {
+      "name": "win-x64-toonflow-Setup.zip",
+      "bytes": 82202478,
+      "sha256": "66F6DE029F3BF6F35CC20DAF15FE636367A0C5441026A1C4C88013E340E89554"
+    }
+  ],
+  "dataDirectory": "D:\\AI Stage\\experiments\\desktopNative\\data",
+  "nativeFirstLaunchWindowObserved": true,
+  "bundledBunSignature": "Valid",
+  "nativeFullEditorVerified": false,
+  "bundledBunVersion": "1.4.4"
+}

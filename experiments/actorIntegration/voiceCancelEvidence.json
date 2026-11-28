@@ -1,0 +1,28 @@
+{
+  "mode": "calibration-tone-cancel-only; no speech recognition claim",
+  "differentAudioSameId": {
+    "status": 409,
+    "result": {
+      "error": "Sage 任务 ID 内容不同"
+    }
+  },
+  "cancel": {
+    "status": 200,
+    "result": {
+      "cancelled": true
+    }
+  },
+  "pendingReceipt": {
+    "status": 409,
+    "result": {
+      "error": "Sage 角色任务已停止"
+    }
+  },
+  "lateRestart": {
+    "status": 409,
+    "result": {
+      "error": "Sage 任务已取消，不能迟到启动"
+    }
+  },
+  "worldActionExecuted": false
+}

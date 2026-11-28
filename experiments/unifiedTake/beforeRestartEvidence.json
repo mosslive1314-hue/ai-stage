@@ -1,0 +1,18 @@
+{
+  "afterCapturePoseError": 0,
+  "boneCount": 24,
+  "cacheSegments": 2,
+  "compressedChunkBytes": 64062,
+  "conflictingChunkRejected": true,
+  "duplicateChunkExactlyOnce": true,
+  "frames": 60,
+  "maxPoseComponentError": 0,
+  "objects": 110,
+  "poseNodes": 418,
+  "rawFrameJsonCharacters": 3805098,
+  "returnPositionError": 5.551115123125783E-17,
+  "segments": 3,
+  "sessionId": "take-39fb582d-d522-42bd-baa1-9e45cbf079f3",
+  "takeId": "776183fc-637c-44c1-a4e7-8f74727e1d87",
+  "takeoverPositionError": 0
+}

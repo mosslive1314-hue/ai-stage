@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "userName": "stageReviewer",
+  "id": "859810e0-f4d9-4b0f-8514-c273224918ee",
+  "directory": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/859810e0-f4d9-4b0f-8514-c273224918ee/reviewStage",
+  "copiedFiles": [
+    "review.json",
+    "assets/ffc18dd8-54d8-4543-9375-8235a65980c5/scene.json"
+  ],
+  "sceneSha256": "dfc4944bc1ce7f146cd35cb8839099e72b1eb0f1fd9279f9d7a39a0dd0284c80",
+  "source": "existing owner scene; primitives only",
+  "copiedHistory": false,
+  "copiedCredentials": false,
+  "overwritesAllowed": false,
+  "canonicalProjectFile": "白模预演.json",
+  "canonicalNameCorrectedAfterFirstOpen": true,
+  "emptyCanvasRetainedAs": "initialEmptyCanvas.json",
+  "reviewerHistorySession": "stage_b248751d-c15d-4e01-b5de-6849f0db36bd",
+  "firstCheckpointVerified": true
+}

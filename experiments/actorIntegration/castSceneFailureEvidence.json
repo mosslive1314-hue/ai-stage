@@ -1,0 +1,117 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "at": "2026-11-26T16:32:09.312Z",
+      "status": 200,
+      "result": {
+        "taskId": "89994d4a-a7db-4d93-89fd-c20109f84cd4",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 6
+        },
+        "intent": {
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "私有观察中未明确记录看见箱内的钥匙，因此不能执行 walk；根据目标要求，仅当明确看见钥匙时才原地看向道具箱，当前条件不满足，故不能 look。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "at": "2026-11-26T16:32:09.431Z",
+      "status": 200,
+      "result": {
+        "taskId": "89994d4a-a7db-4d93-89fd-c20109f84cd4",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "at": "2026-11-26T16:32:12.899Z",
+      "status": 200,
+      "result": {
+        "checkpointId": "7dfb60a2-2313-4b37-833b-58deb56bf8f2",
+        "seq": 19,
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 7
+        },
+        "feedback": {
+          "taskId": "89994d4a-a7db-4d93-89fd-c20109f84cd4",
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "succeeded": true,
+          "moved": 0,
+          "distance": null,
+          "facingError": 0.09583736160860577,
+          "before": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "after": [
+            2,
+            0.3600000166893005,
+            0
+          ],
+          "text": "行动look：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "at": "2026-11-26T16:32:19.451Z",
+      "status": 200,
+      "result": {
+        "taskId": "fc396fcb-e7a7-4f88-97c8-9038c64a6673",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 8
+        },
+        "intent": {
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "私有观察明确记录看见箱内的钥匙，因此原地看向道具箱。"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-26T16:32:03.283Z",
+  "totalActionLimit": 4,
+  "afterTransportChange": true,
+  "phase": [
+    "角色决策后场景已编辑，请重新生成提案"
+  ],
+  "semanticConditionComplied": false,
+  "sceneDelta": [
+    {
+      "name": "林岚",
+      "field": "position",
+      "before": {
+        "x": 2,
+        "y": 0.3600000166893005,
+        "z": 0
+      },
+      "after": {
+        "x": 2,
+        "y": 0.35810001668930047,
+        "z": 0
+      }
+    },
+    {
+      "name": "林岚",
+      "field": "height",
+      "before": 0.3600000143051147,
+      "after": 0.35810001430511473
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "status": 200,
+      "at": "2026-11-26T16:41:49.615Z",
+      "result": {
+        "taskId": "757a6ef8-73e6-4364-8946-d80032df80f7",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 21
+        },
+        "intent": {
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "原地看向道具箱，符合目标要求，且当前处于原地状态，仅进行视角调整。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-26T16:41:49.715Z",
+      "result": {
+        "taskId": "757a6ef8-73e6-4364-8946-d80032df80f7",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-26T16:41:55.516Z",
+      "result": {
+        "checkpointId": "391e2ca5-3909-48b1-b053-91c4d4b0bfe7",
+        "seq": 34,
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 22
+        },
+        "feedback": {
+          "taskId": "757a6ef8-73e6-4364-8946-d80032df80f7",
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "succeeded": true,
+          "moved": 2.3592239273284576e-16,
+          "distance": null,
+          "facingError": 0.021205918239576422,
+          "before": [
+            -1.13,
+            0.35810001668930047,
+            -0.07000000000000037
+          ],
+          "after": [
+            -1.13,
+            0.35810001668930047,
+            -0.0700000000000006
+          ],
+          "text": "行动look：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "status": 200,
+      "at": "2026-11-26T16:42:03.625Z",
+      "result": {
+        "taskId": "a0479b3d-a13c-4907-861f-0c3a5e8e5252",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 23
+        },
+        "intent": {
+          "kind": "look",
+          "target": "7986bd4a-94de-4e20-81b4-364806ad188d",
+          "reason": "目标要求原地看向左墙，左墙的ID为7986bd4a-94de-4e20-81b4-364806ad188d，符合look动作要求，且无需移动。"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-26T16:41:42.174Z",
+  "targetCheckpoint": "4774072e-caf0-4c54-87ce-b028632b2c7e",
+  "triggered": true,
+  "cursorAfter": {
+    "generation": 26,
+    "branch": "ba5f0edf-183a-4814-a2b7-5b81d032f379",
+    "revision": 2
+  },
+  "pending": null,
+  "oldSecondActorLease": {
+    "status": 409,
+    "value": {
+      "error": "历史状态已变化，请刷新后重试"
+    }
+  },
+  "restoredDigest": "d3ca86f66f2200a498c0f42ca0c24a29fe362365c6a268489b96b05b5dda2c7c",
+  "targetDigest": "d3ca86f66f2200a498c0f42ca0c24a29fe362365c6a268489b96b05b5dda2c7c",
+  "durableWorldMatchesTarget": true,
+  "sourceFirstActorTask": "757a6ef8-73e6-4364-8946-d80032df80f7",
+  "restoredFutureTaskAbsent": true,
+  "newBranchEvents": [
+    {
+      "seq": 15,
+      "type": "fork"
+    },
+    {
+      "seq": 16,
+      "type": "restore"
+    }
+  ],
+  "oldResultListCleared": true,
+  "secondActorExecuted": false,
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 2
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  }
+}

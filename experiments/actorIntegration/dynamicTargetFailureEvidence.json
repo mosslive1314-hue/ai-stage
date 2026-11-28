@@ -1,0 +1,108 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:10:09.198Z",
+      "result": {
+        "taskId": "f06d7c04-09b9-4dca-92bd-94a09acdf1f8",
+        "cursor": {
+          "generation": 31,
+          "branch": "f6d23a4a-6fe3-4bca-9f35-1c93ad79a8bb",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "reason": "目标林岚在附近范围内，且任务要求走近，符合walk条件"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:10:09.708Z",
+      "goal": [
+        0.8,
+        0.36,
+        0
+      ],
+      "worldDigest": "5ef40f3dd4a158ecbcf3e0e8d268a2010d32d5c9e188d4446be0aea573debfed",
+      "actorPose": [
+        -2,
+        0.3600000166893005,
+        0
+      ],
+      "targetPose": [
+        2,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "taskId": "f06d7c04-09b9-4dca-92bd-94a09acdf1f8",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait",
+            "walk"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": false,
+          "reason": "未设置观察条件，仅核验动作与目标范围"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:10:12.893Z",
+      "worldDigest": "0c088a035bef7d821afb74a207c4a8935c85fc74e26d2e8afb82499cc2b8b020",
+      "actorPose": [
+        0.7999999999999998,
+        0.36000001668930054,
+        0
+      ],
+      "targetPose": [
+        4.040000000000002,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "checkpointId": "114c8fd4-5500-45b7-9707-9254a7123cfd",
+        "seq": 12,
+        "cursor": {
+          "generation": 31,
+          "branch": "f6d23a4a-6fe3-4bca-9f35-1c93ad79a8bb",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "f06d7c04-09b9-4dca-92bd-94a09acdf1f8",
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "succeeded": true,
+          "moved": 2.8,
+          "distance": 2.220446049250313e-16,
+          "facingError": null,
+          "before": [
+            -2,
+            0.3600000166893005,
+            0
+          ],
+          "after": [
+            0.7999999999999998,
+            0.36000001668930054,
+            0
+          ],
+          "text": "行动walk：完成；实际移动 2.800 米，距程序目标 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-27T01:09:37.039Z",
+  "scenario": "Existing six-object scene; paused world; authored ground track moves 林岚 from x=2 to x=5 at 0.8m/s when executor unpauses",
+  "targetMoved": 2.040000000000002,
+  "actualFinalTargetDistance": 3.240000000000002,
+  "falseSuccessObserved": true
+}

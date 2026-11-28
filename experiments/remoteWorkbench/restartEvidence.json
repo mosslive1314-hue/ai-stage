@@ -1,0 +1,86 @@
+{
+  "status": {
+    "status": 200,
+    "data": {
+      "cursor": {
+        "generation": 2,
+        "branch": "main",
+        "revision": 5
+      },
+      "pending": null,
+      "branches": [
+        {
+          "id": "main",
+          "name": "主线",
+          "parent": null,
+          "fork_seq": -1,
+          "head_seq": 4,
+          "revision": 5,
+          "head_checkpoint": "cca344f9-fc20-4096-8aeb-46aa3ebe3845"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "cca344f9-fc20-4096-8aeb-46aa3ebe3845",
+          "branch": "main",
+          "seq": 4,
+          "created_at": "2026-11-27T11:11:25.425Z"
+        },
+        {
+          "id": "61ef76d5-2dc4-437f-acc3-98c2adc759d0",
+          "branch": "main",
+          "seq": 3,
+          "created_at": "2026-11-27T11:10:31.116Z"
+        },
+        {
+          "id": "a0a4147c-08d6-44b0-a4ee-c997a9d5a711",
+          "branch": "main",
+          "seq": 2,
+          "created_at": "2026-11-27T11:07:04.678Z"
+        },
+        {
+          "id": "dae55566-7ea7-4c8d-8ae8-d66e9e6fcb40",
+          "branch": "main",
+          "seq": 1,
+          "created_at": "2026-11-27T11:05:59.216Z"
+        },
+        {
+          "id": "68f67fdd-3a26-4d6a-b3a4-4e4812778632",
+          "branch": "main",
+          "seq": 0,
+          "created_at": "2026-11-27T11:04:50.502Z"
+        }
+      ],
+      "controls": {
+        "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+          "owner": "ai",
+          "epoch": 0
+        },
+        "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+          "owner": "ai",
+          "epoch": 0
+        }
+      }
+    }
+  },
+  "takes": {
+    "status": 200,
+    "data": [
+      {
+        "id": "49dd10a0-0abb-4b29-990b-f1887308a652",
+        "branch": "main",
+        "status": "complete",
+        "frameCount": 58,
+        "segmentCount": 3,
+        "lastTimeUs": 101986800,
+        "createdAt": "2026-11-27T11:06:03.434Z"
+      }
+    ]
+  },
+  "authenticatedSessionPreserved": true,
+  "sessionId": "stage_968d2342-cf5e-4513-892f-102d240f9cf7",
+  "generationBefore": 1,
+  "generationAfter": 2,
+  "headCheckpointUnchanged": true,
+  "takeListUnchanged": true
+}

@@ -1,0 +1,146 @@
+{
+  "steps": [
+    {
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "taskId": "0871e26f-de5c-4a3e-965e-c5d0ff739da3",
+      "kind": "wait",
+      "positionBefore": [
+        2,
+        0.35810001668930047,
+        0
+      ],
+      "positionAfter": [
+        2,
+        0.3581000166893006,
+        0
+      ],
+      "rootRotationChangeDegrees": 0,
+      "authorization": {
+        "allowedKinds": [
+          "wait"
+        ],
+        "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+        "observed": false,
+        "completed": false,
+        "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+      },
+      "authorizationPersisted": true,
+      "feedback": {
+        "taskId": "0871e26f-de5c-4a3e-965e-c5d0ff739da3",
+        "kind": "wait",
+        "target": null,
+        "succeeded": true,
+        "moved": 0,
+        "distance": null,
+        "facingError": null,
+        "before": [
+          2,
+          0.35810001668930047,
+          0
+        ],
+        "after": [
+          2,
+          0.3581000166893006,
+          0
+        ],
+        "text": "行动wait：完成；实际移动 0.000 米。",
+        "reason": "runtime-measurement"
+      }
+    },
+    {
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "taskId": "9c8f0cad-ed5e-4f79-b6f6-3fb88115f8d2",
+      "kind": "look",
+      "positionBefore": [
+        -1.1299999999999994,
+        0.35810001668930047,
+        -0.0700000000000002
+      ],
+      "positionAfter": [
+        -1.1299999999999997,
+        0.3581000166893005,
+        -0.07000000000000031
+      ],
+      "rootRotationChangeDegrees": 41.25861007212985,
+      "authorization": {
+        "allowedKinds": [
+          "look",
+          "wait"
+        ],
+        "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+        "observed": true,
+        "completed": false,
+        "reason": "程序已核验任务条件与行动范围"
+      },
+      "authorizationPersisted": true,
+      "feedback": {
+        "taskId": "9c8f0cad-ed5e-4f79-b6f6-3fb88115f8d2",
+        "kind": "look",
+        "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+        "succeeded": true,
+        "moved": 2.482534153247273e-16,
+        "distance": null,
+        "facingError": 0.05113899237982037,
+        "before": [
+          -1.1299999999999994,
+          0.35810001668930047,
+          -0.0700000000000002
+        ],
+        "after": [
+          -1.1299999999999997,
+          0.3581000166893005,
+          -0.07000000000000031
+        ],
+        "text": "行动look：完成；实际移动 0.000 米。",
+        "reason": "runtime-measurement"
+      }
+    },
+    {
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "taskId": "981bf3d2-5b16-4038-a2a8-af612b83c57c",
+      "kind": "wait",
+      "positionBefore": [
+        -1.1299999999999997,
+        0.3581000166893005,
+        -0.07000000000000031
+      ],
+      "positionAfter": [
+        -1.1299999999999994,
+        0.3581000166893005,
+        -0.07000000000000026
+      ],
+      "rootRotationChangeDegrees": 0,
+      "authorization": {
+        "allowedKinds": [
+          "wait"
+        ],
+        "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+        "observed": true,
+        "completed": true,
+        "reason": "最近本人已成功完成指定行动，只允许等待"
+      },
+      "authorizationPersisted": true,
+      "feedback": {
+        "taskId": "981bf3d2-5b16-4038-a2a8-af612b83c57c",
+        "kind": "wait",
+        "target": null,
+        "succeeded": true,
+        "moved": 2.2887833992611187e-16,
+        "distance": null,
+        "facingError": null,
+        "before": [
+          -1.1299999999999997,
+          0.3581000166893005,
+          -0.07000000000000031
+        ],
+        "after": [
+          -1.1299999999999994,
+          0.3581000166893005,
+          -0.07000000000000026
+        ],
+        "text": "行动wait：完成；实际移动 0.000 米。",
+        "reason": "runtime-measurement"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "model": {
+    "status": 200,
+    "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+    "cursor": {
+      "generation": 16,
+      "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+      "revision": 7
+    },
+    "checkpointId": "373d312f-e3f6-4daf-aae0-65a6c8a14669",
+    "intent": {
+      "kind": "wait",
+      "target": null,
+      "reason": "观察记录中没有明确记有箱内钥匙，无法确认是否需要走到道具箱，因此原地等待。"
+    }
+  },
+  "messages": [
+    "分支现场已恢复，旧任务凭据已失效。",
+    "模型选择等待，已停止本轮连续决策"
+  ],
+  "result": "行动wait：完成；实际移动 0.000 米。"
+}

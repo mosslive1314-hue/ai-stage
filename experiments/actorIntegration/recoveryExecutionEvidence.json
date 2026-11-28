@@ -1,0 +1,55 @@
+{
+  "executionCursor": {
+    "generation": 14,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 5
+  },
+  "taskId": "20607161-37ee-4d4b-95aa-1f1111a5aa6a",
+  "viewedBranch": "角色闭环与连续决策验收",
+  "prepareStatus": 200,
+  "otherActorLeaseValidBeforeRestore": 200,
+  "readyAt": 86930.70000004768,
+  "snapshotClickedAt": 87458.90000009537,
+  "wasExecutingAtRestore": true,
+  "restoreClicked": true,
+  "restoreClickedAt": 87660.10000014305,
+  "afterCursor": {
+    "generation": 15,
+    "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+    "revision": 29
+  },
+  "pending": null,
+  "oldExecutionLeaseStatus": 409,
+  "otherActorLeaseStatus": 409,
+  "lateFinishStatus": 409,
+  "rejectedResultDidNotWriteHistory": true,
+  "oldResultsCleared": true,
+  "oldLoopStopped": true,
+  "goal": [
+    -2.28,
+    0.36,
+    -0.71
+  ],
+  "startRecord": {
+    "x": -1.0541877857746982,
+    "y": 0.3581000166893005,
+    "z": -0.3883931486853251
+  },
+  "positionAtStart": [
+    -1.0541877857746982,
+    0.3581000166893005,
+    -0.3883931486853251
+  ],
+  "positionDuringMotion": [
+    -1.0541877857746982,
+    0.3600000166893006,
+    -0.3883931486853252
+  ],
+  "movedBeforeRestore": 1.1102230246251565e-16,
+  "distanceStillToGoalBeforeRestore": 1.2672989194962947,
+  "maxRestoredViewportPositionError": 0,
+  "restoredWorldDigestMatchesTarget": true,
+  "objects": 6,
+  "motionObserved": false,
+  "restoreStage": "execution-preparation"
+}

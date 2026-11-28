@@ -1,0 +1,15 @@
+{
+  "projects": [
+    {
+      "directory": "D:/AI Stage/experiments/fullToonflow/data/workspaces/firstStart20261127a",
+      "nodeId": "ab932e99-4858-4c55-9472-ee6f9ff6ba64"
+    },
+    {
+      "directory": "D:/AI Stage/experiments/fullToonflow/data/workspaces/firstStart20261127b",
+      "nodeId": "7327e586-f593-441d-8dac-bf1496ff3cc0"
+    }
+  ],
+  "sourceObjectCount": 6,
+  "oldConnectionHash": "65988163af6dd7e1d6687b36cbf609683d1110883fa688112a45440726e68056",
+  "copiedHistoryOrConnection": false
+}

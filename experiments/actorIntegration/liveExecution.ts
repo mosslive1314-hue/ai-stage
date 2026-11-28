@@ -1,0 +1,75 @@
+import { createSceneViewport } from "@stage/sceneViewport";
+import { readWorldSnapshot } from "@stage/worldSnapshot";
+import { createWorldHistoryClient } from "@stage/worldHistoryClient";
+import { createWorldActorExecutor } from "@stage/worldActorAction";
+import { changeWorldControl } from "@stage/worldControl";
+const ensure = (value: unknown, message: string) => { if (!value) throw new Error(message); };
+export async function run() {
+  const config = await fetch('/@fs/D:/AI%20Stage/experiments/actorIntegration/data/connection.json').then(response => response.json());
+  const sessionId = 'live-' + crypto.randomUUID();
+  const client = createWorldHistoryClient(async () => JSON.stringify({ ...config, sessionId }));
+  const saved = await fetch('/@fs/D:/AI%20Stage/experiments/snapshotProtocol/worldSnapshot.json').then(response => response.json());
+  const parsed = await readWorldSnapshot(saved);
+  let document = parsed.scene;
+  const canvas = window.document.querySelector('#view') as HTMLCanvasElement;
+  const viewport = createSceneViewport(canvas, { document, loadModel: async () => { throw new Error('Built-in scene only'); }, onSelect: () => {}, onTransform: () => {}, onViewChange: () => {}, onError: console.error,
+    onGravitySettled: placements => { const values = new Map(placements.map(value => [value.id, value])); document = { ...document, objects: document.objects.map(object => ({ ...object, ...values.get(object.id) })) }; } });
+  await viewport.whenReady(); await viewport.loadWorldSnapshot(saved); viewport.setNavigationEnabled(true);
+  const readyDeadline = performance.now() + 10000;
+  while (viewport.runtimeProbe.physics().records.some((record: any) => record.fallSpeed > 0) && performance.now() < readyDeadline) await new Promise(resolve => setTimeout(resolve, 50));
+  const executor = createWorldActorExecutor(viewport, client, () => document, async value => { document = value; viewport.sync(value); });
+  const capture = () => viewport.saveWorldSnapshot();
+  await client.initialize(await capture());
+  let state = await client.status();
+  const actor = Object.keys(state.controls)[0]!;
+  const target = document.objects.find(object => object.name === 'obstacle13')!;
+  const objective = `走到 ${target.name} 旁边，不要声称已经到达。`;
+  const proposal = await client.actorPlan(state.cursor, actor, objective);
+  ensure(proposal.intent.kind === 'walk' && proposal.intent.target === target.id, 'Wrong real model intent');
+  (window as any).actorLive = { phase: 'executing', viewport, executor, client, actor, target, proposal, readDocument: () => document };
+  const feedback = await executor.run(proposal);
+  Object.assign((window as any).actorLive, { feedback, phase: 'wait' });
+  ensure(feedback.succeeded && feedback.moved > .05 && feedback.distance! < .35, 'Actual action failed: ' + JSON.stringify(feedback));
+  state = await client.status();
+  const head = state.branches.find(branch => branch.id === state.cursor.branch)!.head_checkpoint;
+  const history = await client.history(head, actor);
+  ensure(history.events.some((event: any) => event.payload.action?.feedback?.taskId === proposal.taskId), 'Missing actual feedback in history');
+  const next = await client.actorPlan(state.cursor, actor, `上一动作的执行结果已经写入历史。若已到达目标，原地等待，不要重复走。`);
+  ensure(next.intent.kind === 'wait', 'Model did not use completed action feedback');
+  const waitFeedback = await executor.run(next);
+  Object.assign((window as any).actorLive, { waitFeedback, phase: 'look' });
+  ensure(waitFeedback.succeeded && waitFeedback.moved <= .1, 'Wait action did not hold position');
+  state = await client.status();
+  const look = await client.actorPlan(state.cursor, actor, `原地看向 ${target.name}，不要走动。`);
+  ensure(look.intent.kind === 'look' && look.intent.target === target.id, 'Wrong look intent');
+  const lookFeedback = await executor.run(look);
+  Object.assign((window as any).actorLive, { lookFeedback });
+  ensure(lookFeedback.succeeded, 'Actual facing verification failed');
+  state = await client.status();
+  (window as any).actorLive.phase = 'takeover';
+  // Request another real walk, then take control after its execution starts.
+  const secondTarget = document.objects.filter(object => object.visible && object.name.startsWith('obstacle') && object.id !== target.id).find(object => {
+    const p = viewport.getObjectPlacements(true).find(value => value.id === actor)!.position;
+    return Math.hypot(object.position.x - p.x, object.position.z - p.z) > 4 && Math.hypot(object.position.x - p.x, object.position.z - p.z) < 9;
+  })!;
+  const second = await client.actorPlan(state.cursor, actor, `走到 ${secondTarget.name} 旁边。`);
+  const pending = executor.run(second).then(value => ({ value, error: null }), error => ({ value: null, error: String(error) }));
+  await new Promise(resolve => setTimeout(resolve, 1800));
+  executor.stop(actor);
+  const stopped = changeWorldControl(document, viewport.getObjectPlacements(true), actor, 'human', []);
+  document = stopped.document; viewport.sync(document); await viewport.whenReady();
+  state = await client.status();
+  await client.save(state.cursor, await capture(), { type: 'transfer', actor, owner: 'human', suspendedTracks: stopped.suspendedTracks });
+  const atStop = viewport.getObjectPlacements(true).find(value => value.id === actor)!.position;
+  const interrupted = await pending;
+  await new Promise(resolve => setTimeout(resolve, 1500));
+  const afterStop = viewport.getObjectPlacements(true).find(value => value.id === actor)!.position;
+  const takeoverDrift = Math.hypot(afterStop.x - atStop.x, afterStop.y - atStop.y, afterStop.z - atStop.z);
+  ensure(interrupted.error && takeoverDrift < 1e-5, 'Old action kept moving after takeover');
+  let staleExecutionRejected = false;
+  try { await executor.run(second); } catch { staleExecutionRejected = true; }
+  ensure(staleExecutionRejected, 'Old intent executed after takeover');
+  const report = { sessionId, objects: document.objects.length, model: proposal.model, feedback, waitFeedback, lookFeedback, nextIntent: next.intent, feedbackReadByNextDecision: next.intent.kind === 'wait', interrupted: interrupted.error, takeoverDrift, staleExecutionRejected, note: 'Native world simulation and wall-clock execution; no direct position assignment to the goal.' };
+  (window as any).actorLive.report = report; (window as any).actorLive.phase = 'complete';
+  return report;
+}

@@ -1,0 +1,11 @@
+{
+  "crossAccountFileRead": [
+    {
+      "status": 403
+    },
+    {
+      "status": 403
+    }
+  ],
+  "crossAccountHistory": 403
+}

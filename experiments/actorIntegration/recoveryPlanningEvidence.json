@@ -1,0 +1,19 @@
+{
+  "requestId": "a994f39f-1d28-4a18-a1b8-701c5cd1b9ba",
+  "cursor": {
+    "generation": 12,
+    "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+    "revision": 28
+  },
+  "requestSentAt": 77350.59999990463,
+  "clickedWhilePlanning": true,
+  "millisBeforeFork": 1058.2000000476837,
+  "clicked": true,
+  "observer": {
+    "status": 409,
+    "error": "世界现场正在恢复，暂不接受写入"
+  },
+  "uiRestored": true,
+  "oldResultsCleared": true,
+  "oldStopButtonAbsent": true
+}

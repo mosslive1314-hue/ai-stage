@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-28",
+  "image": "sha256:49a6b7070e586c528a4067b59ed40110aa63d28a509f84c1d5afef098257f993",
+  "builtOn": "linux-arm64 DGX",
+  "nginxVersion": "1.30.8",
+  "user": "stage",
+  "memoryLimitMb": 256,
+  "cpuLimit": 0.5,
+  "bind": "127.0.0.1:17860:7860",
+  "healthBeforeStop": "healthy",
+  "initialFailure": "Nginx default temporary directory permissions",
+  "fixedWithTemporaryPathsAndStderrLogging": true,
+  "actualSshTransportVerified": true,
+  "privateValidationContainerStopped": true,
+  "temporaryValidationTunnelsStopped": true,
+  "createdStudio": false,
+  "studioHttpsVerified": false,
+  "studioIframeLoginVerified": false,
+  "studioX86BuildVerified": false,
+  "publiclyPublished": false,
+  "contestSubmitted": false
+}

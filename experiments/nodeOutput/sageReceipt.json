@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "receipt": {
+    "delegateId": "task_6964b790f81a",
+    "taskId": "7b367ccc-7752-4897-bb99-84a3efe2c0c2",
+    "content": "行动look：完成；实际移动 0.000 米，目标移动 0.000 米。",
+    "actualFeedbackReturned": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "panel": "Take 已保存：48 帧已落盘\n\n开始录制\n刷新 Take\nTake\n选择记录\n2026-11-28T01:33:39.527Z · 48 帧 · complete\n2026-11-27T12:00:27.357Z · 4 帧 · complete\n2026-11-27T11:48:38.692Z · 1 帧 · complete\n2026-11-27T11:44:51.776Z · 75 帧 · complete\n2026-11-27T11:06:03.434Z · 58 帧 · complete\n打开回看",
+  "selected": "fa6b5eb9-988f-4fd5-9dd5-b16e49f67527",
+  "measure": {
+    "requests": [
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 496.7000000476837
+      },
+      {
+        "op": "save",
+        "status": 200,
+        "ms": 1113.1999998092651
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 483.7999999523163
+      },
+      {
+        "op": "takeStart",
+        "status": 200,
+        "ms": 588.5
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 497.2000000476837
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 486.90000009536743
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 479.7000000476837
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 964.5
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 468.2999999523163
+      },
+      {
+        "op": "takeAppend",
+        "status": 200,
+        "ms": 580.9000000953674
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 484.19999980926514
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 484.2000000476837
+      },
+      {
+        "op": "takeAppend",
+        "status": 200,
+        "ms": 1052.4000000953674
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 481.2000000476837
+      },
+      {
+        "op": "authority",
+        "status": 200,
+        "ms": 494.69999980926514
+      },
+      {
+        "op": "takeAppend",
+        "status": 200,
+        "ms": 1014.5999999046326
+      },
+      {
+        "op": "takeInfo",
+        "status": 200,
+        "ms": 876.7999999523163
+      },
+      {
+        "op": "takeStop",
+        "status": 200,
+        "ms": 506.89999985694885
+      },
+      {
+        "op": "takeList",
+        "status": 200,
+        "ms": 489.2000000476837
+      }
+    ],
+    "startedAt": 360290.40000009537
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-28",
+  "dependencies": [
+    {
+      "name": "Toonflow / TrumanMap",
+      "source": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "license": "MIT",
+      "included": "complete modified source tree",
+      "upstreamCommit": null,
+      "snapshotIdentity": "per-file hashes in sourceManifest.json"
+    },
+    {
+      "name": "Sage-Interaction",
+      "source": "https://github.com/InternLM/Sage-Interaction",
+      "commit": "d3bc2703e0e7f4ec357fc3c73153dd9e9332f9d3",
+      "license": "Apache-2.0",
+      "included": "deployment adapters and patches; upstream fetched separately"
+    },
+    {
+      "name": "OpenFilm",
+      "source": "https://github.com/openfilm/openfilm",
+      "commit": "327ef4c86ceab07122a145c0d6d984045af7c295",
+      "license": "MIT",
+      "included": "deployment render adapter; upstream fetched separately"
+    },
+    {
+      "name": "vork",
+      "source": "https://github.com/voyager-so/vork",
+      "commit": "bc228cba5b0b3554ef97b50954bdd8f9a0ad0256",
+      "license": "vork Preview License; source-available",
+      "included": "offline exporter in modified node; upstream optional"
+    }
+  ],
+  "verifiedRuntime": {
+    "bun": "1.4.3",
+    "nodeArm64": "24.22.3",
+    "playwright": "1.61.1",
+    "reasonerModel": "Qwen3-4B-Instruct-2507",
+    "reasonerContainer": "nvcr.io/nvidia/vllm:26.02-py3",
+    "sageBaseImage": "fish-speech-server:latest (existing node cache, not a clean reproducible base)"
+  },
+  "weightsIncluded": false,
+  "ownCodePublicationLicenseConfirmed": true,
+  "ownCodePublicationLicense": "MIT",
+  "licenseSelectionBasis": "User requested determining the license and publicly releasing the source; existing third-party licenses are retained"
+}

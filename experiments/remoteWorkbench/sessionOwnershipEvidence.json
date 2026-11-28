@@ -1,0 +1,9 @@
+{
+  "directory": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/7130898d-a5e8-41f0-814f-d75ec478a725/isolatedStage",
+  "nodeId": "61040b32-f6a1-41fa-b0fe-41cdcc3e5ba6",
+  "sessionId": "stage_72880967-5523-45cb-b224-afe6b6b454aa",
+  "setup": 200,
+  "ownUninitialized": 404,
+  "foreignSessionOnOwnScene": 403,
+  "differentSessions": true
+}

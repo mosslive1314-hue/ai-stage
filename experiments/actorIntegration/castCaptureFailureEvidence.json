@@ -1,0 +1,95 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "at": "2026-11-26T16:36:32.687Z",
+      "status": 200,
+      "result": {
+        "taskId": "41cd0e09-6c75-4c72-8e6b-2cd753d8b44a",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 9
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "根据目标要求，需原地等待，且当前已处于等待状态，无需移动或转向。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "at": "2026-11-26T16:36:32.813Z",
+      "status": 200,
+      "result": {
+        "taskId": "41cd0e09-6c75-4c72-8e6b-2cd753d8b44a",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "at": "2026-11-26T16:36:36.425Z",
+      "status": 200,
+      "result": {
+        "checkpointId": "8642484f-1074-48ae-a626-c3f26f80e61f",
+        "seq": 22,
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 10
+        },
+        "feedback": {
+          "taskId": "41cd0e09-6c75-4c72-8e6b-2cd753d8b44a",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 0,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "after": [
+            2,
+            0.3600000166893006,
+            0
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "at": "2026-11-26T16:36:42.763Z",
+      "status": 200,
+      "result": {
+        "taskId": "39348418-e0e6-4ac2-8519-d9ae440a6bf9",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 11
+        },
+        "intent": {
+          "kind": "look",
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "reason": "目标要求原地看向后墙，且当前位置已靠近后墙，符合look条件，无需移动。"
+        }
+      }
+    }
+  ],
+  "limit": 3,
+  "scope": "Mechanical scheduling, waiting role retirement and total cap; does not claim conditional goal semantics fixed",
+  "started": "2026-11-26T16:36:28.753Z",
+  "phase": [
+    "角色决策后场景已编辑，请重新生成提案"
+  ],
+  "note": "Allowing gravity document commits alone was insufficient: checkpoint capture also ran before the stopped actor settled."
+}

@@ -1,0 +1,35 @@
+{
+  "cursor": {
+    "generation": 34,
+    "branch": "9434cf79-458b-4e38-83a5-a04e0b731a5a",
+    "revision": 11
+  },
+  "cases": [
+    {
+      "name": "selfReference",
+      "status": 400,
+      "result": {
+        "error": "前次行动引用无效"
+      }
+    },
+    {
+      "name": "otherActorFailure",
+      "status": 409,
+      "result": {
+        "error": "前次失败不属于该角色当前分支和代次"
+      }
+    },
+    {
+      "name": "oldBranchAndGenerationFailure",
+      "status": 409,
+      "result": {
+        "error": "前次失败不属于该角色当前分支和代次"
+      }
+    }
+  ],
+  "restoredCursor": {
+    "generation": 35,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 5
+  }
+}

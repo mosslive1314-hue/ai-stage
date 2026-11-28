@@ -1,0 +1,74 @@
+{
+  "origin": "https://moss614-aistage.ms.show",
+  "resourceErrors": [
+    {
+      "path": "/assets/icon-B4wXzBqc.js",
+      "status": 502,
+      "ms": 20874.900000095367
+    },
+    {
+      "path": "/assets/use-id-CUTc7boY.js",
+      "status": 502,
+      "ms": 20875
+    },
+    {
+      "path": "/assets/use-form-item-CxmQk6lC.js",
+      "status": 502,
+      "ms": 20876.599999904633
+    },
+    {
+      "path": "/assets/css-BtD6s_u6.js",
+      "status": 502,
+      "ms": 20863.5
+    },
+    {
+      "path": "/assets/config-provider-BTZ0AHKM.js",
+      "status": 502,
+      "ms": 20874
+    },
+    {
+      "path": "/assets/css-C8jHokMR.js",
+      "status": 502,
+      "ms": 20863
+    },
+    {
+      "path": "/assets/css-CYcPcicO.js",
+      "status": 502,
+      "ms": 20874
+    },
+    {
+      "path": "/assets/css-CfEkCzBv.css",
+      "status": 502,
+      "ms": 20875.799999952316
+    },
+    {
+      "path": "/assets/css-tYtDR9oO.css",
+      "status": 502,
+      "ms": 20873.900000095367
+    },
+    {
+      "path": "/assets/css-C3tX10zG.css",
+      "status": 502,
+      "ms": 20875.10000014305
+    },
+    {
+      "path": "/assets/css-Wv38huFO.css",
+      "status": 502,
+      "ms": 20873.199999809265
+    },
+    {
+      "path": "/assets/index-BkuDBBVk.css",
+      "status": 502,
+      "ms": 20874.400000095367
+    }
+  ],
+  "largeResources": [
+    {
+      "path": "/assets/vue-tDbRCEmJ.js",
+      "status": 200,
+      "ms": 23626.200000047684,
+      "encoded": 2015147,
+      "decoded": 9602896
+    }
+  ]
+}

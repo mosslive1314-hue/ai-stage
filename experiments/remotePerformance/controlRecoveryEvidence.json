@@ -1,0 +1,52 @@
+{
+  "takeId": "dfaf32d9-2460-417a-a601-5aaf489850e8",
+  "status": "complete",
+  "frames": [
+    {
+      "index": 0,
+      "timeUs": 10300,
+      "eventSeq": 12
+    },
+    {
+      "index": 1,
+      "timeUs": 120500,
+      "eventSeq": 12
+    },
+    {
+      "index": 2,
+      "timeUs": 5981600,
+      "eventSeq": 13
+    },
+    {
+      "index": 3,
+      "timeUs": 6084400,
+      "eventSeq": 13
+    },
+    {
+      "index": 4,
+      "timeUs": 10426900,
+      "eventSeq": 14
+    },
+    {
+      "index": 5,
+      "timeUs": 10989000,
+      "eventSeq": 14
+    }
+  ],
+  "cursor": {
+    "generation": 8,
+    "branch": "main",
+    "revision": 15
+  },
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 2
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "normalSamplingPausedDuringWorkspaceMutation": true
+}

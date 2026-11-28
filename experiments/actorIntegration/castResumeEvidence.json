@@ -1,0 +1,140 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "at": "2026-11-26T16:42:59.275Z",
+      "status": 200,
+      "result": {
+        "taskId": "2a529a0b-bdc0-4846-a9da-dbb7c005a29f",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "cursor": {
+          "generation": 26,
+          "branch": "ba5f0edf-183a-4814-a2b7-5b81d032f379",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "objective要求原地等待，且当前无需移动或改变位置。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "at": "2026-11-26T16:42:59.691Z",
+      "status": 200,
+      "result": {
+        "taskId": "2a529a0b-bdc0-4846-a9da-dbb7c005a29f",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "at": "2026-11-26T16:43:05.783Z",
+      "status": 200,
+      "result": {
+        "checkpointId": "52d290b7-6025-433a-908d-5fbb06759927",
+        "seq": 18,
+        "cursor": {
+          "generation": 26,
+          "branch": "ba5f0edf-183a-4814-a2b7-5b81d032f379",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "2a529a0b-bdc0-4846-a9da-dbb7c005a29f",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 2.8609792490763985e-16,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            -1.1299999999999997,
+            0.35810001668930047,
+            -0.07000000000000002
+          ],
+          "after": [
+            -1.1299999999999994,
+            0.35810001668930047,
+            -0.0700000000000002
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "at": "2026-11-26T16:43:12.022Z",
+      "status": 200,
+      "result": {
+        "taskId": "4262acf3-7071-49c6-9ad5-3caa7c7b1438",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 26,
+          "branch": "ba5f0edf-183a-4814-a2b7-5b81d032f379",
+          "revision": 5
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "objective要求原地等待，无需移动或转向。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "at": "2026-11-26T16:43:12.443Z",
+      "status": 200,
+      "result": {
+        "taskId": "4262acf3-7071-49c6-9ad5-3caa7c7b1438",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "at": "2026-11-26T16:43:18.766Z",
+      "status": 200,
+      "result": {
+        "checkpointId": "18e6cbfa-1bb6-41a4-8f6e-11339d865449",
+        "seq": 20,
+        "cursor": {
+          "generation": 26,
+          "branch": "ba5f0edf-183a-4814-a2b7-5b81d032f379",
+          "revision": 6
+        },
+        "feedback": {
+          "taskId": "4262acf3-7071-49c6-9ad5-3caa7c7b1438",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 0,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            2,
+            0.3600000166893005,
+            0
+          ],
+          "after": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "limit": 4,
+  "started": "2026-11-26T16:42:52.783Z",
+  "phase": [
+    "所有参与角色均选择等待，本轮调度结束"
+  ],
+  "uiResults": "周禾：行动wait：完成；实际移动 0.000 米。\n林岚：行动wait：完成；实际移动 0.000 米。",
+  "finished": "2026-11-26T16:44:06.370Z",
+  "privateProbeStateAbsent": true
+}

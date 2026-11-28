@@ -1,0 +1,310 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "status": 200,
+      "at": "2026-11-27T00:39:24.639Z",
+      "result": {
+        "taskId": "0871e26f-de5c-4a3e-965e-c5d0ff739da3",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "checkpointId": "6d26ecc4-468b-45f1-b835-7ac9254dcc9e",
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 4
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "本人的私有观察未明确记录看见箱内的钥匙，且最近一次行动为 look 的条件不满足，因此只能原地等待。"
+        },
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": false,
+          "completed": false,
+          "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+        },
+        "contract": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observationId": "3374240b-b3ab-47e2-98e6-1e7dd7c517d3",
+          "stopAfterSuccess": true
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T00:39:24.783Z",
+      "result": {
+        "taskId": "0871e26f-de5c-4a3e-965e-c5d0ff739da3",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": false,
+          "completed": false,
+          "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T00:39:26.684Z",
+      "result": {
+        "checkpointId": "9da03fc2-1858-4562-9b5b-9bc69aa47e6a",
+        "seq": 25,
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 5
+        },
+        "feedback": {
+          "taskId": "0871e26f-de5c-4a3e-965e-c5d0ff739da3",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 0,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "after": [
+            2,
+            0.3581000166893006,
+            0
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "status": 200,
+      "at": "2026-11-27T00:39:34.971Z",
+      "result": {
+        "taskId": "9c8f0cad-ed5e-4f79-b6f6-3fb88115f8d2",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "checkpointId": "fb92ee45-2af2-438f-90b9-4ab446f04ea3",
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 6
+        },
+        "intent": {
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "本人的私有观察明确记录看见箱内的钥匙，满足原地看向道具箱的条件。"
+        },
+        "authorization": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": true,
+          "completed": false,
+          "reason": "程序已核验任务条件与行动范围"
+        },
+        "contract": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observationId": "3374240b-b3ab-47e2-98e6-1e7dd7c517d3",
+          "stopAfterSuccess": true
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T00:39:35.090Z",
+      "result": {
+        "taskId": "9c8f0cad-ed5e-4f79-b6f6-3fb88115f8d2",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": true,
+          "completed": false,
+          "reason": "程序已核验任务条件与行动范围"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T00:39:37.150Z",
+      "result": {
+        "checkpointId": "4c9ccfe3-f197-4c05-9a4a-f6554caac111",
+        "seq": 27,
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 7
+        },
+        "feedback": {
+          "taskId": "9c8f0cad-ed5e-4f79-b6f6-3fb88115f8d2",
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "succeeded": true,
+          "moved": 2.482534153247273e-16,
+          "distance": null,
+          "facingError": 0.05113899237982037,
+          "before": [
+            -1.1299999999999994,
+            0.35810001668930047,
+            -0.0700000000000002
+          ],
+          "after": [
+            -1.1299999999999997,
+            0.3581000166893005,
+            -0.07000000000000031
+          ],
+          "text": "行动look：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "status": 200,
+      "at": "2026-11-27T00:39:42.761Z",
+      "result": {
+        "taskId": "981bf3d2-5b16-4038-a2a8-af612b83c57c",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "checkpointId": "67cfc94e-1ead-4825-836a-d2a4f85236ce",
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 8
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "最近一次行动已成功完成 look 看向道具箱，根据规则应原地等待。"
+        },
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": true,
+          "completed": true,
+          "reason": "最近本人已成功完成指定行动，只允许等待"
+        },
+        "contract": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observationId": "3374240b-b3ab-47e2-98e6-1e7dd7c517d3",
+          "stopAfterSuccess": true
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T00:39:42.878Z",
+      "result": {
+        "taskId": "981bf3d2-5b16-4038-a2a8-af612b83c57c",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "observed": true,
+          "completed": true,
+          "reason": "最近本人已成功完成指定行动，只允许等待"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T00:39:44.853Z",
+      "result": {
+        "checkpointId": "cf855bda-a6d9-44a8-ad6b-1958d8e46938",
+        "seq": 29,
+        "cursor": {
+          "generation": 28,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 9
+        },
+        "feedback": {
+          "taskId": "981bf3d2-5b16-4038-a2a8-af612b83c57c",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 2.2887833992611187e-16,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            -1.1299999999999997,
+            0.3581000166893005,
+            -0.07000000000000031
+          ],
+          "after": [
+            -1.1299999999999994,
+            0.3581000166893005,
+            -0.07000000000000026
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "guards": [
+    {
+      "case": "same request ID with condition removed",
+      "status": 409,
+      "result": {
+        "error": "同一角色任务 ID 的内容不一致"
+      }
+    },
+    {
+      "case": "original contradictory look replayed at execution gate",
+      "status": 409,
+      "result": {
+        "error": "执行动作与服务器保存的提案不一致，拒绝派发"
+      }
+    }
+  ],
+  "started": "2026-11-27T00:39:18.272Z",
+  "originalFailure": "castSceneFailureEvidence.json",
+  "rawHistoricalIntent": {
+    "kind": "look",
+    "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+    "reason": "私有观察中未明确记录看见箱内的钥匙，因此不能执行 walk；根据目标要求，仅当明确看见钥匙时才原地看向道具箱，当前条件不满足，故不能 look。"
+  },
+  "finished": "2026-11-27T00:40:22.786Z",
+  "phase": [
+    "所有参与角色均选择等待，本轮调度结束"
+  ],
+  "uiResults": "林岚：行动wait：完成；实际移动 0.000 米。\n周禾：行动look：完成；实际移动 0.000 米。\n周禾：行动wait：完成；实际移动 0.000 米。"
+}

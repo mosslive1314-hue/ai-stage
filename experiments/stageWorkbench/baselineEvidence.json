@@ -1,0 +1,27 @@
+{
+  "cursor": {
+    "generation": 39,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 6
+  },
+  "head": "3f3c0662-24d4-4fee-9a44-425f00844a09",
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 2
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "main": {
+    "id": "main",
+    "name": "主线",
+    "parent": null,
+    "fork_seq": -1,
+    "head_seq": 4,
+    "revision": 5,
+    "head_checkpoint": "724b7d80-8489-4f23-b279-a335a7fcef2a"
+  }
+}

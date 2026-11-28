@@ -1,0 +1,18 @@
+{
+  "modelStatus": 200,
+  "modelIds": [
+    "ai-stage-reasoner"
+  ],
+  "sageStatus": 200,
+  "sageReady": true,
+  "sageBackend": {
+    "ready": true,
+    "model": "ai-stage-world-executor"
+  },
+  "sageAvailableSessions": 1,
+  "worldBridgeModelsStatus": 200,
+  "worldBridgeModelIds": [
+    "ai-stage-world-executor"
+  ],
+  "source": "Local forwarded health checks plus remote loopback relay GET /v1/models"
+}

@@ -1,0 +1,59 @@
+{
+  "node": {
+    "cursor": {
+      "generation": 9,
+      "branch": "main",
+      "revision": 16
+    },
+    "pending": null,
+    "services": {
+      "checkedAt": "2026-11-28T02:16:32.274Z",
+      "history": {
+        "ready": true,
+        "message": "历史与 Take 服务已连接"
+      },
+      "model": {
+        "configured": true,
+        "ready": true,
+        "name": "ai-stage-reasoner",
+        "message": "模型接口可达，已发现指定模型"
+      },
+      "sage": {
+        "configured": true,
+        "ready": true,
+        "message": "Sage 工作进程已就绪"
+      },
+      "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+    }
+  },
+  "originalLocal": {
+    "cursor": {
+      "generation": 43,
+      "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+      "revision": 7
+    },
+    "mainHead": 4,
+    "pending": null,
+    "services": {
+      "checkedAt": "2026-11-28T02:16:33.692Z",
+      "history": {
+        "ready": true,
+        "message": "历史与 Take 服务已连接"
+      },
+      "model": {
+        "configured": true,
+        "ready": true,
+        "name": "ai-stage-reasoner",
+        "message": "模型接口可达，已发现指定模型"
+      },
+      "sage": {
+        "configured": true,
+        "ready": true,
+        "message": "Sage 工作进程已就绪"
+      },
+      "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+    }
+  },
+  "studioCreated": false,
+  "studioLoginPending": true
+}

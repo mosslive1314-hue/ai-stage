@@ -1,0 +1,46 @@
+{
+  "cursor": {
+    "generation": 1,
+    "branch": "main",
+    "revision": 5
+  },
+  "events": [
+    {
+      "seq": 4,
+      "feedback": {
+        "taskId": "00d20d32-a819-4480-a671-69b1317f2c37",
+        "kind": "look",
+        "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "succeeded": true,
+        "moved": 2.2887833992611187e-16,
+        "distance": null,
+        "currentGoalDistance": null,
+        "targetDistance": 3.1307826497538906,
+        "targetDrift": 0,
+        "targetBefore": [
+          2,
+          0.3581000166893005,
+          0
+        ],
+        "targetAfter": [
+          2,
+          0.3581000166893005,
+          0
+        ],
+        "facingError": 0.036627197516624875,
+        "before": [
+          -1.1299999999999994,
+          0.35810001668930047,
+          -0.07000000000000044
+        ],
+        "after": [
+          -1.1299999999999992,
+          0.35810001668930047,
+          -0.07000000000000038
+        ],
+        "text": "行动look：完成；实际移动 0.000 米，目标移动 0.000 米。",
+        "reason": "runtime-measurement"
+      }
+    }
+  ]
+}

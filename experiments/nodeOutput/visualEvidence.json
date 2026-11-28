@@ -1,0 +1,22 @@
+{
+  "rejectedGreen": {
+    "frames": 43,
+    "greenDominantFrames": 21,
+    "firstFrameMeanRgb": [
+      0.029513888888888888,
+      225.44444444444446,
+      0
+    ]
+  },
+  "verified": {
+    "frames": 43,
+    "greenDominantFrames": 0,
+    "firstFrameMeanRgb": [
+      139.26215277777777,
+      145.85243055555554,
+      162.26909722222223
+    ],
+    "allFramesDecoded": true,
+    "movieSha256": "ca627b114e64a22e2d059c250169d5529c7d5d10725cc4ca6161562879d4c7f1"
+  }
+}

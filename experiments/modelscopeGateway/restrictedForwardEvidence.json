@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-28",
+  "keyPurpose": "studio Web forwarding only",
+  "shellExit": 1,
+  "shellOutputEmpty": true,
+  "otherDestinationExit": 255,
+  "otherDestinationError": "channel 0: open failed: administratively prohibited: open failed\r\nstdio forwarding failed",
+  "rootStatus": 200,
+  "rootContainsStage": true,
+  "anonymousNodeStatus": 401,
+  "remoteListenRestriction": "127.0.0.1:10888 (occupied by app); not a global sshd remote forwarding prohibition"
+}

@@ -1,0 +1,18 @@
+{
+  "beforeCursor": {
+    "generation": 13,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 4
+  },
+  "afterCursor": {
+    "generation": 14,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 4
+  },
+  "pending": null,
+  "oldExecutionLease": 409,
+  "otherActorLeaseBefore": 200,
+  "otherActorLeaseAfter": 409,
+  "lateFinish": 409,
+  "error": "世界快照与当前场景文档不匹配，请先用快照场景创建视口"
+}

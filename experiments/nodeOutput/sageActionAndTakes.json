@@ -1,0 +1,70 @@
+{
+  "cursor": {
+    "generation": 3,
+    "branch": "main",
+    "revision": 9
+  },
+  "feedback": {
+    "taskId": "7b367ccc-7752-4897-bb99-84a3efe2c0c2",
+    "kind": "look",
+    "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+    "succeeded": true,
+    "moved": 2.423651445728339e-16,
+    "distance": null,
+    "currentGoalDistance": null,
+    "targetDistance": 1.5980613254815967,
+    "targetDrift": 0,
+    "targetBefore": [
+      0,
+      1.907348634588857e-8,
+      -1.2
+    ],
+    "targetAfter": [
+      0,
+      1.907348634588857e-8,
+      -1.2
+    ],
+    "facingError": 0.05724796085208416,
+    "before": [
+      -1.1299999999999992,
+      0.35810001668930047,
+      -0.07000000000000038
+    ],
+    "after": [
+      -1.1299999999999994,
+      0.3581000166893006,
+      -0.07000000000000048
+    ],
+    "text": "行动look：完成；实际移动 0.000 米，目标移动 0.000 米。",
+    "reason": "runtime-measurement"
+  },
+  "takes": [
+    {
+      "id": "aafca788-dae2-48a1-9dfa-5947ad294d31",
+      "branch": "main",
+      "status": "complete",
+      "frameCount": 1,
+      "segmentCount": 1,
+      "lastTimeUs": 9600,
+      "createdAt": "2026-11-27T11:48:38.692Z"
+    },
+    {
+      "id": "ae3c28f6-de6c-400d-9962-c9ff06cf23d3",
+      "branch": "main",
+      "status": "complete",
+      "frameCount": 75,
+      "segmentCount": 4,
+      "lastTimeUs": 138011100,
+      "createdAt": "2026-11-27T11:44:51.776Z"
+    },
+    {
+      "id": "49dd10a0-0abb-4b29-990b-f1887308a652",
+      "branch": "main",
+      "status": "complete",
+      "frameCount": 58,
+      "segmentCount": 3,
+      "lastTimeUs": 101986800,
+      "createdAt": "2026-11-27T11:06:03.434Z"
+    }
+  ]
+}

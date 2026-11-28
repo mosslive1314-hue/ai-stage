@@ -1,0 +1,44 @@
+{
+  "originalSourceCheckpoint": "cf915d5b-1822-44ae-9f22-0d9ba56f4581",
+  "fixBranch": "fc19ca5e-e2e9-4f42-86a2-f9dd554afa9a",
+  "originalForkEqualsSource": true,
+  "checkpoints": [
+    {
+      "id": "166cfad5-f222-4d06-98ea-cd4137de4950",
+      "seq": 9
+    },
+    {
+      "id": "3c94db51-1dfb-4dfa-b074-46a6daf127c0",
+      "seq": 11
+    },
+    {
+      "id": "3f31c4e0-8339-4064-b692-d891844783ac",
+      "seq": 12
+    }
+  ],
+  "otherObjects": [
+    {
+      "id": "9737bf1a-3378-4dbc-aab7-9c5c28260826",
+      "positionError": 0
+    },
+    {
+      "id": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+      "positionError": 0
+    },
+    {
+      "id": "7986bd4a-94de-4e20-81b4-364806ad188d",
+      "positionError": 0
+    },
+    {
+      "id": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "positionError": 0
+    },
+    {
+      "id": "e86be12c-5254-47d1-86be-c302fbb722fa",
+      "positionError": 0
+    }
+  ],
+  "allOtherPositionsUnchanged": true,
+  "mainHead": 4,
+  "mainHeadUnchanged": true
+}

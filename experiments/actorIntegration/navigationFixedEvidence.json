@@ -1,0 +1,73 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "result": {
+        "taskId": "93b7b721-8f58-4161-b3dd-1ee374aea0f5",
+        "cursor": {
+          "generation": 23,
+          "branch": "fc19ca5e-e2e9-4f42-86a2-f9dd554afa9a",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "walk",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "道具箱是目标，且在附近范围内，周禾需要走到其旁边以完成'走到道具箱旁边'的客观要求。"
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "goal": [
+        -1.13,
+        0.36,
+        -0.07
+      ],
+      "result": {
+        "taskId": "93b7b721-8f58-4161-b3dd-1ee374aea0f5",
+        "authorized": true
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "result": {
+        "checkpointId": "3f31c4e0-8339-4064-b692-d891844783ac",
+        "seq": 12,
+        "cursor": {
+          "generation": 23,
+          "branch": "fc19ca5e-e2e9-4f42-86a2-f9dd554afa9a",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "93b7b721-8f58-4161-b3dd-1ee374aea0f5",
+          "kind": "walk",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "succeeded": true,
+          "moved": 0.8728115489611722,
+          "distance": 2.2247786310271853e-16,
+          "facingError": null,
+          "before": [
+            -2,
+            0.3600000166893005,
+            0
+          ],
+          "after": [
+            -1.1299999999999997,
+            0.3600000166893005,
+            -0.07000000000000002
+          ],
+          "text": "行动walk：完成；实际移动 0.873 米，距程序目标 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-26T16:21:11.763Z",
+  "sourceCheckpoint": "cf915d5b-1822-44ae-9f22-0d9ba56f4581",
+  "thresholdMeters": 0.35,
+  "observedAt": "2026-11-26T16:22:42.932Z",
+  "method": "Installed full editor, same original checkpoint and walk objective; no target pose assignment, unchanged 0.35m server threshold"
+}

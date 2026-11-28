@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-27",
+  "rootTypecheck": true,
+  "nodeTypecheck": true,
+  "webTypecheck": true,
+  "sessionBuild": true,
+  "nodeBuild": true,
+  "webBuild": true,
+  "nodeBundleSha256": "4ddba89fabc967b6e457a87a769165b38bfabbf8bc5ef81e74334a991e0bdb56",
+  "installedBundleMatches": true,
+  "sessionBundleSha256": "d71614dd54a615582de2bc34d09fef0b4cb944e6e1f3c4cedb0fbdfada477088",
+  "servicesStatus": 200,
+  "services": {
+    "checkedAt": "2026-11-27T10:48:17.883Z",
+    "history": {
+      "ready": true,
+      "message": "历史与 Take 服务已连接"
+    },
+    "model": {
+      "configured": true,
+      "ready": true,
+      "name": "ai-stage-reasoner",
+      "message": "模型接口可达，已发现指定模型"
+    },
+    "sage": {
+      "configured": true,
+      "ready": true,
+      "message": "Sage 工作进程已就绪"
+    },
+    "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+  },
+  "originalProject": {
+    "cursor": {
+      "generation": 43,
+      "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+      "revision": 7
+    },
+    "mainHead": 4,
+    "pending": null,
+    "controlsUnchanged": true,
+    "poseComponentError": 0,
+    "objects": 6
+  },
+  "modelConfiguration": {
+    "existingCredentialVerified": true,
+    "unknownModelRejected": true,
+    "failedWritePreservedOriginal": true
+  },
+  "shortMovie": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "frames": 22,
+    "durationSeconds": 2.2
+  },
+  "publicDeploymentVerified": false,
+  "freshMachineDeploymentVerified": false,
+  "servicesBeforeTunnelRestore": {
+    "checkedAt": "2026-11-27T10:42:43.714Z",
+    "history": {
+      "ready": true,
+      "message": "历史与 Take 服务已连接"
+    },
+    "model": {
+      "configured": true,
+      "ready": false,
+      "message": "文本模型连接不可达，请恢复模型服务或私有隧道"
+    },
+    "sage": {
+      "configured": true,
+      "ready": false,
+      "message": "Sage 连接不可达，请恢复原生服务及私有隧道"
+    },
+    "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+  },
+  "sageCallbackStatus": 200,
+  "uiModelReachable": true
+}

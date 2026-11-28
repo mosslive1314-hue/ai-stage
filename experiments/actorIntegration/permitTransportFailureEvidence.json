@@ -1,0 +1,24 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "status": 502,
+      "at": "2026-11-27T00:36:38.070Z",
+      "result": {
+        "error": "角色模型分词连接失败或超时"
+      }
+    }
+  ],
+  "guards": [],
+  "started": "2026-11-27T00:36:27.858Z",
+  "originalFailure": "castSceneFailureEvidence.json",
+  "rawHistoricalIntent": {
+    "kind": "look",
+    "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+    "reason": "私有观察中未明确记录看见箱内的钥匙，因此不能执行 walk；根据目标要求，仅当明确看见钥匙时才原地看向道具箱，当前条件不满足，故不能 look。"
+  },
+  "phase": [
+    "角色模型分词连接失败或超时"
+  ]
+}

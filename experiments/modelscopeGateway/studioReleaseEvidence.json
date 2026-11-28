@@ -1,0 +1,35 @@
+{
+  "generatedFrom": "build/remote/web/assets and public licenses",
+  "files": [
+    {
+      "name": "Dockerfile",
+      "bytes": 653,
+      "sha256": "fb7d94055ca2709c5bf41d8a385f7edc73a5d0a97fe8527f881ead4af6540f7d"
+    },
+    {
+      "name": "nginx.conf",
+      "bytes": 1726,
+      "sha256": "4ceb9e5daa9f0de3d4832c6bca0353b6f8ebc8d06f719e4f9e0b617d54b6d2e0"
+    },
+    {
+      "name": "startGateway.sh",
+      "bytes": 2186,
+      "sha256": "3d3cd3302c75fc926db8a5cfc7499d54ff177bdb45e06b31fc6e757be32e1dc1"
+    },
+    {
+      "name": ".dockerignore",
+      "bytes": 64,
+      "sha256": "26e0f58dcc2d9c7180ae30084d68430995e3feafbd9561541c4aedc6b7bf41bc"
+    },
+    {
+      "name": "README.md",
+      "bytes": 3937,
+      "sha256": "43c1e31c55490b3f5536b332c3b958cd059e8b7e4506536e3b49358921c5e4c3"
+    },
+    {
+      "name": "publicAssets.tar.gz",
+      "bytes": 16203024,
+      "sha256": "5234ae99318bb7b5fc727b4749ce239659103b65547a216604872a87df44f6f3"
+    }
+  ]
+}

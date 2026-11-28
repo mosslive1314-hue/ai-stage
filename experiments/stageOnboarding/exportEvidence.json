@@ -1,0 +1,55 @@
+{
+  "events": [
+    {
+      "op": "takeStart",
+      "status": 200,
+      "projectDirectory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a",
+      "result": {
+        "id": "585dc854-c1a5-4ec3-b021-2df9e5c91d83",
+        "headDigest": "dd45e0c83dbb551a7447033d8376be6cb159c829f2f04a23829da2f48353b509"
+      }
+    },
+    {
+      "op": "takeStop",
+      "status": 200,
+      "projectDirectory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a",
+      "result": {
+        "id": "585dc854-c1a5-4ec3-b021-2df9e5c91d83",
+        "status": "complete",
+        "frames": 20
+      }
+    },
+    {
+      "op": "filmStart",
+      "status": 200,
+      "projectDirectory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a",
+      "outputDirectory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a/assets/ab932e99-4858-4c55-9472-ee6f9ff6ba64/takeExportmwymr6zk3906fb80",
+      "result": {
+        "id": "5caeb34f-309f-4948-9a38-f5d20b8e1d28",
+        "takeId": "585dc854-c1a5-4ec3-b021-2df9e5c91d83",
+        "directory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a\\assets\\ab932e99-4858-4c55-9472-ee6f9ff6ba64\\takeExportmwymr6zk3906fb80",
+        "output": "edited5caeb34f309f49489a38f5d20b8e1d28.mp4",
+        "status": "running",
+        "error": "",
+        "createdAt": "2026-11-27T06:58:39.735Z",
+        "completedAt": null
+      }
+    },
+    {
+      "op": "filmStatus",
+      "status": 200,
+      "projectDirectory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a",
+      "result": {
+        "id": "5caeb34f-309f-4948-9a38-f5d20b8e1d28",
+        "takeId": "585dc854-c1a5-4ec3-b021-2df9e5c91d83",
+        "directory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\firstStart20261127a\\assets\\ab932e99-4858-4c55-9472-ee6f9ff6ba64\\takeExportmwymr6zk3906fb80",
+        "output": "edited5caeb34f309f49489a38f5d20b8e1d28.mp4",
+        "status": "complete",
+        "error": "",
+        "createdAt": "2026-11-27T06:58:39.735Z",
+        "completedAt": "2026-11-27T06:59:12.639Z"
+      }
+    }
+  ],
+  "ui": "成片已完成：assets/ab932e99-4858-4c55-9472-ee6f9ff6ba64/takeExportmwymr6zk3906fb80/edited5caeb34f309f49489a38f5d20b8e1d28.mp4\n\n下载成片\n刷新 Take\nTake\n选择记录\n2026-11-27T06:58:31.802Z · 20 帧 · complete\n2026-11-27T06:50:00.788Z · 838 帧 · complete\n\n0.00 / 2"
+}

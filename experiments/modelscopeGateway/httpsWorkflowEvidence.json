@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "studio": "https://modelscope.cn/studios/Moss614/AIStage",
+  "origin": "https://moss614-aistage.ms.show",
+  "private": true,
+  "sourceCommit": "f05200b4",
+  "owner": "stageOwner",
+  "project": "nodeStage",
+  "objects": 6,
+  "control": {
+    "takeover": {
+      "revision": 17,
+      "epoch": 3
+    },
+    "handBack": true
+  },
+  "takeId": "d8be6f20-17bf-4473-b206-22311141144a",
+  "sourceFrames": 22,
+  "recordedDurationSeconds": 5.73,
+  "reviewOpened": true,
+  "exportTriggeredInActualIframe": true,
+  "downloadLinkPresent": true,
+  "browserDownloadEventObserved": false,
+  "downloadBlobSaved": true,
+  "result": {
+    "status": 200,
+    "size": 169045,
+    "type": "video/mp4",
+    "text": "成片已完成：assets/ffc18dd8-54d8-4543-9375-8235a65980c5/takeExportmx02lar90d816624/editedcf827034e29843cf9e8dc07bf2cad4db.mp4\n\n下载成片\n刷新 Take\nTake\n选择记录\n2026-11-28T07:02:16.136Z · 22 帧 · complete\n2026-11-28T01:49:40.637Z · 73 帧 · complete\n2026-11-28T01:37:32.743Z · 6 帧 · complete\n2026-11-28T01:35:42.469Z · 340 帧 · interrupted\n2026-11-28T01:33:39.527Z · 48 帧 · complete\n2026-11-27T12:00:27.357Z · 4 帧 · complete\n2026-11-27T11:48:38.692Z · 1 帧 · complete\n2026-11-27T11:44:51.776Z · 75 帧 · complete\n2026-11-27T11:06:03.434Z · 58 帧 · complete\n\n0.00 / 5.73 秒 · 第 1 帧\n\n播放回看\n退出回看\n导出尺寸\n720p\n1080p\n导出多机位工程与 MP4\n导出 vork 离线工程"
+  },
+  "nativeDownloadVerifiedByFileAndBrowserHistory": true,
+  "nativeDownloadEvidence": "nativeDownloadEvidence.json"
+}

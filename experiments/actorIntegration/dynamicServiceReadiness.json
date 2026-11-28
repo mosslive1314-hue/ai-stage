@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-27T01:31:16.733Z",
+  "modelStatus": 200,
+  "models": [
+    "ai-stage-reasoner"
+  ],
+  "sageReady": true,
+  "sageBackendReady": true,
+  "sageBackendModel": "ai-stage-world-executor",
+  "nativeInferenceRetested": false,
+  "voicePlayed": false,
+  "callbackStatus": 200,
+  "callbackModels": [
+    "ai-stage-world-executor"
+  ]
+}

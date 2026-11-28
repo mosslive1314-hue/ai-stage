@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "cursor": {
+    "generation": 9,
+    "branch": "main",
+    "revision": 16
+  },
+  "pending": null,
+  "reconnectedAfterContainerRestart": true,
+  "sceneRestoredOrCopied": false
+}

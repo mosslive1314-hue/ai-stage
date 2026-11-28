@@ -1,0 +1,10 @@
+{
+  "studio": "https://modelscope.cn/studios/Moss614/AIStage",
+  "applicationOrigin": "https://moss614-aistage.ms.show",
+  "private": true,
+  "httpsLoginUiVerified": true,
+  "authenticatedOwner": "stageOwner",
+  "recentProjectPresent": true,
+  "resourceFailures": [],
+  "sourceCommit": "f05200b4"
+}

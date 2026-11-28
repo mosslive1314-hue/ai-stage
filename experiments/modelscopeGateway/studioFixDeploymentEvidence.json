@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "studio": "Moss614/AIStage",
+  "sourceCommit": "f05200b4",
+  "newPublicHost": "moss614-aistage.ms.show",
+  "fileChanges": [
+    "publicAssets.tar.gz",
+    ".dockerignore",
+    "Dockerfile",
+    "README.md",
+    "nginx.conf",
+    "startGateway.sh"
+  ],
+  "otherDeploymentSettingsUnchanged": true,
+  "entryDetectionPassed": true,
+  "buildSucceeded": true,
+  "platformImageDigest": "sha256:6f847ce4503e5d933373bcec69525cef3cd7f4ccb3ba50f9f0c43bcc6b104c50",
+  "runtimeVerified": true,
+  "runtimeScope": "HTTPS login, original project, takeover/handover, short Take, review, MP4, native browser download verified by actual file and download history; platform redeploy preserves world and output"
+}

@@ -1,0 +1,22 @@
+{
+  "startedWithEmptyFolder": true,
+  "projectFileCreated": true,
+  "scenePathSaved": "assets/e47d5d77-e347-4d76-b804-3207f807c33d/scene.json",
+  "nodeId": "e47d5d77-e347-4d76-b804-3207f807c33d",
+  "connectionKeys": [
+    "url",
+    "sessionId",
+    "directory",
+    "nodeId"
+  ],
+  "hasServiceToken": false,
+  "sessionId": "stage_8ec7e608-aefc-4161-9f0d-cdc6baa49de9",
+  "historyStatus": 200,
+  "cursor": {
+    "generation": 0,
+    "branch": "main",
+    "revision": 1
+  },
+  "controls": {},
+  "head": 0
+}

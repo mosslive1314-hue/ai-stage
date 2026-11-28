@@ -1,0 +1,74 @@
+{
+  "sessionId": "editorSession",
+  "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+  "feedback": [
+    {
+      "seq": 9,
+      "taskId": "6cd0dbfc-62cf-4dea-a608-f32e9a7a4663",
+      "kind": "walk",
+      "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+      "succeeded": false,
+      "moved": 1.1134592323941825,
+      "distance": 0.3770443732448501,
+      "facingError": null,
+      "before": [
+        -2,
+        0.3600000166893005,
+        0
+      ],
+      "after": [
+        -0.9699999999999998,
+        0.36000001668930054,
+        -0.42295562675514997
+      ],
+      "text": "行动walk：未完成；实际移动 1.113 米，距程序目标 0.377 米。运行时轨道完成",
+      "reason": "运行时轨道完成"
+    },
+    {
+      "seq": 13,
+      "taskId": "5102e955-a452-404d-a5df-7eaffd432770",
+      "kind": "walk",
+      "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+      "succeeded": true,
+      "moved": 1.5640500737515088,
+      "distance": 2.220446049250313e-16,
+      "facingError": null,
+      "before": [
+        -0.9699999999999998,
+        0.35810001668930047,
+        -0.42295562675514997
+      ],
+      "after": [
+        -2.36,
+        0.36000001668930065,
+        -1.1399999999999997
+      ],
+      "text": "行动walk：完成；实际移动 1.564 米，距程序目标 0.000 米。",
+      "reason": "runtime-measurement"
+    },
+    {
+      "seq": 15,
+      "taskId": "4430b166-d044-4e50-b2d7-2046a758f433",
+      "kind": "look",
+      "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+      "succeeded": false,
+      "moved": 9.155133597044475e-16,
+      "distance": null,
+      "facingError": 19.26846641010113,
+      "before": [
+        -2.36,
+        0.36000001668930065,
+        -1.1399999999999997
+      ],
+      "after": [
+        -2.3600000000000008,
+        0.3600000166893006,
+        -1.1399999999999995
+      ],
+      "text": "行动look：未完成；实际移动 0.000 米。运行时轨道完成",
+      "reason": "运行时轨道完成"
+    }
+  ],
+  "uiStop": "模型重复提出刚才未完成的行动，已停止，避免反复执行",
+  "manualExecuteClicksForAutoRun": 0
+}

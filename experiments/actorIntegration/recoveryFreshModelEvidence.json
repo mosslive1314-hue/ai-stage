@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+  "cursor": {
+    "generation": 13,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 3
+  },
+  "checkpointId": "344398fa-dc2f-4d30-bcdc-1a90c0dd0d55",
+  "intent": {
+    "kind": "wait",
+    "target": null,
+    "reason": "观察记录中没有明确记有箱内钥匙，无法确认是否需要走到道具箱，因此原地等待。"
+  }
+}

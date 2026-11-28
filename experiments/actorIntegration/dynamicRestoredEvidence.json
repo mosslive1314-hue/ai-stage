@@ -1,0 +1,53 @@
+{
+  "cursor": {
+    "generation": 35,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 5
+  },
+  "pending": null,
+  "main": {
+    "id": "main",
+    "name": "主线",
+    "parent": null,
+    "fork_seq": -1,
+    "head_seq": 4,
+    "revision": 5,
+    "head_checkpoint": "724b7d80-8489-4f23-b279-a335a7fcef2a"
+  },
+  "restoredCheckpointId": "44adab7f-5a78-4ca0-809d-1e69815f6a99",
+  "objectCount": 6,
+  "dynamicInputAbsent": true,
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 2
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "guards": [
+    {
+      "name": "selfReference",
+      "status": 400,
+      "result": {
+        "error": "前次行动引用无效"
+      }
+    },
+    {
+      "name": "otherActorFailure",
+      "status": 409,
+      "result": {
+        "error": "前次失败不属于该角色当前分支和代次"
+      }
+    },
+    {
+      "name": "oldBranchAndGenerationFailure",
+      "status": 409,
+      "result": {
+        "error": "前次失败不属于该角色当前分支和代次"
+      }
+    }
+  ]
+}

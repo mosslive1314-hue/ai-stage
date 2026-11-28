@@ -1,0 +1,64 @@
+{
+  "first": {
+    "status": 200,
+    "result": {
+      "connected": true,
+      "legacy": false,
+      "sessionId": "stage_d000a10e-9d8a-43a4-a7f6-c3714b00c1ec",
+      "message": "已建立此片场的独立连接；首次使用请保存一个检查点"
+    }
+  },
+  "again": {
+    "status": 200,
+    "result": {
+      "connected": true,
+      "legacy": false,
+      "sessionId": "stage_d000a10e-9d8a-43a4-a7f6-c3714b00c1ec",
+      "message": "已建立此片场的独立连接；首次使用请保存一个检查点"
+    }
+  },
+  "second": {
+    "status": 200,
+    "result": {
+      "connected": true,
+      "legacy": false,
+      "sessionId": "stage_f596cd31-e341-476d-9fb7-68a892e28ca1",
+      "message": "已建立此片场的独立连接；首次使用请保存一个检查点"
+    }
+  },
+  "distinctSessions": true,
+  "idempotent": true,
+  "configKeys": [
+    "url",
+    "sessionId",
+    "directory",
+    "nodeId"
+  ],
+  "hasServiceToken": false,
+  "mainHead": 0,
+  "observations": 0,
+  "wrongProject": {
+    "status": 403,
+    "result": {
+      "error": "此历史会话不属于当前片场，请重新建立连接"
+    }
+  },
+  "oldSession": {
+    "status": 403,
+    "result": {
+      "error": "此历史会话不属于当前片场，请重新建立连接"
+    }
+  },
+  "wrongOrigin": {
+    "status": 403,
+    "result": {
+      "error": "片场配置网关仅接受本机同源工作台请求"
+    }
+  },
+  "badNode": {
+    "status": 400,
+    "result": {
+      "error": "片场目录或节点 ID 无效"
+    }
+  }
+}

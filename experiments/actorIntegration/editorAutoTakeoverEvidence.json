@@ -1,0 +1,51 @@
+{
+  "goal": "走到林岚旁边。",
+  "uiHumanTakeoverClicked": true,
+  "executionObservedBeforeClick": true,
+  "msAfterExecutionObserved": 545.2000000476837,
+  "controls": [
+    "控制权：真人 · epoch 6"
+  ],
+  "messages": [
+    "控制权与现场已提交；此前任务凭据已失效。",
+    "角色行动已被接管或现场操作中断"
+  ],
+  "positionBefore": [
+    -2.28,
+    0.3600000166893007,
+    -0.7100000000000002
+  ],
+  "positionAfterFirst": [
+    -1.5631985640436121,
+    0.3581000166893005,
+    -0.4605639348454151
+  ],
+  "positionAfterSecond": [
+    -1.5631985640436121,
+    0.3581000166893005,
+    -0.4605639348454151
+  ],
+  "movedBeforeTakeover": 0.7589615597571077,
+  "takeoverDrift": 0,
+  "observationWorldSeconds": 30.490000000003903,
+  "events": [
+    {
+      "seq": 27,
+      "type": "checkpoint",
+      "payload": {}
+    },
+    {
+      "seq": 28,
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "human",
+        "suspendedTracks": []
+      }
+    }
+  ],
+  "noCompletedCommandAfterTakeover": true,
+  "originalMainHeadUnchanged": true,
+  "mainHeadSequence": 4
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28",
+  "scope": "loopback Docker gateway through actual pinned SSH; no platform TLS yet",
+  "ownerLogin": 200,
+  "cookieAttributes": [
+    "Max-Age=28800",
+    "Path=/",
+    "Expires=Sat, 28 Nov 2026 10:10:04 GMT",
+    "HttpOnly",
+    "Secure",
+    "SameSite=None"
+  ],
+  "ownHistory": 200,
+  "nodeCursor": {
+    "generation": 9,
+    "branch": "main",
+    "revision": 16
+  },
+  "crossAccountHistory": 403,
+  "crossOriginHistory": 403,
+  "nodeStatus": 200,
+  "nodeSha256": "7bbec5790aeee90ca361d15f91d83fd85a53cdf05e2540cb413d1b5bc14a17b4",
+  "expectedNodeSha256": "7bbec5790aeee90ca361d15f91d83fd85a53cdf05e2540cb413d1b5bc14a17b4",
+  "cookieValuesOmitted": true,
+  "platformHttpsVerified": false,
+  "platformThirdPartyCookieVerified": false
+}

@@ -1,0 +1,174 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:28:30.094Z",
+      "result": {
+        "taskId": "81b7c9ef-ddaa-4865-a035-c67c46ea642a",
+        "cursor": {
+          "generation": 34,
+          "branch": "9434cf79-458b-4e38-83a5-a04e0b731a5a",
+          "revision": 8
+        },
+        "intent": {
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "reason": "当前环境未发生几何变化，前次walk因与运动物体相交失败，但目标林岚位置稳定，可尝试重新靠近"
+        },
+        "environmentSignature": "4170de1ee4aac607c645aa5b879b16ec0a48cd0be9eee9bc8722e67fd7b7bd27"
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:28:30.222Z",
+      "result": {
+        "taskId": "81b7c9ef-ddaa-4865-a035-c67c46ea642a",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait",
+            "walk"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": false,
+          "reason": "未设置观察条件，仅核验动作与目标范围"
+        }
+      },
+      "goal": [
+        0.8,
+        0.36,
+        0.03
+      ]
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:28:32.165Z",
+      "result": {
+        "checkpointId": "ceb764e2-42fb-4bd5-96f3-3dbbb1247a67",
+        "seq": 17,
+        "cursor": {
+          "generation": 34,
+          "branch": "9434cf79-458b-4e38-83a5-a04e0b731a5a",
+          "revision": 9
+        },
+        "feedback": {
+          "taskId": "81b7c9ef-ddaa-4865-a035-c67c46ea642a",
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "succeeded": true,
+          "moved": 2.3364136125662456,
+          "distance": 0.04704437324485003,
+          "currentGoalDistance": 0.04704437324485003,
+          "targetDistance": 1.2024707212438448,
+          "targetDrift": 0,
+          "targetBefore": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "targetAfter": [
+            2,
+            0.35810001668930047,
+            0
+          ],
+          "facingError": null,
+          "before": [
+            -1.5363710070296395,
+            0.35810001668930047,
+            0.0911541746666982
+          ],
+          "after": [
+            0.7999999999999998,
+            0.35810001668930047,
+            0.07704437324485003
+          ],
+          "text": "行动walk：完成；实际移动 2.336 米，距程序目标 0.047 米，目标移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:28:38.075Z",
+      "result": {
+        "taskId": "b6199359-ed49-46f5-9e83-3a7374376814",
+        "cursor": {
+          "generation": 34,
+          "branch": "9434cf79-458b-4e38-83a5-a04e0b731a5a",
+          "revision": 10
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "目标要求原地等待，且当前环境未发生变化，无需移动。"
+        },
+        "environmentSignature": "4170de1ee4aac607c645aa5b879b16ec0a48cd0be9eee9bc8722e67fd7b7bd27"
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:28:38.205Z",
+      "result": {
+        "taskId": "b6199359-ed49-46f5-9e83-3a7374376814",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": true,
+          "reason": "最近本人已成功完成指定行动，只允许等待"
+        }
+      },
+      "goal": null
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:28:40.124Z",
+      "result": {
+        "checkpointId": "78f253f7-91d1-46ef-98b8-22dac01f65d6",
+        "seq": 19,
+        "cursor": {
+          "generation": 34,
+          "branch": "9434cf79-458b-4e38-83a5-a04e0b731a5a",
+          "revision": 11
+        },
+        "feedback": {
+          "taskId": "b6199359-ed49-46f5-9e83-3a7374376814",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 1.1102230246251565e-16,
+          "distance": null,
+          "currentGoalDistance": null,
+          "targetDistance": null,
+          "targetDrift": null,
+          "targetBefore": null,
+          "targetAfter": null,
+          "facingError": null,
+          "before": [
+            0.7999999999999998,
+            0.35810001668930047,
+            0.07704437324485003
+          ],
+          "after": [
+            0.7999999999999997,
+            0.35810001668930047,
+            0.07704437324485003
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "phase": "1:26:36.909Z#12 · 2026-11-27T01:26:26.281Z#11 · 2026-11-27T01:26:15.960Z#10 · 2026-11-27T01:21:59.561Z#9 · 2026-11-27T01:21:58.445Z恢复检查点从检查点分支分支名称角色全部事件周禾林岚道具箱控制权：自动 · epoch 2真人接管角色观察记录私有观察角色目标允许行动走近、看向或等待看向或等待走近或等待只等待限定目标当前感知范围内的目标地板后墙左墙林岚道具箱必须拥有的观察不要求观察记录#1 周禾独自看见箱内的钥匙最近本人已完成指定行动后只允许等待条件由程序核验；目标文字不会自动转成执行条件。模型理由仅供参考。生成下一步行动提案最多执行步数开始连续决策通过 Sage 委托执行一步多角色轮流行动每人使用自己的目标与观察；选择等待的角色退出本轮，其他角色继续。周禾林岚道具箱本轮总行动上限开始多角色调度所有参与角色均选择等待，本轮调度结束周禾：行动walk：完成；实际移动 2.336 米，距程序目标 0.047 米，目标移动 0.000 米。周禾：行动wait：完成；实际移动 0.000 米。#0 checkpoint#1 observation：周禾独自看见箱内的钥匙#2 transfer#3 restore#4 checkpoint#5 fork#6 restore#7 transfer#8 checkpoint#9 fork#10 restore加载后续事件"
+}

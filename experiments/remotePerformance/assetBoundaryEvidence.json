@@ -1,0 +1,13 @@
+{
+  "range": {
+    "status": 206,
+    "bytes": 100,
+    "contentEncoding": false,
+    "contentRange": "bytes 0-99/9602896"
+  },
+  "anonymousNode": {
+    "status": 401,
+    "contentEncoding": false
+  },
+  "finalServerTypecheck": true
+}

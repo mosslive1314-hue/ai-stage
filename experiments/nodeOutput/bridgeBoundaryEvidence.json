@@ -1,0 +1,12 @@
+{
+  "originalWorldModels": 200,
+  "nodeWorldModels": 200,
+  "originalCredentialToNode": 401,
+  "nodeCredentialToOriginal": 401,
+  "callbackTransport": "owned Unix socket; no additional public listener",
+  "sageTransport": "node loopback 15382 to independent native gateway 18082",
+  "originalNativeGatewayRetained": 18080,
+  "newNativeWorker": 19312,
+  "microphoneUsed": false,
+  "nativeVoicePlayedToUser": false
+}

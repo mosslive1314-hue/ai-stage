@@ -1,0 +1,87 @@
+{
+  "integrity": [
+    {
+      "integrity_check": "ok"
+    }
+  ],
+  "databaseBytes": 85225472,
+  "jobs": [
+    {
+      "id": "91960f56-1368-4b2d-99af-4ada64c58596",
+      "take_id": "776183fc-637c-44c1-a4e7-8f74727e1d87",
+      "status": "complete",
+      "error": "",
+      "directory": "D:\\AI Stage\\experiments\\unifiedTake\\exportmwwwcbsl",
+      "output": "edited91960f5613684b2d99af4ada64c58596.mp4",
+      "completed_at": "2026-11-26T01:51:59.963Z"
+    },
+    {
+      "id": "e04e2af5-ff89-448c-b5fa-6e926a3f134c",
+      "take_id": "776183fc-637c-44c1-a4e7-8f74727e1d87",
+      "status": "complete",
+      "error": "",
+      "directory": "D:\\AI Stage\\experiments\\unifiedTake\\exportmwwwcbsl",
+      "output": "editede04e2af5ff89448cb5fa6e926a3f134c.mp4",
+      "completed_at": "2026-11-26T01:56:56.133Z"
+    },
+    {
+      "id": "2c1bc364-6c8f-4eba-84f5-47afb05e9988",
+      "take_id": "4ed9470d-85e7-4961-be98-aa0b6f79ff15",
+      "status": "complete",
+      "error": "",
+      "directory": "D:\\AI Stage\\experiments\\fullToonflow\\data\\workspaces\\assets\\2e80b52e-5207-400c-a2a7-3796f534647f\\takeExportmwx49mjwdec3ee23",
+      "output": "edited2c1bc3646c8f4eba84f547afb05e9988.mp4",
+      "completed_at": "2026-11-26T05:36:30.752Z"
+    }
+  ],
+  "takes": [
+    {
+      "id": "4ed9470d-85e7-4961-be98-aa0b6f79ff15",
+      "status": "complete",
+      "next_frame": 396,
+      "next_segment": 20,
+      "headerCharacters": 820542,
+      "chunkBytes": 21832
+    },
+    {
+      "id": "6175aefe-f3b4-4969-96ed-8c2134339f23",
+      "status": "complete",
+      "next_frame": 320,
+      "next_segment": 16,
+      "headerCharacters": 3321401,
+      "chunkBytes": 97757
+    },
+    {
+      "id": "776183fc-637c-44c1-a4e7-8f74727e1d87",
+      "status": "complete",
+      "next_frame": 60,
+      "next_segment": 3,
+      "headerCharacters": 3321401,
+      "chunkBytes": 64062
+    },
+    {
+      "id": "9589437d-0429-4b49-9258-41471b2e5f5a",
+      "status": "complete",
+      "next_frame": 224,
+      "next_segment": 12,
+      "headerCharacters": 3321401,
+      "chunkBytes": 71793
+    },
+    {
+      "id": "a5c9ad25-3a67-4293-a684-d34e356ff421",
+      "status": "complete",
+      "next_frame": 60,
+      "next_segment": 3,
+      "headerCharacters": 3321401,
+      "chunkBytes": 64070
+    },
+    {
+      "id": "e1aeb807-bdb7-41dc-8f32-3e6dd2f7ee8d",
+      "status": "interrupted",
+      "next_frame": 20,
+      "next_segment": 1,
+      "headerCharacters": 1905770,
+      "chunkBytes": 5749
+    }
+  ]
+}

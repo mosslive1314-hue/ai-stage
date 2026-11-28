@@ -1,0 +1,71 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "status": 200,
+      "at": "2026-11-26T16:40:31.906Z",
+      "result": {
+        "taskId": "b99caf36-9d9b-4dc1-a745-eab97a943040",
+        "actor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+        "cursor": {
+          "generation": 25,
+          "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+          "revision": 18
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "根据目标要求，需原地等待，且当前已处于等待状态，无需移动。"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-26T16:40:27.603Z",
+  "takeoverActor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+  "activeActor": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+  "triggered": true,
+  "oldActiveActorLease": {
+    "status": 409,
+    "value": {
+      "error": "历史状态已变化，请刷新后重试"
+    }
+  },
+  "authority": {
+    "cursor": {
+      "generation": 25,
+      "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a",
+      "revision": 19
+    },
+    "pending": false,
+    "headSeq": 31,
+    "checkpointId": "9e0e6c99-743c-4b2c-93db-2577e0a8f17b"
+  },
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "human",
+      "epoch": 3,
+      "suspendedTracks": []
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "events": [
+    {
+      "seq": 30,
+      "type": "checkpoint"
+    },
+    {
+      "seq": 31,
+      "type": "transfer"
+    }
+  ],
+  "noExecutionDispatched": true,
+  "phase": [
+    "控制权与现场已提交；此前任务凭据已失效。",
+    "现场或控制权操作已中断连续决策"
+  ],
+  "privateProbeRemoved": true
+}

@@ -1,0 +1,22 @@
+{
+  "status": 200,
+  "result": {
+    "checkedAt": "2026-11-27T06:46:57.279Z",
+    "history": {
+      "ready": true,
+      "message": "历史与 Take 服务已连接"
+    },
+    "model": {
+      "configured": true,
+      "ready": true,
+      "name": "ai-stage-reasoner",
+      "message": "模型接口可达，已发现指定模型"
+    },
+    "sage": {
+      "configured": true,
+      "ready": true,
+      "message": "Sage 工作进程已就绪"
+    },
+    "scope": "connection-and-worker-readiness; not a speech or inference-quality test"
+  }
+}

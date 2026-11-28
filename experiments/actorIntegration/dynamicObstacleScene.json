@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "id": "9737bf1a-3378-4dbc-aab7-9c5c28260826",
+      "name": "地板",
+      "asset": {
+        "id": "地板",
+        "name": "地板",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "cuboid"
+      },
+      "position": {
+        "x": 0,
+        "y": 7.152557379708213e-9,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 8,
+        "y": 0.3,
+        "z": 7
+      },
+      "color": "#77848e",
+      "visible": true,
+      "height": 0,
+      "gravityEnabled": true
+    },
+    {
+      "id": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+      "name": "后墙",
+      "asset": {
+        "id": "后墙",
+        "name": "后墙",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "cuboid"
+      },
+      "position": {
+        "x": 0,
+        "y": 0.35810008583068875,
+        "z": -3.5
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 8,
+        "y": 3,
+        "z": 0.15
+      },
+      "color": "#a7b7c2",
+      "visible": true,
+      "height": 0.35810001430511496,
+      "gravityEnabled": true
+    },
+    {
+      "id": "7986bd4a-94de-4e20-81b4-364806ad188d",
+      "name": "左墙",
+      "asset": {
+        "id": "左墙",
+        "name": "左墙",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "cuboid"
+      },
+      "position": {
+        "x": -4,
+        "y": 0.35810008583068875,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.15,
+        "y": 3,
+        "z": 7
+      },
+      "color": "#a7b7c2",
+      "visible": true,
+      "height": 0.35810001430511496,
+      "gravityEnabled": true
+    },
+    {
+      "id": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "name": "周禾",
+      "asset": {
+        "id": "周禾",
+        "name": "周禾",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "person"
+      },
+      "position": {
+        "x": -2,
+        "y": 0.3581000166893005,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "color": "#df8c54",
+      "visible": true,
+      "height": 0.35810001430511473,
+      "gravityEnabled": true
+    },
+    {
+      "id": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+      "name": "林岚",
+      "asset": {
+        "id": "林岚",
+        "name": "林岚",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "person"
+      },
+      "position": {
+        "x": 2,
+        "y": 0.3581000166893005,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "color": "#5a98d8",
+      "visible": true,
+      "height": 0.35810001430511473,
+      "gravityEnabled": true
+    },
+    {
+      "id": "e86be12c-5254-47d1-86be-c302fbb722fa",
+      "name": "道具箱",
+      "asset": {
+        "id": "道具箱",
+        "name": "道具箱",
+        "category": "基础",
+        "kind": "primitive",
+        "shape": "cuboid"
+      },
+      "position": {
+        "x": 0,
+        "y": 0.36,
+        "z": -0.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 0.8,
+        "z": 0.7
+      },
+      "color": "#c3aa65",
+      "visible": true,
+      "height": 0.36,
+      "gravityEnabled": true
+    }
+  ],
+  "cameras": [
+    {
+      "id": "wide",
+      "name": "全景",
+      "frame": {
+        "position": {
+          "x": 8,
+          "y": 6,
+          "z": 10
+        },
+        "target": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "focalLength": 35
+      }
+    },
+    {
+      "id": "close",
+      "name": "近景",
+      "frame": {
+        "position": {
+          "x": 4,
+          "y": 2,
+          "z": 4
+        },
+        "target": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "focalLength": 50
+      }
+    }
+  ],
+  "view": {
+    "position": {
+      "x": 9.000000000000002,
+      "y": 6.999999999999999,
+      "z": 11
+    },
+    "target": {
+      "x": 0,
+      "y": 0.5,
+      "z": 0
+    },
+    "fov": 50
+  },
+  "gridVisible": false,
+  "life": {
+    "enabled": true,
+    "running": true,
+    "speed": 1,
+    "seed": 1,
+    "time": 0,
+    "center": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "radius": 20,
+    "scenarios": [],
+    "groups": [],
+    "tracks": [
+      {
+        "id": "eea639dd-5708-4076-a3b1-5fe6a1cd2cf6",
+        "objectId": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "name": "周禾",
+        "points": [
+          [
+            -2,
+            0,
+            0
+          ]
+        ],
+        "enabled": true,
+        "clips": [
+          {
+            "id": "398a99bd-30f3-4676-9499-bc00a0c3fabd",
+            "name": "走到",
+            "start": 0,
+            "sourceDuration": 4,
+            "sourceIn": 0,
+            "sourceOut": 4,
+            "rate": 1,
+            "kind": "move",
+            "points": [
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dynamicObstacleMotion",
+        "objectId": "e86be12c-5254-47d1-86be-c302fbb722fa",
+        "name": "道具箱动态障碍输入",
+        "points": [
+          [
+            0,
+            0.36,
+            -0.7
+          ]
+        ],
+        "enabled": true,
+        "controller": "object",
+        "clips": [
+          {
+            "id": "dynamicObstacleMove",
+            "name": "道具箱横穿通道",
+            "start": 0,
+            "sourceDuration": 3,
+            "sourceIn": 0,
+            "sourceOut": 3,
+            "rate": 1,
+            "kind": "transform",
+            "keyframes": [
+              {
+                "time": 0,
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "time": 3,
+                "position": [
+                  0,
+                  0,
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "time": {
+    "date": "2026-11-26",
+    "hour": 10.25,
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "utcOffset": 8,
+    "northOffset": 0,
+    "speed": 1,
+    "paused": true,
+    "moonIntensity": 1,
+    "starIntensity": 1
+  }
+}

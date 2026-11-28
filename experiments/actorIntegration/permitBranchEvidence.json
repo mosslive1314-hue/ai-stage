@@ -1,0 +1,194 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "status": 200,
+      "at": "2026-11-27T00:43:42.034Z",
+      "result": {
+        "taskId": "85ec63f0-e105-4971-a487-ed3d502741d8",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "checkpointId": "7ca68e1e-ac3a-45bf-bb94-e6df9fd3ce6f",
+        "cursor": {
+          "generation": 29,
+          "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+          "revision": 11
+        },
+        "intent": {
+          "kind": "look",
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "reason": "本人拥有指定观察，且目标为后墙，符合原地看向后墙的条件"
+        },
+        "authorization": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "observed": true,
+          "completed": false,
+          "reason": "程序已核验指定观察可读及行动范围"
+        },
+        "contract": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "observationId": "e9141796-4af9-4547-9f80-7fa4caf5e724",
+          "stopAfterSuccess": false
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "status": 200,
+      "at": "2026-11-27T00:44:40.482Z",
+      "result": {
+        "taskId": "ac2dd3c9-33ba-467c-b7ea-fdf8d8ee1d30",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "checkpointId": "e5e6dfc2-ef77-40e2-9710-f669345e3259",
+        "cursor": {
+          "generation": 30,
+          "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+        },
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "observed": false,
+          "completed": false,
+          "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+        },
+        "contract": {
+          "allowedKinds": [
+            "look",
+            "wait"
+          ],
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "observationId": "e9141796-4af9-4547-9f80-7fa4caf5e724",
+          "stopAfterSuccess": false
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 409,
+      "at": "2026-11-27T00:45:20.275Z",
+      "result": {
+        "error": "历史状态已变化，请刷新后重试"
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T00:45:29.980Z",
+      "result": {
+        "taskId": "ac2dd3c9-33ba-467c-b7ea-fdf8d8ee1d30",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+          "observed": false,
+          "completed": false,
+          "reason": "所需的本人观察在当前授权历史窗口中不可用，只允许等待"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T00:45:31.960Z",
+      "result": {
+        "checkpointId": "17a4814f-df4e-45d7-810b-063ef43de784",
+        "seq": 33,
+        "cursor": {
+          "generation": 30,
+          "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "ac2dd3c9-33ba-467c-b7ea-fdf8d8ee1d30",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 1.8041124150158794e-16,
+          "distance": null,
+          "facingError": null,
+          "before": [
+            -1.1299999999999994,
+            0.3581000166893005,
+            -0.07000000000000026
+          ],
+          "after": [
+            -1.1299999999999994,
+            0.3581000166893005,
+            -0.07000000000000044
+          ],
+          "text": "行动wait：完成；实际移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-27T00:43:33.709Z",
+  "futureObservationId": "e9141796-4af9-4547-9f80-7fa4caf5e724",
+  "targetBaseline": "cf855bda-a6d9-44a8-ad6b-1958d8e46938",
+  "draftChangeClearedProposal": true,
+  "restoreStarted": "2026-11-27T00:44:18.376Z",
+  "missingObservationWarning": true,
+  "cursorAfterRestore": {
+    "generation": 30,
+    "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+    "revision": 3
+  },
+  "pending": null,
+  "oldGrantedActionRejected": {
+    "status": 409,
+    "value": {
+      "error": "历史状态已变化，请刷新后重试"
+    }
+  },
+  "restoredWorldMatchesTarget": true,
+  "futureObservationAbsent": true,
+  "eventsAfterBaseline": [
+    {
+      "seq": 30,
+      "type": "fork",
+      "id": "1997374f-35ea-4dee-996d-faacf0464021"
+    },
+    {
+      "seq": 31,
+      "type": "restore",
+      "id": "1de4fbf4-874c-4695-8e11-6d095184c3b2"
+    },
+    {
+      "seq": 32,
+      "type": "checkpoint",
+      "id": "c1cedcd1-2d2f-4573-99a3-e8c11326d942"
+    }
+  ],
+  "finished": "2026-11-27T00:46:48.070Z",
+  "phase": [
+    "实际行动结果已写入角色历史；下一次决策会读取反馈。",
+    "行动wait：完成；实际移动 0.000 米。"
+  ],
+  "privateProbeStateRemoved": true,
+  "futureObservationRecord": {
+    "id": "e9141796-4af9-4547-9f80-7fa4caf5e724",
+    "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+    "seq": 30,
+    "observers": "[\"acfabdc5-cbf3-4e1a-97e5-8a5387f59342\"]"
+  },
+  "freshWaitRootRotationChangeDegrees": 0
+}

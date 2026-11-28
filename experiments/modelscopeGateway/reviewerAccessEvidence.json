@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "userName": "stageReviewer",
+  "id": "859810e0-f4d9-4b0f-8514-c273224918ee",
+  "role": "user",
+  "registrationEnabled": false,
+  "uiLoginPassed": true,
+  "isolation": {
+    "own": {
+      "status": 200,
+      "data": {
+        "code": 200,
+        "data": {
+          "path": "",
+          "absolutePath": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/859810e0-f4d9-4b0f-8514-c273224918ee",
+          "parent": null,
+          "directories": [
+            {
+              "name": "reviewStage",
+              "path": "reviewStage"
+            }
+          ]
+        },
+        "message": "成功"
+      }
+    },
+    "ownerSceneStatus": 403,
+    "managementStatus": 403
+  }
+}

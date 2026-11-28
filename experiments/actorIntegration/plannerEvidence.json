@@ -1,0 +1,41 @@
+{
+  "sessionId": "actor-e107b9ae-f2d7-435d-a376-48d77dbbf8e7",
+  "actor": "3cb4491b-609a-4527-8bd8-75d29688058b",
+  "target": {
+    "id": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "name": "obstacle13"
+  },
+  "objective": "走到 obstacle13 旁边。现在只提出下一步行动，不要声称已经走到。",
+  "proposal": {
+    "taskId": "2cd1fb95-745e-461a-8c22-fcf26f649255",
+    "actor": "3cb4491b-609a-4527-8bd8-75d29688058b",
+    "checkpointId": "87316ad9-ef4d-47cc-935c-f00a1edb13bf",
+    "cursor": {
+      "generation": 0,
+      "branch": "main",
+      "revision": 1
+    },
+    "token": "[private lease omitted]",
+    "intent": {
+      "kind": "walk",
+      "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+      "reason": "obstacle13 is a nearby object relevant to the objective and is within proximity."
+    },
+    "status": "proposed",
+    "executed": false,
+    "model": "ai-stage-reasoner",
+    "seconds": 5.4086117
+  },
+  "duplicateRequestEqual": true,
+  "planningDidNotWriteWorld": true,
+  "cachedAfterTakeoverRejected": true,
+  "oldLeaseRejected": true,
+  "humanProposalRejected": true,
+  "inFlightAfterTakeoverRejected": true,
+  "lateError": {
+    "status": 409,
+    "message": "历史状态已变化，请刷新后重试"
+  },
+  "executionVerified": false,
+  "sageDelegationToWorldVerified": false
+}

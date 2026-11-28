@@ -1,0 +1,27 @@
+{
+  "decodedFrames": 65,
+  "greenDominantFrames": 0,
+  "firstFrameMeanRgb": [
+    138.0703125,
+    144.67447916666666,
+    160.40190972222223
+  ],
+  "secondCameraMeanRgb": [
+    98.00434027777777,
+    106.29904513888889,
+    122.77473958333333
+  ],
+  "sha256": "7bc1dad69bfed68848130d373547ba564846ca49c611c5c270e487897a76357d",
+  "duration": "6.500000",
+  "streams": [
+    {
+      "codec": "h264",
+      "type": "video",
+      "width": 1280,
+      "height": 720,
+      "fps": "10/1",
+      "frames": "65"
+    }
+  ],
+  "manualTwoCameraInspection": "passed"
+}

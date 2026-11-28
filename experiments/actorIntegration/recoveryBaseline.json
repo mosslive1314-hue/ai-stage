@@ -1,0 +1,18 @@
+{
+  "sessionId": "editorSession",
+  "branch": "60fbe4e5-16fb-4018-89a4-e9da1adcdae5",
+  "generation": 12,
+  "revision": 25,
+  "checkpointId": "9d7a2ce7-0437-4107-bbb2-3ba63524af96",
+  "seq": 29,
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 7
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  }
+}

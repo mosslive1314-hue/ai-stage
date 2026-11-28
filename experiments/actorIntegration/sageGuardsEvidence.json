@@ -1,0 +1,56 @@
+{
+  "cancelled": {
+    "status": 200,
+    "value": {
+      "cancelled": true
+    }
+  },
+  "late": {
+    "status": 409,
+    "value": {
+      "error": "Sage 任务已取消，不能迟到启动"
+    }
+  },
+  "callbackModels": {
+    "status": 200,
+    "value": {
+      "object": "list",
+      "data": [
+        {
+          "id": "ai-stage-world-executor",
+          "object": "model",
+          "owned_by": "ai-stage"
+        }
+      ]
+    }
+  },
+  "adminCannotCallback": {
+    "status": 401,
+    "value": {
+      "error": "历史服务访问凭据无效"
+    }
+  },
+  "callbackCannotHistory": {
+    "status": 401,
+    "value": {
+      "error": "历史服务访问凭据无效"
+    }
+  },
+  "unsolicited": {
+    "status": 409,
+    "value": {
+      "error": "没有已授权的 Sage 角色任务"
+    }
+  },
+  "cursorBefore": {
+    "generation": 21,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 8
+  },
+  "cursorAfter": {
+    "generation": 21,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 8
+  },
+  "cursorUnchanged": true
+}

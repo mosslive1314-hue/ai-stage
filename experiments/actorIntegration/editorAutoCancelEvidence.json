@@ -1,0 +1,69 @@
+{
+  "goal": "原地看向后墙，不要走动。",
+  "stopObservedAt": "第 2/3 步：模型决策中，可随时停止或真人接管",
+  "userStopClicked": true,
+  "headAfterStop": {
+    "head_seq": 26,
+    "revision": 22
+  },
+  "events": [
+    {
+      "seq": 23,
+      "type": "checkpoint",
+      "payload": {}
+    },
+    {
+      "seq": 24,
+      "type": "command",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "epoch": 4,
+        "action": {
+          "type": "actorResult",
+          "feedback": {
+            "taskId": "65835e89-aeb8-4077-9cfa-6d9ce4c223de",
+            "kind": "look",
+            "target": "0127180d-f4fb-4335-bc6d-02d3c310aa40",
+            "succeeded": true,
+            "moved": 2.220446049250313e-16,
+            "distance": null,
+            "facingError": 0.14353331495742155,
+            "before": [
+              -2.28,
+              0.3600000166893005,
+              -0.71
+            ],
+            "after": [
+              -2.28,
+              0.3600000166893007,
+              -0.7100000000000002
+            ],
+            "text": "行动look：完成；实际移动 0.000 米。",
+            "reason": "runtime-measurement"
+          }
+        }
+      }
+    },
+    {
+      "seq": 25,
+      "type": "checkpoint",
+      "payload": {}
+    },
+    {
+      "seq": 26,
+      "type": "transfer",
+      "payload": {
+        "type": "transfer",
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "suspendedTracks": []
+      }
+    }
+  ],
+  "headAfterLateReplyWindow": {
+    "head_seq": 26,
+    "revision": 22
+  },
+  "noHistoryWriteAfterStop": true
+}

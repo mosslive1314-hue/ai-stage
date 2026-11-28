@@ -1,0 +1,80 @@
+{
+  "sessionId": "live-672dd1e5-0845-4160-89a8-ac95cfd63077",
+  "objects": 110,
+  "model": "ai-stage-reasoner",
+  "feedback": {
+    "taskId": "ff69a9bd-8ba3-40e2-a315-1f0f50e6efb2",
+    "kind": "walk",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "succeeded": true,
+    "moved": 0.3341419844447961,
+    "distance": 0.057044373244847346,
+    "facingError": null,
+    "before": [
+      -1.0851102678690858,
+      2.38418573772492e-9,
+      -3.638237437375051
+    ],
+    "after": [
+      -1.26,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动walk：完成；实际移动 0.334 米，距程序目标 0.057 米。",
+    "reason": "runtime-measurement"
+  },
+  "waitFeedback": {
+    "taskId": "23eaae1b-aced-4223-92d5-aad5d5d41bbb",
+    "kind": "wait",
+    "target": null,
+    "succeeded": true,
+    "moved": 2.220446049250313e-16,
+    "distance": null,
+    "facingError": null,
+    "before": [
+      -1.26,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "after": [
+      -1.2600000000000002,
+      2.38418573772492e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动wait：完成；实际移动 0.000 米。",
+    "reason": "runtime-measurement"
+  },
+  "lookFeedback": {
+    "taskId": "4667a6f7-c40e-42ed-aa7f-e1ac376ced41",
+    "kind": "look",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "succeeded": true,
+    "moved": 0,
+    "distance": null,
+    "facingError": 10.003997415645895,
+    "before": [
+      -1.2600000000000002,
+      2.38418573772492e-9,
+      -3.9229556267551526
+    ],
+    "after": [
+      -1.2600000000000002,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动look：完成；实际移动 0.000 米。",
+    "reason": "runtime-measurement"
+  },
+  "nextIntent": {
+    "kind": "wait",
+    "target": null,
+    "reason": "上一动作已执行完成，且移动距离已满足目标要求，当前无需进一步移动，应原地等待。"
+  },
+  "feedbackReadByNextDecision": true,
+  "interrupted": "Error: 角色行动已被接管或现场操作中断",
+  "takeoverDrift": 0,
+  "staleExecutionRejected": true,
+  "note": "Native world simulation and wall-clock execution; no direct position assignment to the goal.",
+  "movedBeforeTakeover": 6.84831205677055,
+  "browser": "Chrome debugging blank tab reused after Tabbit attachment failure"
+}

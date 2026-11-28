@@ -1,0 +1,32 @@
+{
+  "toonflowCanvas": true,
+  "nodes": [
+    {
+      "id": "2e80b52e-5207-400c-a2a7-3796f534647f",
+      "type": "remote-trumanMap",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "label": "trumanMap",
+        "handles": [
+          {
+            "id": "in",
+            "type": "target",
+            "dataType": "STRING",
+            "label": "剧本、说明文字"
+          }
+        ],
+        "outputs": {},
+        "trumanMapPath": "assets/2e80b52e-5207-400c-a2a7-3796f534647f/scene.json"
+      }
+    }
+  ],
+  "edges": [],
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1
+  }
+}

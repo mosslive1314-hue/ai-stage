@@ -1,0 +1,16 @@
+[
+  {
+    "bytes": 9602896,
+    "status": "HTTP/1.1 200 OK",
+    "sha256": "153f5f2ac7284401a68e7c1a1ee9b8a208ff5dc505e41184c555a413720205b3",
+    "encoding": "identity",
+    "name": "vue"
+  },
+  {
+    "bytes": 4762834,
+    "status": "HTTP/1.1 200 OK",
+    "sha256": "ffa69a27f938255b6df74a3980001fe9b427a852f84723493225fd834444af1f",
+    "encoding": "identity",
+    "name": "node"
+  }
+]

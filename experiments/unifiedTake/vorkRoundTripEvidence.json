@@ -1,0 +1,29 @@
+{
+  "directory": "experiments/fullToonflow/data/workspaces/assets/2e80b52e-5207-400c-a2a7-3796f534647f/takeExportmwycdmtof3755179",
+  "takeId": "5f842251-e962-4ea2-9c72-0d42f0caf99e",
+  "sourceFrames": 438,
+  "recordedRoots": 6,
+  "recordedNodes": 34,
+  "exportedMeshes": 12,
+  "animationChannels": 7,
+  "comparedComponents": 10512,
+  "maxAnimatedComponentError": 4.768371586472142e-8,
+  "maxKeyTimeErrorSeconds": 0.0000019042968730786924,
+  "interpolation": "STEP",
+  "skinCount": 0,
+  "unifiedSkeletalTakeVerified": false,
+  "cameraCuts": [
+    {
+      "cameraId": "wide",
+      "cameraName": "camera1",
+      "start": 0,
+      "end": 23.5
+    },
+    {
+      "cameraId": "close",
+      "cameraName": "camera2",
+      "start": 23.5,
+      "end": 47
+    }
+  ]
+}

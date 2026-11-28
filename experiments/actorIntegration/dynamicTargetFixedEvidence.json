@@ -1,0 +1,338 @@
+{
+  "responses": [
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:18:14.683Z",
+      "result": {
+        "taskId": "6be1a58e-5e95-4c0a-8fcb-f9cddcc40122",
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 3
+        },
+        "intent": {
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "reason": "林岚位于当前位置附近，且目标要求走近，符合walk条件"
+        },
+        "environmentSignature": "fae6abb1db1dabc60f054954e8a8a8416e2569e64c28c86d44251490b82f3937"
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:18:15.622Z",
+      "goal": [
+        0.8,
+        0.36,
+        0
+      ],
+      "actorPose": [
+        -2,
+        0.3600000166893005,
+        0
+      ],
+      "targetPose": [
+        2,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "taskId": "6be1a58e-5e95-4c0a-8fcb-f9cddcc40122",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait",
+            "walk"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": false,
+          "reason": "未设置观察条件，仅核验动作与目标范围"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:18:17.655Z",
+      "actorPose": [
+        -0.48524128741714756,
+        0.36000001668930054,
+        0
+      ],
+      "targetPose": [
+        2.960000000000001,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "checkpointId": "b2c98107-7915-4bcb-af4c-8e2c7bc40e59",
+        "seq": 15,
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 4
+        },
+        "feedback": {
+          "taskId": "6be1a58e-5e95-4c0a-8fcb-f9cddcc40122",
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "succeeded": false,
+          "moved": 1.5147587125828523,
+          "distance": 1.2852412874171475,
+          "currentGoalDistance": 2.2452412874171483,
+          "targetDistance": 3.4452412874171485,
+          "targetDrift": 0.9600000000000009,
+          "targetBefore": [
+            2,
+            0.3600000166893005,
+            0
+          ],
+          "targetAfter": [
+            2.960000000000001,
+            0.3600000166893005,
+            0
+          ],
+          "facingError": null,
+          "before": [
+            -2,
+            0.3600000166893005,
+            0
+          ],
+          "after": [
+            -0.48524128741714756,
+            0.36000001668930054,
+            0
+          ],
+          "text": "行动walk：未完成；实际移动 1.515 米，距程序目标 1.285 米，目标移动 0.960 米。目标已移动超过 0.35 米或不可见，停止旧行动并重新决策",
+          "reason": "目标已移动超过 0.35 米或不可见，停止旧行动并重新决策"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:18:27.581Z",
+      "previousTaskId": "6be1a58e-5e95-4c0a-8fcb-f9cddcc40122",
+      "result": {
+        "taskId": "03e539f4-210e-4247-ba28-1963dcf66d95",
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 5
+        },
+        "intent": {
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "reason": "环境已变化，目标移动超过0.35米，需重新尝试走近林岚以完成目标"
+        },
+        "environmentSignature": "5e7d27169916d78225ba684ffd8dabace067281680e29b002293ad6401a6af8d",
+        "previousAttempt": {
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "feedback": "行动walk：未完成；实际移动 1.515 米，距程序目标 1.285 米，目标移动 0.960 米。目标已移动超过 0.35 米或不可见，停止旧行动并重新决策",
+          "environmentChanged": true
+        }
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:18:28.027Z",
+      "goal": [
+        3.8,
+        0.36,
+        0
+      ],
+      "actorPose": [
+        -0.48524128741714756,
+        0.36000001668930054,
+        0
+      ],
+      "targetPose": [
+        5,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "taskId": "03e539f4-210e-4247-ba28-1963dcf66d95",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait",
+            "walk"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": false,
+          "reason": "未设置观察条件，仅核验动作与目标范围"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:18:32.150Z",
+      "actorPose": [
+        3.7952878905970118,
+        0.3312761042119786,
+        0.000015680495089584467
+      ],
+      "targetPose": [
+        5,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "checkpointId": "1f59923e-47b4-481e-88ea-27cde446b632",
+        "seq": 17,
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 6
+        },
+        "feedback": {
+          "taskId": "03e539f4-210e-4247-ba28-1963dcf66d95",
+          "kind": "walk",
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "succeeded": true,
+          "moved": 4.28052917804288,
+          "distance": 0.004712135492921937,
+          "currentGoalDistance": 0.004712135492922825,
+          "targetDistance": 1.2047121095050366,
+          "targetDrift": 0,
+          "targetBefore": [
+            5,
+            0.3600000166893005,
+            0
+          ],
+          "targetAfter": [
+            5,
+            0.3600000166893005,
+            0
+          ],
+          "facingError": null,
+          "before": [
+            -0.48524128741714756,
+            0.36000001668930054,
+            0
+          ],
+          "after": [
+            3.7952878905970118,
+            0.3312761042119786,
+            0.000015680495089584467
+          ],
+          "text": "行动walk：完成；实际移动 4.281 米，距程序目标 0.005 米，目标移动 0.000 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    },
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T01:18:39.076Z",
+      "result": {
+        "taskId": "4de7ff6a-5b9c-4a43-9354-abd3bd697cd8",
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 7
+        },
+        "intent": {
+          "kind": "wait",
+          "target": null,
+          "reason": "目标已移动且现场发生变化，根据程序反馈需重新决策，当前无法完成走近行动，选择等待。"
+        },
+        "environmentSignature": "74e88f835884da4f1364e27c54a42f0ff62d76ff7c507738cee97afcb4c72fc1"
+      }
+    },
+    {
+      "op": "actorPrepare",
+      "status": 200,
+      "at": "2026-11-27T01:18:39.638Z",
+      "goal": null,
+      "actorPose": [
+        3.7952878905970118,
+        0.3312761042119786,
+        0.000015680495089584467
+      ],
+      "targetPose": [
+        5,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "taskId": "4de7ff6a-5b9c-4a43-9354-abd3bd697cd8",
+        "authorized": true,
+        "authorization": {
+          "allowedKinds": [
+            "wait"
+          ],
+          "target": "0cb31b0b-8f7e-4e9b-8f36-8292da28878d",
+          "observed": true,
+          "completed": true,
+          "reason": "最近本人已成功完成指定行动，只允许等待"
+        }
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T01:18:42.290Z",
+      "actorPose": [
+        3.7905757811940237,
+        0.33127610421197884,
+        0.0000313609901791672
+      ],
+      "targetPose": [
+        5,
+        0.3600000166893005,
+        0
+      ],
+      "result": {
+        "checkpointId": "be533585-2778-4a7a-b36a-5abfb35172af",
+        "seq": 19,
+        "cursor": {
+          "generation": 33,
+          "branch": "117ae3b0-d4a7-4695-a6ee-ebf473bc80ba",
+          "revision": 8
+        },
+        "feedback": {
+          "taskId": "4de7ff6a-5b9c-4a43-9354-abd3bd697cd8",
+          "kind": "wait",
+          "target": null,
+          "succeeded": true,
+          "moved": 0.004712135492921937,
+          "distance": null,
+          "currentGoalDistance": null,
+          "targetDistance": null,
+          "targetDrift": null,
+          "targetBefore": null,
+          "targetAfter": null,
+          "facingError": null,
+          "before": [
+            3.7952878905970118,
+            0.3312761042119786,
+            0.000015680495089584467
+          ],
+          "after": [
+            3.7905757811940237,
+            0.33127610421197884,
+            0.0000313609901791672
+          ],
+          "text": "行动wait：完成；实际移动 0.005 米。",
+          "reason": "runtime-measurement"
+        }
+      }
+    }
+  ],
+  "started": "2026-11-27T01:18:05.248Z",
+  "limit": 3,
+  "finished": "2026-11-27T01:19:34.730Z",
+  "phase": [
+    "分支现场已恢复，旧任务凭据已失效。",
+    "所有参与角色均选择等待，本轮调度结束"
+  ]
+}

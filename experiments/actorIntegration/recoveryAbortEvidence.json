@@ -1,0 +1,21 @@
+{
+  "before": {
+    "generation": 16,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 8
+  },
+  "after": {
+    "generation": 17,
+    "branch": "5f9df639-bc68-46df-a89c-e406c574cf41",
+    "revision": 8
+  },
+  "leaseValidBefore": 200,
+  "prepareStatus": 200,
+  "abortStatus": 200,
+  "oldLeaseAfterAbort": 409,
+  "oldLeaseError": "历史状态已变化，请刷新后重试",
+  "pending": null,
+  "sameBranchAndRevision": true,
+  "elapsedMs": 109,
+  "worldLoaded": false
+}

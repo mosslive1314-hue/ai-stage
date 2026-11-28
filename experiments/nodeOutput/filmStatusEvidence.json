@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "job": {
+    "id": "df92c7ec-68f7-43d9-9b5a-5b3aa5fd30ea",
+    "takeId": "ef586cb9-796f-4747-a498-e48362248f9f",
+    "directory": "/home/Developer/ai-stage/webData/web/multiTenant/workspaces/445c03c5-1262-4f98-867d-019534be4c5b/nodeStage/assets/ffc18dd8-54d8-4543-9375-8235a65980c5/takeExportmwyxqp3rc26887a5",
+    "output": "editeddf92c7ec68f743d99b5a5b3aa5fd30ea.mp4",
+    "status": "complete",
+    "error": "",
+    "createdAt": "2026-11-27T12:15:38.054Z",
+    "completedAt": "2026-11-27T12:15:44.296Z"
+  }
+}

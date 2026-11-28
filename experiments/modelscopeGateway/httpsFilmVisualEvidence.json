@@ -1,0 +1,20 @@
+{
+  "file": "httpsFilm.mp4",
+  "sha256": "21fa5a4eb13dd04bb23f7c26c98ae7c764331fc68b62becada753fdc5192772b",
+  "bytes": 169045,
+  "codec": "h264",
+  "width": 1280,
+  "height": 720,
+  "duration": 5.9,
+  "fps": "10/1",
+  "declaredFrames": 59,
+  "decodedFrames": 59,
+  "allFramesDecoded": true,
+  "greenFrames": 0,
+  "cameraScreenshots": [
+    "httpsCamera1.png",
+    "httpsCamera2.png"
+  ],
+  "bothCameraImagesVisuallyInspected": true,
+  "audioStreams": 0
+}

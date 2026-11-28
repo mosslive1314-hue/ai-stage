@@ -1,0 +1,13 @@
+{
+  "takeId": "b75e85f7-c0c8-4611-a703-956e9807f45f",
+  "status": "interrupted",
+  "beforeFrames": 340,
+  "afterFrames": 340,
+  "retainedPrefix": true,
+  "queuedAppendRejected409": true,
+  "afterCursor": {
+    "generation": 8,
+    "branch": "main",
+    "revision": 15
+  }
+}

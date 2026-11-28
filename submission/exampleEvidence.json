@@ -1,0 +1,10 @@
+{
+  "source": "existing original six-object scene; static documents only",
+  "nodeId": "2e80b52e-5207-400c-a2a7-3796f534647f",
+  "objects": 6,
+  "cameras": 2,
+  "sceneSha256": "5db476414d2e488acc647879eeeda2e84db3d9f137e54cf462b5f4f023a2be05",
+  "copiedHistory": false,
+  "copiedCredentials": false,
+  "copiedRuntimeSnapshot": false
+}

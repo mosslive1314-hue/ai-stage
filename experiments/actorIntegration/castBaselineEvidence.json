@@ -1,0 +1,16 @@
+{
+  "checkpointId": "4774072e-caf0-4c54-87ce-b028632b2c7e",
+  "seq": 14,
+  "digest": "d3ca86f66f2200a498c0f42ca0c24a29fe362365c6a268489b96b05b5dda2c7c",
+  "controls": {
+    "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+      "owner": "ai",
+      "epoch": 2
+    },
+    "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+      "owner": "ai",
+      "epoch": 0
+    }
+  },
+  "branch": "99c1ffe0-ffb3-49ab-9945-b09cc87d9c4a"
+}

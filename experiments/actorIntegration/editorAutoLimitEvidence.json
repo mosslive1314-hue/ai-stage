@@ -1,0 +1,46 @@
+{
+  "maxSteps": 1,
+  "goal": "走到左墙旁边。",
+  "events": [
+    {
+      "seq": 21,
+      "type": "checkpoint",
+      "payload": {}
+    },
+    {
+      "seq": 22,
+      "type": "command",
+      "payload": {
+        "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+        "owner": "ai",
+        "epoch": 4,
+        "action": {
+          "type": "actorResult",
+          "feedback": {
+            "taskId": "c928c12f-879d-437e-89db-5862cfad1c6b",
+            "kind": "walk",
+            "target": "7986bd4a-94de-4e20-81b4-364806ad188d",
+            "succeeded": true,
+            "moved": 0.43737855457258046,
+            "distance": 0,
+            "facingError": null,
+            "before": [
+              -2.3600000000000008,
+              0.3600000166893004,
+              -1.1399999999999995
+            ],
+            "after": [
+              -2.28,
+              0.3600000166893005,
+              -0.71
+            ],
+            "text": "行动walk：完成；实际移动 0.437 米，距程序目标 0.000 米。",
+            "reason": "runtime-measurement"
+          }
+        }
+      }
+    }
+  ],
+  "uiStopReason": "已达到 1 步上限，本轮连续决策结束",
+  "completedCommands": 1
+}

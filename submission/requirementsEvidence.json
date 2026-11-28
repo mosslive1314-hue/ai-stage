@@ -1,0 +1,23 @@
+{
+  "checkedDate": "2026-11-28",
+  "officialEntry": "https://modelscope.cn/active/AIstudio",
+  "content": "https://mseo-ai-inf.ms.show/",
+  "template": "https://modelscope.cn/posts/437860",
+  "track": "AI native game tools / Agent",
+  "displayedSubmissionDeadline": "12-01 18:00",
+  "submissionComplete": false,
+  "requiredArtifacts": [
+    "public ModelScope Studio experience",
+    "creation notes on ModelScope developer practice",
+    "demo video",
+    "single-DGX core inference/service deployment plan for tools/Agent"
+  ],
+  "templateSections": [
+    "创意与玩法",
+    "创作过程",
+    "工具应用与体验",
+    "问题与解决",
+    "经验总结",
+    "工具与素材来源"
+  ]
+}

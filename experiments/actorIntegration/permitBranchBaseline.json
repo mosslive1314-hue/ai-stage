@@ -1,0 +1,11 @@
+{
+  "cursor": {
+    "generation": 28,
+    "branch": "8c7b8c18-f8d3-466c-84e0-8d25019e0e19",
+    "revision": 9
+  },
+  "pending": false,
+  "headSeq": 29,
+  "checkpointId": "cf855bda-a6d9-44a8-ad6b-1958d8e46938",
+  "digest": "0cda4d41415bbcbc0566eb204e5570427e21bd2cc9f5d1986c00f5fd886dcee3"
+}

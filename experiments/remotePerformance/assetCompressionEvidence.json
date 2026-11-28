@@ -1,0 +1,18 @@
+[
+  {
+    "name": "vue",
+    "encodedBytes": 2480408,
+    "decodedBytes": 9602896,
+    "savedPercent": 74.1702086537228,
+    "decodedMatchesBuild": true,
+    "encoding": "gzip"
+  },
+  {
+    "name": "node",
+    "encodedBytes": 3910531,
+    "decodedBytes": 4763377,
+    "savedPercent": 17.904230549041156,
+    "decodedMatchesBuild": true,
+    "encoding": "gzip"
+  }
+]

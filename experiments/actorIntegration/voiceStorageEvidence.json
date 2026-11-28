@@ -1,0 +1,63 @@
+{
+  "inputKind": "existing 440Hz calibration tone; not speech",
+  "inputSamples": 80000,
+  "takeId": "d7046053-5b48-417a-a057-ff269db54987",
+  "clipId": "aa2694e5-18e9-4162-986b-9765d2bed547",
+  "cursor": {
+    "generation": 37,
+    "branch": "1a6ea4b7-c234-42b5-a6b5-631243c1e7a1",
+    "revision": 4
+  },
+  "first": {
+    "status": 200,
+    "result": {
+      "id": "aa2694e5-18e9-4162-986b-9765d2bed547",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "role": "director-input",
+      "offsetUs": 500000,
+      "durationUs": 5000000,
+      "digest": "1dde0eb93f2ac93dafbc5e82994438506d7b2f1e295f953cab4b5b4ab69901ad",
+      "samples": 80000
+    }
+  },
+  "retry": {
+    "status": 200,
+    "result": {
+      "id": "aa2694e5-18e9-4162-986b-9765d2bed547",
+      "actor": "acfabdc5-cbf3-4e1a-97e5-8a5387f59342",
+      "role": "director-input",
+      "offsetUs": 500000,
+      "durationUs": 5000000,
+      "digest": "1dde0eb93f2ac93dafbc5e82994438506d7b2f1e295f953cab4b5b4ab69901ad",
+      "samples": 80000
+    }
+  },
+  "conflict": {
+    "status": 409,
+    "result": {
+      "error": "语音片段 ID 内容不同"
+    }
+  },
+  "wrongEpoch": {
+    "status": 409,
+    "result": {
+      "error": "语音录入期间 Take、现场或角色控制权已变化"
+    }
+  },
+  "roundTrip": {
+    "readStatus": 200,
+    "digestMatches": true,
+    "samples": 80000,
+    "wavBytes": 320044,
+    "invalidStatus": [
+      400,
+      400
+    ],
+    "closed": {
+      "status": 409,
+      "result": {
+        "error": "语音录入期间 Take、现场或角色控制权已变化"
+      }
+    }
+  }
+}

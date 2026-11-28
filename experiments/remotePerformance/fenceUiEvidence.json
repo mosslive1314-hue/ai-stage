@@ -1,0 +1,95 @@
+{
+  "panel": "录制中断：340 帧已落盘，38 帧未提交；录制分支或任务代次已变化，请结束当前 Take\n\n下载成片\n开始录制\n刷新 Take\nTake\n选择记录\n2026-11-28T01:35:42.469Z · 340 帧 · interrupted\n2026-11-28T01:33:39.527Z · 48 帧 · complete\n2026-11-27T12:00:27.357Z · 4 帧 · complete\n2026-11-27T11:48:38.692Z · 1 帧 · complete\n2026-11-27T11:44:51.776Z · 75 帧 · complete\n2026-11-27T11:06:03.434Z · 58 帧 · complete\n打开回看",
+  "requests": [
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 509.2000000476837
+    },
+    {
+      "op": "takeAppend",
+      "status": 200,
+      "ms": 536.7000000476837
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 495.7000000476837
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 492.7000000476837
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 497.40000009536743
+    },
+    {
+      "op": "takeAppend",
+      "status": 200,
+      "ms": 543.5999999046326
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 487.5
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 492.90000009536743
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 497
+    },
+    {
+      "op": "takeAppend",
+      "status": 200,
+      "ms": 538.8999998569489
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 501.90000009536743
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 514.7000000476837
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 618.1000001430511
+    },
+    {
+      "op": "authority",
+      "status": 200,
+      "ms": 604.9000000953674
+    },
+    {
+      "op": "takeAppend",
+      "status": 409,
+      "ms": 1398.2000000476837
+    },
+    {
+      "op": "takeInfo",
+      "status": 200,
+      "ms": 530.2999999523163
+    },
+    {
+      "op": "takeStop",
+      "status": 200,
+      "ms": 517.4000000953674
+    },
+    {
+      "op": "takeList",
+      "status": 200,
+      "ms": 509.7999999523163
+    }
+  ]
+}

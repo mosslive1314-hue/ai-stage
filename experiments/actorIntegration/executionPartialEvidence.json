@@ -1,0 +1,51 @@
+{
+  "feedback": {
+    "taskId": "311d542b-49c3-4149-95bc-2e6d5254ab2c",
+    "kind": "walk",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "succeeded": true,
+    "moved": 0.3341419844447961,
+    "distance": 0.057044373244847346,
+    "facingError": null,
+    "before": [
+      -1.0851102678690858,
+      2.38418573772492e-9,
+      -3.638237437375051
+    ],
+    "after": [
+      -1.26,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动walk：完成；实际移动 0.334 米，距程序目标 0.057 米。",
+    "reason": "runtime-measurement"
+  },
+  "waitFeedback": {
+    "taskId": "aa587bc8-410c-4b51-951d-82e93a5a4997",
+    "kind": "wait",
+    "target": null,
+    "succeeded": true,
+    "moved": 2.220446049250313e-16,
+    "distance": null,
+    "facingError": null,
+    "before": [
+      -1.26,
+      2.384185793236071e-9,
+      -3.9229556267551526
+    ],
+    "after": [
+      -1.2600000000000002,
+      2.38418573772492e-9,
+      -3.9229556267551526
+    ],
+    "text": "行动wait：完成；实际移动 0.000 米。",
+    "reason": "runtime-measurement"
+  },
+  "lookModelFailure": {
+    "kind": "walk",
+    "target": "a252e911-1229-4cb2-8fa5-178949af76dd",
+    "reason": "目标 obstacle13 在附近，且符合原地看向的指令要求，无需移动。但根据指令'原地看向'，应保持原地，因此不能执行 walk。"
+  },
+  "objects": 110,
+  "sessionId": "311d542b-49c3-4149-95bc-2e6d5254ab2c"
+}

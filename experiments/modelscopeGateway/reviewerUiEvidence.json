@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-28",
+  "userName": "stageReviewer",
+  "project": "reviewStage",
+  "sixObjectsLoaded": true,
+  "saveCheckpointClicked": true,
+  "fixed": {
+    "canonicalSeedReady": true,
+    "emptyFirstOpenRetained": true,
+    "originalUntouched": true
+  },
+  "text": "AI STAGE\n互动叙事工作台\nstageReviewer\n关于与致谢\n退出登录\n\nDIRECT A LIVING WORLD\n\n让角色行动，\n让故事发生。\n\n搭建片场，把控制权交给角色。随时接管、回到历史分支，记录每一次真实发生的表演。\n\n打开片场文件夹 ↗\n最近的片场\n1 个项目\nreviewStage\n2026/11/28 · 节点片场\n↗\n01建立片场\n\n选择已有片场或空文件夹。新片场会建立独立连接，再保存首个检查点。\n\n02检查服务\n\n导演面板可检查模型与 Sage。服务未连接时，仍可布置和保存场景。\n\n03记录与成片\n\n把真实表演保存为 Take，再回看、导出。服务密钥留在服务端。\n\nAI STAGE\n一个世界，多种可能。\n私有节点开发版\ntrumanMap\n打开场景编辑器\nAI STAGE\nreviewStage\n创作现场\n保存检查点\n返回项目\n\n创作流程\n\n01\n导演与角色\n目标 · 行动\n02\n历史与分支\n回到另一种可能\n03\n录制与输出\nTake · 成片\n04\n布置片场\n场景 · 镜头\n\n片场角色\n\n2\n周\n周禾\n尚未分配控制权\n林\n林岚\n尚未分配控制权\n场景保存在项目工作区\nLIVE STAGE\n6 个对象\n\n导演与角色\n\n选定角色，设置目标与许可，再观察实际结果。\n当前角色\n周禾\n林岚\n服务连接\n检查中\n刷新历史\n正在读取历史\n世界时间 15:13:37\n已建立此片场的独立连接；首次使用请保存一个检查点\nAI STAGE · 开发版",
+  "history": {
+    "status": 200,
+    "sessionId": "stage_b248751d-c15d-4e01-b5de-6849f0db36bd",
+    "cursor": {
+      "generation": 0,
+      "branch": "main",
+      "revision": 1
+    },
+    "pending": null,
+    "checkpointCount": 1,
+    "controls": {
+      "acfabdc5-cbf3-4e1a-97e5-8a5387f59342": {
+        "owner": "ai",
+        "epoch": 0
+      },
+      "0cb31b0b-8f7e-4e9b-8f36-8292da28878d": {
+        "owner": "ai",
+        "epoch": 0
+      }
+    }
+  },
+  "checkpointVerified": true
+}

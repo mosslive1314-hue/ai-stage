@@ -1,0 +1,243 @@
+{
+  "events": [
+    {
+      "op": "fork",
+      "status": 200,
+      "at": "2026-11-27T05:52:24.672Z",
+      "result": {
+        "cursor": {
+          "generation": 39,
+          "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+          "revision": 6
+        },
+        "checkpointId": "f0c1163d-4964-46b6-a857-55e4dc284485",
+        "seq": 36
+      }
+    },
+    {
+      "op": "commitRestore",
+      "status": 200,
+      "at": "2026-11-27T05:52:25.716Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 2
+        },
+        "checkpointId": "a0eb5fb7-b323-4057-89c1-a08e2c9e025e",
+        "seq": 37
+      }
+    },
+    {
+      "op": "save",
+      "status": 200,
+      "at": "2026-11-27T05:52:49.300Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 3
+        },
+        "checkpointId": "2dfdc13d-5b52-4cac-8813-9e51ea571998",
+        "seq": 38
+      }
+    },
+    {
+      "op": "takeStart",
+      "status": 200,
+      "at": "2026-11-27T05:52:49.329Z",
+      "result": {
+        "id": "fff9bd1f-1ffd-469c-99fd-74cda04ded43"
+      }
+    },
+    {
+      "op": "save",
+      "status": 200,
+      "at": "2026-11-27T05:52:50.568Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 4
+        },
+        "checkpointId": "cb4dda8b-2560-423e-8956-c3d5bf24dce3",
+        "seq": 39
+      }
+    },
+    {
+      "op": "actorPlan",
+      "status": 200,
+      "at": "2026-11-27T05:52:58.606Z",
+      "result": {
+        "taskId": "a88683b7-c684-4c13-9e40-97307a3c77e6",
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 4
+        },
+        "intent": {
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "reason": "目标要求原地看向道具箱，不要走动，符合look动作定义"
+        },
+        "status": "proposed",
+        "checkpointId": "cb4dda8b-2560-423e-8956-c3d5bf24dce3"
+      }
+    },
+    {
+      "op": "actorFinish",
+      "status": 200,
+      "at": "2026-11-27T05:53:16.594Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 5
+        },
+        "feedback": {
+          "taskId": "a88683b7-c684-4c13-9e40-97307a3c77e6",
+          "kind": "look",
+          "target": "e86be12c-5254-47d1-86be-c302fbb722fa",
+          "succeeded": true,
+          "moved": 2.423651445728339e-16,
+          "distance": null,
+          "currentGoalDistance": null,
+          "targetDistance": 1.5980613254815965,
+          "targetDrift": 0,
+          "targetBefore": [
+            0,
+            1.907348634588857e-8,
+            -1.2
+          ],
+          "targetAfter": [
+            0,
+            1.907348634588857e-8,
+            -1.2
+          ],
+          "facingError": 0.00006330700621584079,
+          "before": [
+            -1.1299999999999994,
+            0.3581000166893005,
+            -0.07000000000000044
+          ],
+          "after": [
+            -1.1299999999999992,
+            0.3581000166893005,
+            -0.07000000000000053
+          ],
+          "text": "行动look：完成；实际移动 0.000 米，目标移动 0.000 米。",
+          "reason": "runtime-measurement"
+        },
+        "checkpointId": "3ccd59e7-62e2-4219-804d-721f3061ae8c",
+        "seq": 40
+      }
+    },
+    {
+      "op": "save",
+      "status": 200,
+      "at": "2026-11-27T05:53:34.272Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 6
+        },
+        "checkpointId": "17454549-329f-44e8-aff4-0506aec4ccb5",
+        "seq": 41
+      }
+    },
+    {
+      "op": "save",
+      "status": 200,
+      "at": "2026-11-27T05:54:06.848Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 7
+        },
+        "checkpointId": "9feb01c6-a57c-49dd-8718-a73d3f29fc3a",
+        "seq": 42
+      }
+    },
+    {
+      "op": "save",
+      "status": 200,
+      "at": "2026-11-27T05:54:07.307Z",
+      "result": {
+        "cursor": {
+          "generation": 40,
+          "branch": "175070a7-34de-46e4-a719-0380e02b2310",
+          "revision": 8
+        },
+        "checkpointId": "08384169-5a39-4493-983f-28ceff4d6d8b",
+        "seq": 43
+      }
+    },
+    {
+      "op": "takeStop",
+      "status": 200,
+      "at": "2026-11-27T05:54:08.126Z",
+      "result": {
+        "id": "fff9bd1f-1ffd-469c-99fd-74cda04ded43",
+        "status": "complete",
+        "frames": 727
+      }
+    },
+    {
+      "op": "commitRestore",
+      "status": 200,
+      "at": "2026-11-27T05:55:17.397Z",
+      "result": {
+        "cursor": {
+          "generation": 41,
+          "branch": "8737c3da-aae5-4581-a028-d5c7bfc83b24",
+          "revision": 7
+        },
+        "checkpointId": "12a323d8-51d9-4877-a67c-bd37de58d14a",
+        "seq": 36
+      }
+    }
+  ],
+  "started": "2026-11-27T05:52:24.287Z",
+  "humanCast": [
+    "周\n周禾\n真人控制",
+    "林\n林岚\n自动控制"
+  ],
+  "autoCast": [
+    "周\n周禾\n自动控制",
+    "林\n林岚\n自动控制"
+  ],
+  "reviewUi": {
+    "range": true,
+    "top": "AI STAGE\nworkspaces\n正在回看\n保存检查点\n返回项目",
+    "exportButtons": [
+      "导出多机位工程与 MP4",
+      "导出 vork 离线工程"
+    ]
+  },
+  "exportUi": "vork 离线工程已保存：assets/2e80b52e-5207-400c-a2a7-3796f534647f/takeExportmwykgu7n079c9a9c/vorkScene.json（尚未渲染）\n\n刷新 Take\nTake\n选择记录\n2026-11-27T05:52:49.324Z · 727 帧 · complete\n2026-11-27T01:46:55.434Z · 199 帧 · complete\n2026-11-",
+  "sceneUi": {
+    "tools": "片场工具\n\n先布置人物、道具与镜头，再回到导演面板设置角色目标。\n\n世界与场景对象\n添加角色与道具\n镜头与表演动线\n\n左键选择 · 右键环视 · WASD 移动 · 滚轮缩放\n\n场景修改自动保存到当前项目。检查点另外保存角色与世界的运行状态。",
+    "inspectorVisible": true
+  },
+  "finalUi": {
+    "title": "AI Stage",
+    "url": "http://127.0.0.1:5300/#/stage",
+    "ownWorkspace": true,
+    "oldHeaderVisible": false,
+    "oldPromptVisible": false,
+    "roleCount": 2,
+    "viewport": {
+      "x": 224,
+      "y": 64,
+      "width": 857,
+      "height": 728,
+      "top": 64,
+      "right": 1081,
+      "bottom": 792,
+      "left": 224
+    },
+    "phase": "分支现场已恢复，旧任务凭据已失效。\n\n保存检查点\n刷新历史\n\n当前：条件观察恢复隔离验收 · 版本 7 · 任务代次 41\n\n分支\n主线\n分支续演\n角色闭环与连续决策验收\n连续决策恢复隔离验收\n导航落点修复验收\n导航尺寸修复后验收\n多角色轮流调度验收\n多角色恢复隔离验收\n任务条件许可验收\n条件观察恢复隔离验收\n移动目标与动态障碍验收\n移动目标修复验收\n动态障"
+  }
+}

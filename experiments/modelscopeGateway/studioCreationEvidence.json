@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "browser": "existing authenticated Tabbit session",
+  "owner": "Moss614",
+  "name": "AIStage",
+  "url": "https://modelscope.cn/studios/Moss614/AIStage",
+  "displayName": "AI Stage · 互动叙事工作台",
+  "visibility": "private",
+  "created": true,
+  "statusObserved": "未部署",
+  "filesUploaded": false,
+  "resourceSelected": false,
+  "httpsApplicationVerified": false
+}

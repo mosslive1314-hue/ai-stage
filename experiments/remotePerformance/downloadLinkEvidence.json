@@ -1,0 +1,26 @@
+{
+  "exportComplete": {
+    "phase": "exportComplete",
+    "selected": "ef586cb9-796f-4747-a498-e48362248f9f",
+    "download": true,
+    "message": "成片已完成：assets/ffc18dd8-54d8-4543-9375-8235a65980c5/takeExportmwzr3a2v06b16caa/editedc38edcbd2bf142618365317ebcc6246b.mp4",
+    "blob": "blob:http://127.0.0.1:15400/9b819cd2-ee5b-4c8f-af5a-10d7aadfd054"
+  },
+  "switchedTake": {
+    "phase": "afterSelectionChange",
+    "selected": "fa6b5eb9-988f-4fd5-9dd5-b16e49f67527",
+    "download": false,
+    "message": "",
+    "oldBlobRevoked": true
+  },
+  "source": "actual UI export followed by native select change",
+  "newRecording": {
+    "download": false,
+    "recordingObserved": true,
+    "savedFrames": 73,
+    "status": "complete"
+  },
+  "nodeBuild": true,
+  "nodeTypecheck": true,
+  "installedNodeSha256": "7bbec5790aeee90ca361d15f91d83fd85a53cdf05e2540cb413d1b5bc14a17b4"
+}

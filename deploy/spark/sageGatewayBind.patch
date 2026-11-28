@@ -1,0 +1,11 @@
+--- a/demo/sage_demo/gateway.py
++++ b/demo/sage_demo/gateway.py
+@@ -118,1 +118,1 @@
+-    uvicorn.run(create_app(cfg), host="127.0.0.1", port=cfg["port"], ws_max_size=2**20)
++    uvicorn.run(create_app(cfg), host=cfg.get("gateway_bind_host", "127.0.0.1"), port=cfg["port"], ws_max_size=2**20)
+--- a/demo/config.example.json
++++ b/demo/config.example.json
+@@ -56,2 +56,3 @@
+   "port": 18080,
++  "gateway_bind_host": "127.0.0.1",
+   "worker_port": 19310,

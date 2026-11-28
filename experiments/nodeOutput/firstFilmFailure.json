@@ -1,0 +1,9 @@
+{
+  "jobId": "2aebffad-9dc4-46dc-8de5-2eb1afa96d7c",
+  "status": "failed",
+  "sourceCodec": "h264",
+  "sourcePixelFormat": "yuv420p",
+  "sourceDimensions": [1280, 720],
+  "error": "PipelineStatus::DEMUXER_ERROR_NO_SUPPORTED_STREAMS",
+  "resolution": "Normalize original camera captures to VP9 sidecars; preserve original media and timeline; retry through workbench"
+}
